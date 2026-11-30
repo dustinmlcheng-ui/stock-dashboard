@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nasdaq 40 Dashboard · 2026-11-27</title>
+<title>Nasdaq 40 Dashboard · 2026-11-30</title>
 <style>
 :root {
   --bg: #f5f7fb; --panel: #fff; --text: #0f172a; --muted: #64748b; --line: #e2e8f0;
@@ -158,34 +158,22 @@ footer p { margin: 4px 0; overflow-wrap: anywhere; }
 <script>
 window.DASHBOARD_DATA = {
  "is_example": false,
- "session_date": "2026-11-27",
- "market_context": "The Nasdaq-100 rose 2.61% to 26,726.39 (QQQ +2.69% to $650.99) in a half-day Black Friday session as investors bought beaten-down AI and semiconductor shares; the PHLX Semiconductor Index jumped 4.69%, the Nasdaq Composite gained 2.31% to 24,129.50, the S&P 500 1.60% to 7,297.49 and the Dow 1.18% to 50,774.94.",
- "generated_at": "2026-11-28T06:23:05+08:00",
- "source": "latest.json (Stock Watcher, modified 2026-11-28 06:23 HKT)",
+ "session_date": "2026-11-30",
+ "market_context": "The Nasdaq-100 rose 1.27% to 27,065.43 (QQQ +1.10% to $658.15) as AI and semiconductor stocks extended their rebound from November's selloff; the PHLX Semiconductor Index gained 2.74%, the Nasdaq Composite 1.45% to 24,479.21, the S&P 500 0.65% to 7,344.73 and the Dow 0.10% to 50,823.73, even as traders fully priced in a quarter-point Fed hike next week and the Nasdaq still finished November down 3.8%.",
+ "generated_at": "2026-12-01T06:24:52+08:00",
+ "source": "latest.json (Stock Watcher, modified 2026-12-01 06:24 HKT)",
  "mover_threshold": 3.0,
  "notes": [
-  "Market-cap basis: Shares outstanding x 2026-11-27 close. Shares implied from Nasdaq market caps as of the 2026-10-29 close (watchlist market_cap_usd / 2026-10-29 close), so multi-class companies (e.g. GOOGL) reflect all share classes."
+  "Market-cap basis: Shares outstanding x 2026-11-30 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes."
  ],
  "stocks": [
   {
-   "ticker": "NVDA",
-   "name": "NVIDIA Corporation",
-   "close": 150.49,
-   "prev_close": 149.3,
-   "pct_change": 0.8,
-   "market_cap": 3626809070222.0,
-   "mover": false,
-   "reason": "",
-   "sources": [],
-   "missing": false
-  },
-  {
    "ticker": "AAPL",
    "name": "Apple Inc.",
-   "close": 358.54,
-   "prev_close": 355.58,
-   "pct_change": 0.83,
-   "market_cap": 5232597366986.0,
+   "close": 354.0,
+   "prev_close": 358.54,
+   "pct_change": -1.27,
+   "market_cap": 5144392305396.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -194,10 +182,22 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "MSFT",
    "name": "Microsoft Corporation",
-   "close": 492.85,
-   "prev_close": 489.93,
-   "pct_change": 0.6,
-   "market_cap": 3659999929148.0,
+   "close": 487.2,
+   "prev_close": 492.85,
+   "pct_change": -1.15,
+   "market_cap": 3618042031580.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
+   "missing": false
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corporation",
+   "close": 152.55,
+   "prev_close": 150.49,
+   "pct_change": 1.37,
+   "market_cap": 3676454939350.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -206,80 +206,62 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "GOOGL",
    "name": "Alphabet Inc.",
-   "close": 274.96,
-   "prev_close": 273.1,
-   "pct_change": 0.68,
-   "market_cap": 3380358047716.0,
+   "close": 295.16,
+   "prev_close": 274.96,
+   "pct_change": 7.35,
+   "market_cap": 3628697197791.0,
+   "mover": true,
+   "reason": "Morgan Stanley strategist Michael Wilson added Alphabet to his Fresh Money Buy List, arguing that the correction that began in June is complete. Shares also led a broader rebound in AI-linked mega-caps, and DeepMind chief Koray Kavukcuoglu told the Financial Times that advances in AI self-improvement are speeding Gemini model releases.",
+   "sources": [
+    {
+     "outlet": "Investing.com",
+     "title": "Morgan Stanley sees ‘go time’ for U.S. stocks, adds these stocks to buy list",
+     "url": "https://www.investing.com/news/stock-market-news/morgan-stanley-sees-go-time-for-us-stocks-adds-these-stocks-to-buy-list-5055432"
+    },
+    {
+     "outlet": "Reuters",
+     "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+    },
+    {
+     "outlet": "Mint",
+     "title": "Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals",
+     "url": "https://www.livemint.com/ai/google-ai-models-are-improving-themselves-says-deepmind-chief-as-gemini-narrows-gap-with-rivals-11796011540455.html"
+    }
+   ],
+   "missing": false
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon.com Inc.",
+   "close": 258.74,
+   "prev_close": 254.12,
+   "pct_change": 1.82,
+   "market_cap": 2797791353456.0,
    "mover": false,
    "reason": "",
    "sources": [],
    "missing": false
   },
   {
-   "ticker": "AMZN",
-   "name": "Amazon.com Inc.",
-   "close": 254.12,
-   "prev_close": 244.43,
-   "pct_change": 3.96,
-   "market_cap": 2741018027736.0,
-   "mover": true,
-   "reason": "Amazon rose as Black Friday opened the holiday shopping season and e-commerce stocks advanced, and it also participated in the rebound among AI hyperscalers.",
-   "sources": [
-    {
-     "outlet": "Investor's Business Daily",
-     "title": "Amazon Stock Leads E-Commerce Stocks Higher On Black Friday",
-     "url": "https://www.investors.com/news/technology/amazon-stock-black-friday-deals-ecommerce-stocks-to-watch/"
-    },
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    }
-   ],
-   "missing": false
-  },
-  {
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp.",
-   "close": 133.59,
-   "prev_close": 127.44,
-   "pct_change": 4.83,
-   "market_cap": 1814294258846.0,
+   "close": 137.92,
+   "prev_close": 133.59,
+   "pct_change": 3.24,
+   "market_cap": 1873100333225.0,
    "mover": true,
-   "reason": "SpaceX rose with the tech rebound after CEO Elon Musk said on Thanksgiving that he would donate another SpaceX share to all kids in America every year, expanding Wednesday's plan to give a company share to active Trump Accounts.",
+   "reason": "SpaceX also gained after weekend and Monday reports, including from the Wall Street Journal, that the Musk-led companies are closing in on an all-stock merger that could be agreed by year-end or early 2027.",
    "sources": [
     {
-     "outlet": "X (@elonmusk)",
-     "title": "I will be donating another share of SpaceX to all kids in America every year",
-     "url": "https://x.com/elonmusk/status/2126064597039997254"
+     "outlet": "Reuters",
+     "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
     },
     {
      "outlet": "CNBC",
-     "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-     "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html"
-    }
-   ],
-   "missing": false
-  },
-  {
-   "ticker": "AVGO",
-   "name": "Broadcom Inc.",
-   "close": 312.34,
-   "prev_close": 300.86,
-   "pct_change": 3.82,
-   "market_cap": 1490995534553.0,
-   "mover": true,
-   "reason": "No clear company-specific news; Broadcom rose with other semiconductor and AI-linked shares in the holiday-shortened rebound.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    },
-    {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
+     "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
+     "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html"
     }
    ],
    "missing": false
@@ -287,91 +269,95 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "META",
    "name": "Meta Platforms Inc.",
-   "close": 628.96,
-   "prev_close": 609.89,
-   "pct_change": 3.13,
-   "market_cap": 1607773504373.0,
-   "mover": true,
-   "reason": "No clear company-specific news; Meta rose with other AI hyperscalers as investors bought back beaten-down technology shares.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    },
-    {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
-    }
-   ],
+   "close": 633.47,
+   "prev_close": 628.96,
+   "pct_change": 0.72,
+   "market_cap": 1619302015078.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "TSLA",
    "name": "Tesla Inc.",
-   "close": 400.0,
-   "prev_close": 380.14,
-   "pct_change": 5.22,
-   "market_cap": 1581103226257.0,
+   "close": 413.73,
+   "prev_close": 400.0,
+   "pct_change": 3.43,
+   "market_cap": 1635374588425.0,
    "mover": true,
-   "reason": "Tesla climbed after Germany's Federal Cartel Office published its antitrust filing to acquire EMAG, a German maker of precision machining systems used for humanoid-robot gears. A European Commission draft agenda also indicated EU countries may vote on December 15 on approving Tesla's assisted-driving system.",
+   "reason": "Shares rose after the Wall Street Journal reported that Tesla and SpaceX are getting closer to a merger, and after CLSA analyst Christopher Richter upgraded Tesla to Outperform from Hold and raised his price target to $520 from $400, assuming a 35% deal premium for Tesla shareholders.",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "title": "A potential SpaceX merger makes Tesla a buy, says CLSA",
+     "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
+     "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html"
+    },
+    {
+     "outlet": "Reuters",
+     "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+    }
+   ],
+   "missing": false
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "close": 324.3,
+   "prev_close": 312.34,
+   "pct_change": 3.83,
+   "market_cap": 1548088125098.0,
+   "mover": true,
+   "reason": "Morgan Stanley analyst Joseph Moore named Broadcom the bank's new Top Pick in semiconductors, replacing Nvidia, and assigned a $505 price target. Bank of America's Vivek Arya also reiterated a Buy rating, and strategist Michael Wilson added Broadcom to Morgan Stanley's Fresh Money Buy List.",
    "sources": [
     {
      "outlet": "Investing.com",
-     "title": "Why is Tesla stock climbing today?",
-     "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-climbing-today-93CH-5053632"
+     "title": "Morgan Stanley just picked this AI chip stock over Nvidia as its new Top Pick",
+     "url": "https://www.investing.com/news/stock-market-news/morgan-stanley-just-picked-this-ai-chip-stock-over-nvidia-as-its-new-top-pick-5055390"
     },
     {
-     "outlet": "Reuters",
-     "title": "EU may vote on authorising Tesla assisted-driving system at Dec 15 meeting",
-     "url": "https://www.investing.com/news/stock-market-news/eu-may-vote-on-authorising-tesla-assisteddriving-system-at-dec-15-meeting-5052607"
+     "outlet": "Motley Fool",
+     "title": "Why Broadcom Stock Popped Today",
+     "url": "https://www.fool.com/investing/2026/11/30/why-broadcom-stock-popped-today/"
+    },
+    {
+     "outlet": "Investing.com",
+     "title": "Morgan Stanley sees ‘go time’ for U.S. stocks, adds these stocks to buy list",
+     "url": "https://www.investing.com/news/stock-market-news/morgan-stanley-sees-go-time-for-us-stocks-adds-these-stocks-to-buy-list-5055432"
     }
    ],
    "missing": false
   },
   {
-   "ticker": "SKHY",
-   "name": "SK hynix Inc.",
-   "close": 119.5,
-   "prev_close": 111.14,
-   "pct_change": 7.52,
-   "market_cap": 870994292178.0,
+   "ticker": "ANT",
+   "name": "Anthropic PBC",
+   "close": 106.45,
+   "prev_close": 91.88,
+   "pct_change": 15.86,
+   "market_cap": 1407230922004.0,
    "mover": true,
-   "reason": "No clear company-specific U.S. news; the SK hynix ADR rose with the memory-chip rebound, in line with a strong session for Korean chip shares and a 4.69% gain in the PHLX Semiconductor Index.",
+   "reason": "CEO Dario Amodei published a new essay laying out five principles for AI legislation, including a speed limit on recursive self-improvement, and said Anthropic has delayed pretraining of its next model by at least six weeks to improve security and alignment. Shares climbed back above $100 for the first time since the Nov. 19 IPO, extending a rebound from last week's drop below the $83 offering price.",
    "sources": [
     {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+     "outlet": "X (@DarioAmodei)",
+     "title": "We Must Pace the Frontier, Part 2 — five principles for AI legislation and a six-week pretraining delay",
+     "url": "https://x.com/DarioAmodei/status/2127395811915145423"
     },
     {
-     "outlet": "Yonhap",
-     "title": "Samsung Electronics and SK hynix jump at the close",
-     "url": "https://www.yna.co.kr/view/AKR20261127032851008"
-    }
-   ],
-   "missing": false
-  },
-  {
-   "ticker": "MU",
-   "name": "Micron Technology Inc.",
-   "close": 646.95,
-   "prev_close": 601.25,
-   "pct_change": 7.6,
-   "market_cap": 731974245512.0,
-   "mover": true,
-   "reason": "No clear company-specific news; Micron was among the chipmakers Reuters singled out as recovering ground after this month's selloff, in a session when the PHLX Semiconductor Index rose 4.69%.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+     "outlet": "Dario Amodei",
+     "title": "We Must Pace the Frontier, Part 2",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
     },
     {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
+     "outlet": "CNBC",
+     "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+     "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
     }
    ],
    "missing": false
@@ -379,108 +365,104 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "WMT",
    "name": "Walmart Inc.",
-   "close": 133.13,
-   "prev_close": 131.94,
-   "pct_change": 0.9,
-   "market_cap": 1056219675803.0,
+   "close": 130.03,
+   "prev_close": 133.13,
+   "pct_change": -2.33,
+   "market_cap": 1031624976195.0,
    "mover": false,
    "reason": "",
    "sources": [],
+   "missing": false
+  },
+  {
+   "ticker": "SKHY",
+   "name": "SK hynix Inc.",
+   "close": 127.46,
+   "prev_close": 119.5,
+   "pct_change": 6.66,
+   "market_cap": 929011959627.0,
+   "mover": true,
+   "reason": "The SK hynix ADR followed an 11% jump in Seoul, where the company doubled its daily share-buyback orders to about 700,000 shares and foreign buying was boosted by an MSCI emerging-markets index rebalancing. Memory stocks also rallied in the U.S. session, with Micron up 6.73%.",
+   "sources": [
+    {
+     "outlet": "Chosun Biz",
+     "title": "SK hynix doubles daily buybacks as Korea eases limits to support market",
+     "url": "https://biz.chosun.com/en/en-finance/2026/11/30/D4QVMXPYQ5FDVIMLGJWJED7EBM/"
+    },
+    {
+     "outlet": "Seoul Economic Daily",
+     "title": "SK hynix Jumps 11% but Remains 59% Below June Peak",
+     "url": "https://en.sedaily.com/market/2026/12/01/sk-hynix-jumps-11-percent-but-remains-59-percent-below-june"
+    }
+   ],
+   "missing": false
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology Inc.",
+   "close": 690.46,
+   "prev_close": 646.95,
+   "pct_change": 6.73,
+   "market_cap": 782117855673.0,
+   "mover": true,
+   "reason": "Micron rose with other memory names after Citigroup argued AI storage demand for NAND remains robust and Morgan Stanley, in the same note that made Broadcom its top semiconductor pick, highlighted an Overweight rating on Micron. The PHLX Semiconductor Index gained 2.74%.",
+   "sources": [
+    {
+     "outlet": "Motley Fool",
+     "title": "Why Micron Stock Moved on Monday",
+     "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-moved-on-monday/"
+    },
+    {
+     "outlet": "Investing.com",
+     "title": "Morgan Stanley just picked this AI chip stock over Nvidia as its new Top Pick",
+     "url": "https://www.investing.com/news/stock-market-news/morgan-stanley-just-picked-this-ai-chip-stock-over-nvidia-as-its-new-top-pick-5055390"
+    }
+   ],
    "missing": false
   },
   {
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc.",
-   "close": 424.54,
-   "prev_close": 406.03,
-   "pct_change": 4.56,
-   "market_cap": 693050989191.0,
-   "mover": true,
-   "reason": "No clear company-specific news; AMD rose with other chipmakers in the Black Friday semiconductor rebound.",
-   "sources": [
-    {
-     "outlet": "Motley Fool",
-     "title": "Chip Stocks Rebound Sharply on Broad AI Enthusiasm",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-chip-stocks-rebound-sharply-on-broad-ai-enthusiasm/"
-    },
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    }
-   ],
-   "missing": false
-  },
-  {
-   "ticker": "ASML",
-   "name": "ASML Holding N.V.",
-   "close": 1325.82,
-   "prev_close": 1303.08,
-   "pct_change": 1.75,
-   "market_cap": 510994442799.0,
+   "close": 427.78,
+   "prev_close": 424.54,
+   "pct_change": 0.76,
+   "market_cap": 708539487717.0,
    "mover": false,
    "reason": "",
    "sources": [],
    "missing": false
   },
   {
-   "ticker": "INTC",
-   "name": "Intel Corporation",
-   "close": 57.4,
-   "prev_close": 54.47,
-   "pct_change": 5.38,
-   "market_cap": 303362999001.0,
-   "mover": true,
-   "reason": "No clear company-specific news; Intel participated in a broad chip rebound after Thanksgiving, a session Motley Fool also described as lacking a company-specific catalyst.",
-   "sources": [
-    {
-     "outlet": "Motley Fool",
-     "title": "Chip Stocks Rebound Sharply on Broad AI Enthusiasm",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-chip-stocks-rebound-sharply-on-broad-ai-enthusiasm/"
-    },
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    }
-   ],
-   "missing": false
-  },
-  {
-   "ticker": "PLTR",
-   "name": "Palantir Technologies Inc.",
-   "close": 172.17,
-   "prev_close": 163.59,
-   "pct_change": 5.24,
-   "market_cap": 413561547109.0,
-   "mover": true,
-   "reason": "Poland's defence ministry signed a five-year, roughly $300 million contract on Friday for Palantir's Maven Smart System, an AI tool to help military commanders make decisions. Minister Władysław Kosiniak-Kamysz said all keys, servers and information will remain the exclusive property of the Polish Armed Forces.",
-   "sources": [
-    {
-     "outlet": "Poland Ministry of National Defence",
-     "title": "Wojsko Polskie sięga po nowoczesne i sprawdzone technologie wykorzystujące sztuczną inteligencję",
-     "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje"
-    },
-    {
-     "outlet": "Reuters",
-     "title": "Poland signs contract with Palantir worth $300 mln over 5 years",
-     "url": "https://www.reuters.com/5f374b32b07b/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/"
-    },
-    {
-     "outlet": "X (@PalantirTech)",
-     "title": "Palantir says it is proud to stand with Poland as it adopts Maven Smart System",
-     "url": "https://x.com/PalantirTech/status/2126281506024792449"
-    }
-   ],
+   "ticker": "ASML",
+   "name": "ASML Holding N.V.",
+   "close": 1316.13,
+   "prev_close": 1325.82,
+   "pct_change": -0.73,
+   "market_cap": 507259773868.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "COST",
    "name": "Costco Wholesale Corporation",
-   "close": 1097.81,
-   "prev_close": 1086.81,
-   "pct_change": 1.01,
-   "market_cap": 486471848244.0,
+   "close": 1079.73,
+   "prev_close": 1097.81,
+   "pct_change": -1.65,
+   "market_cap": 478460017804.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
+   "missing": false
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies Inc.",
+   "close": 168.39,
+   "prev_close": 172.17,
+   "pct_change": -2.2,
+   "market_cap": 405735282492.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -489,68 +471,34 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "CSCO",
    "name": "Cisco Systems Inc.",
-   "close": 97.04,
-   "prev_close": 94.2,
-   "pct_change": 3.01,
-   "market_cap": 382588646668.0,
-   "mover": true,
-   "reason": "No clear company-specific news; Cisco eked out a 3% gain with the broader technology rebound.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    },
-    {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
-    }
-   ],
+   "close": 98.13,
+   "prev_close": 97.04,
+   "pct_change": 1.12,
+   "market_cap": 386872425817.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
-   "ticker": "AMAT",
-   "name": "Applied Materials Inc.",
-   "close": 322.04,
-   "prev_close": 311.18,
-   "pct_change": 3.49,
-   "market_cap": 255570125105.0,
+   "ticker": "INTC",
+   "name": "Intel Corporation",
+   "close": 59.2,
+   "prev_close": 57.4,
+   "pct_change": 3.14,
+   "market_cap": 314647995691.0,
    "mover": true,
-   "reason": "No clear company-specific news; Applied Materials advanced with other semiconductor-equipment stocks as the PHLX Semiconductor Index rose 4.69%.",
+   "reason": "No clear company-specific news; Intel rose with the broader semiconductor rebound as the PHLX Semiconductor Index gained 2.74%.",
    "sources": [
     {
      "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+     "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
     },
     {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
-    }
-   ],
-   "missing": false
-  },
-  {
-   "ticker": "LRCX",
-   "name": "Lam Research Corporation",
-   "close": 192.69,
-   "prev_close": 185.01,
-   "pct_change": 4.15,
-   "market_cap": 240702763617.0,
-   "mover": true,
-   "reason": "No clear company-specific news; Lam Research bounced with other chip-equipment names after recent weakness tied to China export-control concerns.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    },
-    {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
+     "outlet": "Investopedia",
+     "title": "Nasdaq, S&P 500 Surge to Start Week as Market Extends AI Rally; Major Indexes Post Losses for November",
+     "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712"
     }
    ],
    "missing": false
@@ -558,68 +506,33 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "PANW",
    "name": "Palo Alto Networks Inc.",
-   "close": 366.76,
-   "prev_close": 356.14,
-   "pct_change": 2.98,
-   "market_cap": 300172197973.0,
-   "mover": false,
-   "reason": "",
-   "sources": [],
+   "close": 403.96,
+   "prev_close": 366.76,
+   "pct_change": 10.14,
+   "market_cap": 331651144154.0,
+   "mover": true,
+   "reason": "Shares rebounded after last week's selloff on a former regional vice president's lawsuit alleging executives endorsed practices that inflated revenue — claims Palo Alto Networks called completely meritless. Investors looked past the legal headlines and back to the Nov. 18 fiscal first-quarter beat, a raised full-year outlook, and the $4.5 billion deal to acquire Applied Compute.",
+   "sources": [
+    {
+     "outlet": "Benzinga",
+     "title": "Why Is Palo Alto Networks Stock Surging on Monday?",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63720250/why-is-palo-alto-networks-stock-surging-on-monday-2"
+    },
+    {
+     "outlet": "Investing.com",
+     "title": "Why is Palo Alto Networks stock surging today?",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5056340"
+    }
+   ],
    "missing": false
   },
   {
    "ticker": "TXN",
    "name": "Texas Instruments Incorporated",
-   "close": 281.85,
-   "prev_close": 270.19,
-   "pct_change": 4.32,
-   "market_cap": 257546167133.0,
-   "mover": true,
-   "reason": "No clear company-specific news; Texas Instruments advanced with the broader semiconductor rebound.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    },
-    {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
-    }
-   ],
-   "missing": false
-  },
-  {
-   "ticker": "CRWD",
-   "name": "CrowdStrike Holdings Inc.",
-   "close": 217.2,
-   "prev_close": 209.3,
-   "pct_change": 3.77,
-   "market_cap": 222398649755.0,
-   "mover": true,
-   "reason": "No clear company-specific news; CrowdStrike rose with the broader technology rebound in the half-day session.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    },
-    {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
-    }
-   ],
-   "missing": false
-  },
-  {
-   "ticker": "NFLX",
-   "name": "Netflix Inc.",
-   "close": 60.93,
-   "prev_close": 59.41,
-   "pct_change": 2.56,
-   "market_cap": 250198441599.0,
+   "close": 284.44,
+   "prev_close": 281.85,
+   "pct_change": 0.92,
+   "market_cap": 259912825286.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -628,120 +541,82 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "AMGN",
    "name": "Amgen Inc.",
-   "close": 474.08,
-   "prev_close": 469.24,
-   "pct_change": 1.03,
-   "market_cap": 256302807560.0,
+   "close": 466.52,
+   "prev_close": 474.08,
+   "pct_change": -1.59,
+   "market_cap": 252346029519.0,
    "mover": false,
    "reason": "",
    "sources": [],
    "missing": false
   },
   {
-   "ticker": "ARM",
-   "name": "Arm Holdings plc",
-   "close": 171.55,
-   "prev_close": 161.51,
-   "pct_change": 6.22,
-   "market_cap": 182538678319.0,
-   "mover": true,
-   "reason": "No clear company-specific news; Arm rose with other semiconductor names as investors returned to beaten-down AI-linked shares.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    },
-    {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
-    }
-   ],
+   "ticker": "AMAT",
+   "name": "Applied Materials Inc.",
+   "close": 331.63,
+   "prev_close": 322.04,
+   "pct_change": 2.98,
+   "market_cap": 263180716914.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
+   "missing": false
+  },
+  {
+   "ticker": "NFLX",
+   "name": "Netflix Inc.",
+   "close": 61.58,
+   "prev_close": 60.93,
+   "pct_change": 1.07,
+   "market_cap": 252867555359.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "LIN",
    "name": "Linde plc",
-   "close": 532.61,
-   "prev_close": 524.61,
-   "pct_change": 1.52,
-   "market_cap": 245522640841.0,
+   "close": 530.34,
+   "prev_close": 532.61,
+   "pct_change": -0.43,
+   "market_cap": 243470510380.0,
    "mover": false,
    "reason": "",
    "sources": [],
    "missing": false
   },
   {
-   "ticker": "KLAC",
-   "name": "KLA Corporation",
-   "close": 140.86,
-   "prev_close": 134.2,
-   "pct_change": 4.96,
-   "market_cap": 183823223301.0,
-   "mover": true,
-   "reason": "No clear company-specific news; KLA rose with other semiconductor-equipment names as the PHLX Semiconductor Index gained 4.69%.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    },
-    {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
-    }
-   ],
+   "ticker": "LRCX",
+   "name": "Lam Research Corporation",
+   "close": 198.08,
+   "prev_close": 192.69,
+   "pct_change": 2.8,
+   "market_cap": 247435790832.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
-   "ticker": "SHOP",
-   "name": "Shopify Inc.",
-   "close": 141.78,
-   "prev_close": 133.4,
-   "pct_change": 6.28,
-   "market_cap": 183720086214.0,
+   "ticker": "CRWD",
+   "name": "CrowdStrike Holdings Inc.",
+   "close": 235.24,
+   "prev_close": 217.2,
+   "pct_change": 8.31,
+   "market_cap": 242437534667.0,
    "mover": true,
-   "reason": "Shopify jumped as Black Friday kicked off the holiday online-shopping stretch, with e-commerce names rising alongside the broader tech rebound. Adobe forecast about $12.9 billion in U.S. online spending on Friday.",
+   "reason": "At AWS re:Invent, CrowdStrike said Falcon Cloud Security had surpassed $1 billion in ending ARR and announced new tools to secure AI workloads across hybrid and multicloud environments, including runtime detection and protection for AI agents.",
    "sources": [
     {
-     "outlet": "Benzinga",
-     "title": "Why Is Shopify Stock Surging on Friday?",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63678866/why-is-shopify-stock-surging-on-friday"
+     "outlet": "CrowdStrike",
+     "title": "CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR, Introduces New Innovations to Secure AI Across the Cloud",
+     "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-cloud-security-surpasses-1-billion-ending-arr/"
     },
     {
-     "outlet": "Investor's Business Daily",
-     "title": "Amazon Stock Leads E-Commerce Stocks Higher On Black Friday",
-     "url": "https://www.investors.com/news/technology/amazon-stock-black-friday-deals-ecommerce-stocks-to-watch/"
-    },
-    {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
-    }
-   ],
-   "missing": false
-  },
-  {
-   "ticker": "ADI",
-   "name": "Analog Devices Inc.",
-   "close": 346.0,
-   "prev_close": 333.11,
-   "pct_change": 3.87,
-   "market_cap": 167659651362.0,
-   "mover": true,
-   "reason": "No clear company-specific news today; Analog Devices continued to rebound with other chip names after its sharp drop earlier in the week on weak guidance.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    },
-    {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
+     "outlet": "X (@CrowdStrike)",
+     "title": "Falcon Cloud Security updates at AWS re:Invent",
+     "url": "https://x.com/CrowdStrike/status/2127387693613023562"
     }
    ],
    "missing": false
@@ -749,10 +624,22 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "GILD",
    "name": "Gilead Sciences Inc.",
-   "close": 177.0,
-   "prev_close": 176.74,
-   "pct_change": 0.15,
-   "market_cap": 219472061627.0,
+   "close": 175.06,
+   "prev_close": 177.0,
+   "pct_change": -1.1,
+   "market_cap": 217133674739.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
+   "missing": false
+  },
+  {
+   "ticker": "PEP",
+   "name": "PepsiCo Inc.",
+   "close": 142.19,
+   "prev_close": 144.6,
+   "pct_change": -1.67,
+   "market_cap": 196002676483.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -761,103 +648,80 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "QCOM",
    "name": "QUALCOMM Incorporated",
-   "close": 179.27,
-   "prev_close": 168.66,
-   "pct_change": 6.29,
-   "market_cap": 188275435786.0,
+   "close": 170.73,
+   "prev_close": 179.27,
+   "pct_change": -4.76,
+   "market_cap": 182681091075.0,
    "mover": true,
-   "reason": "No clear company-specific news; Qualcomm rose with the broader semiconductor rebound in the holiday-shortened session.",
+   "reason": "No clear company-specific news; Qualcomm gave back part of last week's sharp rebound — it had climbed from $149.94 on Nov. 20 to $179.27 on Friday — even as the PHLX Semiconductor Index rose 2.74%.",
    "sources": [
     {
-     "outlet": "Motley Fool",
-     "title": "Chip Stocks Rebound Sharply on Broad AI Enthusiasm",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-chip-stocks-rebound-sharply-on-broad-ai-enthusiasm/"
-    },
-    {
      "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+     "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
     }
    ],
    "missing": false
   },
   {
-   "ticker": "SNDK",
-   "name": "Sandisk Corporation",
-   "close": 85.36,
-   "prev_close": 73.61,
-   "pct_change": 15.96,
-   "market_cap": 99241364550.0,
+   "ticker": "KLAC",
+   "name": "KLA Corporation",
+   "close": 145.97,
+   "prev_close": 140.86,
+   "pct_change": 3.63,
+   "market_cap": 190193427403.0,
    "mover": true,
-   "reason": "Sandisk led the session, rebounding with other memory and AI-storage names after this month's sharp selloff. Reuters highlighted it among the day's biggest AI-beneficiary gainers, and there was no separate company release.",
+   "reason": "No clear company-specific news; KLA rose with other semiconductor-equipment names as the PHLX Semiconductor Index gained 2.74%.",
    "sources": [
     {
      "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+     "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
     },
     {
-     "outlet": "Motley Fool",
-     "title": "Sandisk Surges 16% as Memory Stocks Rebound From AI-Driven Selloff",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-sandisk-surges-16-as-memory-stocks-rebound-from-ai-driven-selloff/"
+     "outlet": "Investopedia",
+     "title": "Nasdaq, S&P 500 Surge to Start Week as Market Extends AI Rally; Major Indexes Post Losses for November",
+     "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712"
     }
    ],
    "missing": false
   },
   {
-   "ticker": "MRVL",
-   "name": "Marvell Technology Inc.",
-   "close": 140.54,
-   "prev_close": 130.93,
-   "pct_change": 7.34,
-   "market_cap": 123239522180.0,
-   "mover": true,
-   "reason": "No clear company-specific news; Marvell was one of the chipmakers Reuters named as recovering after this month's selloff, alongside a 4.69% rise in the PHLX Semiconductor Index.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    },
-    {
-     "outlet": "Schwab Network",
-     "title": "Stocks Stage Black Friday Rally as Tech Rebounds, Volatility Retreats",
-     "url": "https://schwabnetwork.com/articles/closing-bell-stocks-stage-black-friday-rally-as-tech-rebounds-volatility-retreats"
-    }
-   ],
-   "missing": false
-  },
-  {
-   "ticker": "PEP",
-   "name": "PepsiCo Inc.",
-   "close": 144.6,
-   "prev_close": 143.93,
-   "pct_change": 0.47,
-   "market_cap": 197052380110.0,
+   "ticker": "ARM",
+   "name": "Arm Holdings plc",
+   "close": 171.32,
+   "prev_close": 171.55,
+   "pct_change": -0.13,
+   "market_cap": 182315202897.0,
    "mover": false,
    "reason": "",
    "sources": [],
    "missing": false
   },
   {
-   "ticker": "STX",
-   "name": "Seagate Technology Holdings PLC",
-   "close": 509.66,
-   "prev_close": 472.33,
-   "pct_change": 7.9,
-   "market_cap": 116568702416.0,
+   "ticker": "SHOP",
+   "name": "Shopify Inc.",
+   "close": 136.86,
+   "prev_close": 141.78,
+   "pct_change": -3.47,
+   "market_cap": 176073405000.0,
    "mover": true,
-   "reason": "No clear company-specific news; Seagate rose with other data-storage and semiconductor names as the PHLX Semiconductor Index jumped 4.69% in the Black Friday rebound.",
+   "reason": "In the first full session after the holiday, investors sold the stock after CEO Tobi Lütke said Shopify merchants rang up a record $7.6 billion in Black Friday sales, up 21%. Deutsche Bank analyst Bhavin Shah said the figure may be viewed slightly negatively because it equals 4.8% of the Street's fourth-quarter GMV consensus, down from 5.0% a year earlier, and growth slowed from 2025's 27% pace.",
    "sources": [
     {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+     "outlet": "X (@tobi)",
+     "title": "Big Black Friday for Shopify merchants: $7.6B in sales on Friday",
+     "url": "https://x.com/tobi/status/2126679131991789975"
+    },
+    {
+     "outlet": "Investing.com",
+     "title": "Why is Shopify stock sliding today?",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-shopify-stock-sliding-today-93CH-5056373"
     },
     {
      "outlet": "Motley Fool",
-     "title": "Sandisk Surges 16% as Memory Stocks Rebound From AI-Driven Selloff",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-sandisk-surges-16-as-memory-stocks-rebound-from-ai-driven-selloff/"
+     "title": "Why Shopify Stock Is Down Today",
+     "url": "https://www.fool.com/investing/2026/11/30/why-shopify-stock-is-down-today/"
     }
    ],
    "missing": false
@@ -865,10 +729,22 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "TMUS",
    "name": "T-Mobile US Inc.",
-   "close": 170.19,
-   "prev_close": 166.25,
-   "pct_change": 2.37,
-   "market_cap": 180277609663.0,
+   "close": 169.1,
+   "prev_close": 170.19,
+   "pct_change": -0.64,
+   "market_cap": 179122995651.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
+   "missing": false
+  },
+  {
+   "ticker": "ADI",
+   "name": "Analog Devices Inc.",
+   "close": 350.87,
+   "prev_close": 346.0,
+   "pct_change": 1.41,
+   "market_cap": 169356670672.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -877,47 +753,24 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "ISRG",
    "name": "Intuitive Surgical Inc.",
-   "close": 430.18,
-   "prev_close": 427.18,
-   "pct_change": 0.7,
-   "market_cap": 149119188826.0,
+   "close": 428.83,
+   "prev_close": 430.18,
+   "pct_change": -0.31,
+   "market_cap": 148651223466.0,
    "mover": false,
    "reason": "",
    "sources": [],
    "missing": false
   },
   {
-   "ticker": "WDC",
-   "name": "Western Digital Corporation",
-   "close": 292.11,
-   "prev_close": 272.45,
-   "pct_change": 7.22,
-   "market_cap": 109343563611.0,
-   "mover": true,
-   "reason": "No clear company-specific news; Western Digital advanced with Seagate and other memory and storage names as investors bought back AI-linked shares.",
-   "sources": [
-    {
-     "outlet": "Motley Fool",
-     "title": "Sandisk Surges 16% as Memory Stocks Rebound From AI-Driven Selloff",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-sandisk-surges-16-as-memory-stocks-rebound-from-ai-driven-selloff/"
-    },
-    {
-     "outlet": "Reuters",
-     "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-    }
-   ],
-   "missing": false
-  },
-  {
    "ticker": "VRTX",
    "name": "Vertex Pharmaceuticals Incorporated",
-   "close": 534.57,
-   "prev_close": 564.12,
-   "pct_change": -5.24,
-   "market_cap": 135492607999.0,
+   "close": 517.73,
+   "prev_close": 534.57,
+   "pct_change": -3.15,
+   "market_cap": 131264053209.0,
    "mover": true,
-   "reason": "Vertex fell on the first trading session after it said the FDA had extended the review of povetacicept, its experimental IgA nephropathy drug, pushing the decision deadline to no later than February 28, 2027 from November 30. The agency treated an information request as a major amendment; Citi's Geoffrey Meacham said the stock faced near-term pressure as expectations reset but did not see the delay as thesis-changing.",
+   "reason": "Shares extended Friday's drop after the FDA delayed its decision on povetacicept, Vertex's experimental IgA nephropathy drug, to no later than Feb. 28, 2027 from the original Nov. 30 PDUFA date. The agency treated an information request as a major amendment.",
    "sources": [
     {
      "outlet": "Vertex Pharmaceuticals",
@@ -930,6 +783,42 @@ window.DASHBOARD_DATA = {
      "url": "https://www.investing.com/news/stock-market-news/vertex-pharma-falls-after-fda-extends-review-of-kidney-disease-drug-5053713"
     }
    ],
+   "missing": false
+  },
+  {
+   "ticker": "APP",
+   "name": "Applovin Corporation",
+   "close": 408.9,
+   "prev_close": 399.21,
+   "pct_change": 2.43,
+   "market_cap": 135477594483.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
+   "missing": false
+  },
+  {
+   "ticker": "SNY",
+   "name": "Sanofi ADS",
+   "close": 53.71,
+   "prev_close": 53.34,
+   "pct_change": 0.69,
+   "market_cap": 130990856044.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
+   "missing": false
+  },
+  {
+   "ticker": "ADP",
+   "name": "Automatic Data Processing Inc.",
+   "close": 315.16,
+   "prev_close": 319.43,
+   "pct_change": -1.34,
+   "market_cap": 124412386888.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   }
  ]
