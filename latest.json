@@ -1,621 +1,698 @@
 {
-  "session_date": "2026-12-03",
-  "generated_at": "2026-12-04T06:25:45+08:00",
+  "session_date": "2026-12-04",
+  "generated_at": "2026-12-05T06:36:42+08:00",
   "threshold_pct": 3,
-  "market_context": "The Nasdaq-100 rose 0.89% to 27,610.99 (QQQ +0.89% to $672.16) as semiconductor and cybersecurity stocks rallied; the PHLX Semiconductor Index jumped 3.90%, the Nasdaq Composite gained 0.34% to 24,773.02 and the S&P 500 0.06% to 7,405.98, while the Dow slipped 0.20% to 51,156.87, snapping a seven-day winning streak. Nvidia fell 0.76% as CEO Jensen Huang testified before the Senate Banking Committee, and cyber names surged after the NSA and a group of major tech companies urged a faster shift to post-quantum encryption.",
-  "market_cap_basis": "Shares outstanding x 2026-12-03 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes.",
+  "market_context": "The Nasdaq-100 fell 2.59% to 26,895.39 (QQQ −2.64% to $654.41) as AI and semiconductor stocks sold off; the PHLX Semiconductor Index plunged 6.40%, the Nasdaq Composite dropped 2.37% to 24,186.78 and the S&P 500 1.47% to 7,297.07, while the Dow slipped 0.77% to 50,760.79. Catalysts included a Wall Street Journal report that OpenAI’s annualized revenue stalled near $50 billion (~20% below its Q4 target), a Semafor report that Nvidia was likely to delay its 10-Q filing, fallout from CEO Jensen Huang’s Senate testimony, and a weak November jobs report (−6,000 payrolls).",
+  "market_cap_basis": "Shares outstanding x 2026-12-04 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes.",
   "stocks": [
     {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks Inc. Common Stock",
-      "close": 461.91,
-      "prev_close": 404.58,
-      "pct_change": 14.17,
-      "market_cap_usd": 379228102909,
+      "ticker": "ARM",
+      "name": "Arm Holdings plc American Depositary Shares",
+      "close": 161.39,
+      "prev_close": 179.63,
+      "pct_change": -10.15,
+      "market_cap_usd": 171747894153,
       "is_mover": true,
-      "reason": "Palo Alto Networks jumped with other cybersecurity stocks after the NSA advised national-security system operators to immediately accelerate the transition to post-quantum cryptography, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement urging organizations to adopt NIST PQC standards as soon as possible. Cloudflare CEO Matthew Prince wrote on X, “Do not ignore this. Do not underestimate it.”",
+      "reason": "Arm led the chip sell-off, falling more than 10% as short seller Hunterbrook Media’s Thursday report alleged SoftBank was propping up Arm’s growth with related-party payments (Hunterbrook Capital disclosed a short), while the broader AI/semiconductor complex sold off on OpenAI’s reported revenue stall and Nvidia filing fears.",
       "sources": [
         {
-          "outlet": "NSA",
-          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+          "outlet": "24/7 Wall St.",
+          "title": "Short Seller Hunterbrook Is Betting Against Arm Stock",
+          "url": "https://247wallst.com/investing/2026/12/04/short-seller-hunterbrook-is-betting-against-arm-stock/"
         },
         {
-          "outlet": "Anthropic",
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+          "outlet": "Benzinga",
+          "title": "Why Is Arm Stock Sinking Friday?",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63864985/why-is-arm-stock-sinking-friday"
         },
         {
-          "outlet": "X (@eastdakota)",
-          "title": "Do not ignore this. Do not underestimate it.",
-          "url": "https://x.com/eastdakota/status/2128329678633287903"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike Holdings Inc. Class A Common Stock",
-      "close": 271.62,
-      "prev_close": 239.25,
-      "pct_change": 13.53,
-      "market_cap_usd": 279930625935,
-      "is_mover": true,
-      "reason": "CrowdStrike surged alongside Palo Alto Networks and the broader cybersecurity group after the NSA’s Wednesday advisory to accelerate the shift to post-quantum cryptography and a late-night joint statement from major tech companies backing that guidance. Reuters reported CrowdStrike and Palo Alto Networks both rose more than 13%.",
-      "sources": [
-        {
-          "outlet": "NSA",
-          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-        },
-        {
-          "outlet": "Reuters",
-          "title": "NSA and Big Tech sound alarm over AI threat to encryption",
-          "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Stock market news for Dec. 3, 2026",
-          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
-        }
-      ]
-    },
-    {
-      "ticker": "ANT",
-      "name": "Anthropic PBC Class A Common Stock",
-      "close": 121.04,
-      "prev_close": 111.78,
-      "pct_change": 8.28,
-      "market_cap_usd": 1600105561022,
-      "is_mover": true,
-      "reason": "Anthropic rose 8% and closed at $121.04, above its $111.50 Nov. 19 debut open, after joining a late-Wednesday joint statement with Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle supporting the NSA’s call to accelerate adoption of NIST post-quantum cryptography standards. The move came as cybersecurity stocks rallied on the encryption warning; Anthropic had said Monday that a Claude model found theoretical weaknesses in math problems tied to cryptography.",
-      "sources": [
-        {
-          "outlet": "Anthropic",
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-        },
-        {
-          "outlet": "X (@AnthropicAI)",
-          "title": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography",
-          "url": "https://x.com/AnthropicAI/status/2128328091781226844"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Anthropic rises 8%, closing above $111.50 debut price",
-          "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html"
-        }
-      ]
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco Systems Inc. Common Stock (DE)",
-      "close": 109.06,
-      "prev_close": 101.44,
-      "pct_change": 7.51,
-      "market_cap_usd": 429963385265,
-      "is_mover": true,
-      "reason": "Cisco climbed with cybersecurity and networking names as the NSA’s guidance to accelerate the post-quantum cryptography transition raised expectations for a broader encryption hardware and software refresh cycle, where Cisco is seen as a beneficiary.",
-      "sources": [
-        {
-          "outlet": "NSA",
-          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-        },
-        {
-          "outlet": "Investing.com",
-          "title": "Why is Cisco Systems stock surging today?",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-surging-today-93CH-5064885"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Stock market news for Dec. 3, 2026",
-          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
         }
       ]
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices Inc. Common Stock",
-      "close": 490.43,
-      "prev_close": 457.75,
-      "pct_change": 7.14,
-      "market_cap_usd": 812307767458,
+      "close": 451.14,
+      "prev_close": 490.43,
+      "pct_change": -8.01,
+      "market_cap_usd": 747231090233,
       "is_mover": true,
-      "reason": "AMD rallied as investors rotated within semiconductors while Nvidia slipped 0.76% during CEO Jensen Huang’s Senate Banking Committee testimony. The move also followed recent company-specific catalysts: CFO Jean Hu told a UBS conference this week that AMD expects more than 80% revenue growth in 2027, and on Wednesday AMD and HPE expanded their AI rack-scale partnership, with HPE among the first OEMs to ship AMD’s Helios systems.",
+      "reason": "AMD slid with the semiconductor complex after OpenAI’s reported revenue stall and Semafor’s report that Nvidia was likely to delay its 10-Q, renewing AI-demand and chip-spending jitters across GPU peers.",
       "sources": [
         {
-          "outlet": "CNBC",
-          "title": "Stock market news for Dec. 3, 2026",
-          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+          "outlet": "Semafor",
+          "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
         },
         {
-          "outlet": "AMD",
-          "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
-          "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers"
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
         },
         {
-          "outlet": "Investing.com",
-          "title": "Why is Advanced Micro Devices stock rallying today?",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-rallying-today-93CH-5064933"
+          "outlet": "Fast Company",
+          "title": "Chip stocks down today: Nvidia scandal, OpenAI report drag shares",
+          "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares"
         }
       ]
     },
     {
-      "ticker": "SKHY",
-      "name": "SK hynix Inc. American Depositary Shares",
-      "close": 140.42,
-      "prev_close": 131.38,
-      "pct_change": 6.88,
-      "market_cap_usd": 1023472921754,
+      "ticker": "AVGO",
+      "name": "Broadcom Inc. Common Stock",
+      "close": 317.18,
+      "prev_close": 344.08,
+      "pct_change": -7.82,
+      "market_cap_usd": 1514099903370,
       "is_mover": true,
-      "reason": "SK hynix rose with other memory stocks after IDC said the global memory shortage should last through 2027, with prices still expected to rise 20–30% this quarter and supply relief unlikely before the second half of 2028. Goldman Sachs’s upgrade of peer Micron to Buy also supported the group.",
+      "reason": "Broadcom fell with other AI chip names as investors digested the Wall Street Journal’s OpenAI revenue miss and Semafor’s Nvidia 10-Q delay report; no clear company-specific catalyst beyond the sector move.",
       "sources": [
         {
-          "outlet": "IDC",
-          "title": "Smartphones and PCs Forecast to Drop by Double Digits in 2027",
-          "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/"
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
         },
         {
-          "outlet": "TipRanks",
-          "title": "Why Micron, SanDisk, and SK Hynix Stocks Are Gaining in Premarket Trading Today (Dec. 3)",
-          "url": "https://www.tipranks.com/news/why-micron-sandisk-and-sk-hynix-stocks-are-gaining-in-premarket-trading-today-dec-3"
+          "outlet": "Semafor",
+          "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
         },
         {
-          "outlet": "CNBC",
-          "title": "Goldman Sachs sees a comeback in this beaten-down chip stock",
-          "url": "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html"
+          "outlet": "Fast Company",
+          "title": "Chip stocks down today: Nvidia scandal, OpenAI report drag shares",
+          "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares"
         }
       ]
     },
     {
-      "ticker": "LRCX",
-      "name": "Lam Research Corporation Common Stock",
-      "close": 210.94,
-      "prev_close": 199.11,
-      "pct_change": 5.94,
-      "market_cap_usd": 263500130451,
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation Common Stock",
+      "close": 138.81,
+      "prev_close": 150.57,
+      "pct_change": -7.81,
+      "market_cap_usd": 3345320819052,
       "is_mover": true,
-      "reason": "Lam Research climbed with chip-equipment peers after Goldman Sachs, in its 2027 semiconductor outlook, called wafer-fab equipment “the key segment where growth is likely to accelerate in 2027,” forecasting 40% WFE growth in both 2026 and 2027 and saying it is bullish on Applied Materials and Lam Research. The PHLX Semiconductor Index jumped 3.9%.",
+      "reason": "Nvidia dropped nearly 8% after Semafor reported the company was likely to delay its 10-Q filing (sources said advisers had not finalized it ahead of the Dec. 4 deadline), compounding pressure from CEO Jensen Huang’s Senate testimony and the OpenAI revenue-stall report; after the close, Nvidia confirmed a delay citing material weaknesses.",
       "sources": [
         {
-          "outlet": "Investing.com",
-          "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-          "url": "https://www.investing.com/news/stock-market-news/goldman-shuffles-chip-ratings-micron-mks-up-nxp-onsemi-camtek-down-5064440"
+          "outlet": "Semafor",
+          "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
         },
         {
-          "outlet": "Nasdaq",
-          "title": "PHLX Semiconductor Index overview, Dec. 3, 2026",
-          "url": "https://indexes.nasdaq.com/Index/Overview/SOX"
-        }
-      ]
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology Inc. Common Stock",
-      "close": 761.1,
-      "prev_close": 719.51,
-      "pct_change": 5.78,
-      "market_cap_usd": 862135188011,
-      "is_mover": true,
-      "reason": "Goldman Sachs upgraded Micron to Buy from Neutral, with analyst James Schneider calling current levels a “compelling tactical entry point” after a pullback, while cutting the 12-month price target to $1,100 from $1,250. He expects tight DRAM supply and demand to persist in 2027. A fresh IDC outlook that the memory shortage should last through 2027 also lifted memory shares.",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "title": "Goldman Sachs sees a comeback in this beaten-down chip stock",
-          "url": "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html"
+          "outlet": "X (@rogoswami)",
+          "title": "Nvidia expected to delay its 10-Q filing, sources say",
+          "url": "https://x.com/rogoswami/status/2128851526462349652"
         },
         {
-          "outlet": "Investing.com",
-          "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-          "url": "https://www.investing.com/news/stock-market-news/goldman-shuffles-chip-ratings-micron-mks-up-nxp-onsemi-camtek-down-5064440"
-        },
-        {
-          "outlet": "IDC",
-          "title": "Smartphones and PCs Forecast to Drop by Double Digits in 2027",
-          "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/"
-        }
-      ]
-    },
-    {
-      "ticker": "APP",
-      "name": "Applovin Corporation Class A Common Stock",
-      "close": 400.83,
-      "prev_close": 422.37,
-      "pct_change": -5.1,
-      "market_cap_usd": 132803822910,
-      "is_mover": true,
-      "reason": "AppLovin fell with software and ad-tech names after Salesforce issued weaker-than-expected fiscal fourth-quarter revenue guidance, renewing concerns about growth across the sector. Profit-taking after AppLovin’s sharp rally from late-October lows added pressure.",
-      "sources": [
-        {
-          "outlet": "Reuters",
-          "title": "Salesforce tumbles on gloomy outlook, drags down software stocks",
-          "url": "https://www.investing.com/news/stock-market-news/salesforce-tumbles-snowflake-surges-as-investors-weigh-ai-payoffs-5064446"
-        },
-        {
-          "outlet": "Investing.com",
-          "title": "Why is Applovin stock sliding today?",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-applovin-stock-sliding-today-93CH-5065267"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Stock market news for Dec. 3, 2026",
-          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
-        }
-      ]
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA Corporation Common Stock",
-      "close": 154.29,
-      "prev_close": 146.96,
-      "pct_change": 4.99,
-      "market_cap_usd": 201034064477,
-      "is_mover": true,
-      "reason": "KLA rose with other semiconductor-equipment names after Goldman Sachs forecast 40% wafer-fab-equipment spending growth in both 2026 and 2027 and called the group the key segment likely to accelerate in 2027. The PHLX Semiconductor Index jumped 3.9%. No KLA-specific company news was found.",
-      "sources": [
-        {
-          "outlet": "Investing.com",
-          "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-          "url": "https://www.investing.com/news/stock-market-news/goldman-shuffles-chip-ratings-micron-mks-up-nxp-onsemi-camtek-down-5064440"
-        },
-        {
-          "outlet": "Nasdaq",
-          "title": "PHLX Semiconductor Index overview, Dec. 3, 2026",
-          "url": "https://indexes.nasdaq.com/Index/Overview/SOX"
-        }
-      ]
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V. New York Registry Shares",
-      "close": 1368.22,
-      "prev_close": 1311.45,
-      "pct_change": 4.33,
-      "market_cap_usd": 527336167678,
-      "is_mover": true,
-      "reason": "ASML advanced with chip-equipment peers as Goldman Sachs forecast 40% wafer-fab-equipment spending growth in 2026 and 2027 and said it is bullish on the equipment group, specifically naming Applied Materials and Lam Research. The PHLX Semiconductor Index jumped 3.9%.",
-      "sources": [
-        {
-          "outlet": "Investing.com",
-          "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-          "url": "https://www.investing.com/news/stock-market-news/goldman-shuffles-chip-ratings-micron-mks-up-nxp-onsemi-camtek-down-5064440"
-        },
-        {
-          "outlet": "Nasdaq",
-          "title": "PHLX Semiconductor Index overview, Dec. 3, 2026",
-          "url": "https://indexes.nasdaq.com/Index/Overview/SOX"
+          "outlet": "MarketWatch",
+          "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
         }
       ]
     },
     {
       "ticker": "INTC",
       "name": "Intel Corporation Common Stock",
-      "close": 63.06,
-      "prev_close": 60.5,
-      "pct_change": 4.23,
-      "market_cap_usd": 335163898389,
+      "close": 58.51,
+      "prev_close": 63.06,
+      "pct_change": -7.22,
+      "market_cap_usd": 310980632812,
       "is_mover": true,
-      "reason": "Intel rose with other chipmakers as the PHLX Semiconductor Index jumped 3.9%. StreetInsider also pointed to this week’s UBS conference, where management said Intel’s custom-chip annualized revenue run rate had grown to more than $5 billion and that demand for server chips is expected to exceed supply through the first half of 2027.",
+      "reason": "Intel fell with the semiconductor complex as the PHLX Semiconductor Index dropped about 6% on OpenAI demand worries and Nvidia filing fears; no clear company-specific news beyond the sector sell-off.",
       "sources": [
         {
-          "outlet": "CNBC",
-          "title": "Stock market news for Dec. 3, 2026",
-          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+          "outlet": "Fast Company",
+          "title": "Chip stocks down today: Nvidia scandal, OpenAI report drag shares",
+          "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares"
         },
         {
-          "outlet": "StreetInsider",
-          "title": "Intel stock rises after UBS conference boosts foundry outlook",
-          "url": "https://www.streetinsider.com/Investing/Intel+stock+rises+after+UBS+conference+boosts+foundry-outlook/27432797.html"
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
         },
         {
-          "outlet": "Nasdaq",
-          "title": "PHLX Semiconductor Index overview, Dec. 3, 2026",
-          "url": "https://indexes.nasdaq.com/Index/Overview/SOX"
+          "outlet": "Semafor",
+          "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
         }
       ]
     },
     {
-      "ticker": "ADI",
-      "name": "Analog Devices Inc. Common Stock",
-      "close": 365.89,
-      "prev_close": 351.77,
-      "pct_change": 4.01,
-      "market_cap_usd": 176606479823,
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation Common Stock",
+      "close": 196.5,
+      "prev_close": 210.94,
+      "pct_change": -6.85,
+      "market_cap_usd": 245462098390,
       "is_mover": true,
-      "reason": "No clear company-specific news; Analog Devices rose with semiconductor and analog peers after Goldman Sachs said analog is in the early-to-middle innings of a cyclical recovery led by industrial demand and upgraded peer Texas Instruments to Neutral from Sell. The PHLX Semiconductor Index jumped 3.9%.",
+      "reason": "Lam Research sold off with semiconductor equipment peers as the PHLX Semiconductor Index plunged ~6% on AI-demand jitters from the OpenAI revenue report and Nvidia’s expected filing delay.",
       "sources": [
         {
-          "outlet": "Investing.com",
-          "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-          "url": "https://www.investing.com/news/stock-market-news/goldman-shuffles-chip-ratings-micron-mks-up-nxp-onsemi-camtek-down-5064440"
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
         },
         {
-          "outlet": "Nasdaq",
-          "title": "PHLX Semiconductor Index overview, Dec. 3, 2026",
-          "url": "https://indexes.nasdaq.com/Index/Overview/SOX"
+          "outlet": "Semafor",
+          "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+        },
+        {
+          "outlet": "Fast Company",
+          "title": "Chip stocks down today: Nvidia scandal, OpenAI report drag shares",
+          "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares"
         }
       ]
     },
     {
       "ticker": "AMAT",
       "name": "Applied Materials Inc. Common Stock",
-      "close": 344.08,
-      "prev_close": 331.23,
-      "pct_change": 3.88,
-      "market_cap_usd": 273060990286,
+      "close": 321.6,
+      "prev_close": 344.08,
+      "pct_change": -6.53,
+      "market_cap_usd": 255220935741,
       "is_mover": true,
-      "reason": "Applied Materials rose after Goldman Sachs said it is bullish on Applied Materials and Lam Research and forecast 40% wafer-fab-equipment spending growth in both 2026 and 2027, calling equipment the key semiconductor segment likely to accelerate next year. The PHLX Semiconductor Index jumped 3.9%.",
+      "reason": "Applied Materials fell alongside other chip-equipment names as AI infrastructure stocks sold off on OpenAI’s reported revenue stall and Nvidia filing concerns; no clear company-specific catalyst.",
       "sources": [
         {
-          "outlet": "Investing.com",
-          "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-          "url": "https://www.investing.com/news/stock-market-news/goldman-shuffles-chip-ratings-micron-mks-up-nxp-onsemi-camtek-down-5064440"
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
         },
         {
-          "outlet": "Nasdaq",
-          "title": "PHLX Semiconductor Index overview, Dec. 3, 2026",
-          "url": "https://indexes.nasdaq.com/Index/Overview/SOX"
+          "outlet": "Semafor",
+          "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+        },
+        {
+          "outlet": "Fast Company",
+          "title": "Chip stocks down today: Nvidia scandal, OpenAI report drag shares",
+          "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares"
+        }
+      ]
+    },
+    {
+      "ticker": "SKHY",
+      "name": "SK hynix Inc. American Depositary Shares",
+      "close": 132.32,
+      "prev_close": 140.42,
+      "pct_change": -5.77,
+      "market_cap_usd": 964434882984,
+      "is_mover": true,
+      "reason": "SK hynix ADRs fell with memory and AI chip peers after the OpenAI revenue-stall report hit semiconductor sentiment; Korean markets also sold off hard on the same OpenAI shock.",
+      "sources": [
+        {
+          "outlet": "TradingView",
+          "title": "SK hynix Stocks Fall 6.28% as Early Rally Fades on OpenAI Revenue Report",
+          "url": "https://www.tradingview.com/news/gurufocus:04872eee5094b:0-sk-hynix-stocks-fall-6-28-as-early-rally-fades-on-openai-revenue-report/"
+        },
+        {
+          "outlet": "Businesskorea",
+          "title": "KOSPI Falls 5.01%, KOSDAQ Drops 5.92% on OpenAI Shock",
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282981"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+        }
+      ]
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA Corporation Common Stock",
+      "close": 145.65,
+      "prev_close": 154.29,
+      "pct_change": -5.6,
+      "market_cap_usd": 189776469883,
+      "is_mover": true,
+      "reason": "KLA dropped with semiconductor equipment peers as the SOX index tumbled on AI-demand worries tied to OpenAI’s revenue miss and Nvidia’s expected 10-Q delay.",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+        },
+        {
+          "outlet": "Semafor",
+          "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+        },
+        {
+          "outlet": "Fast Company",
+          "title": "Chip stocks down today: Nvidia scandal, OpenAI report drag shares",
+          "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares"
+        }
+      ]
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp. Class A Common Stock",
+      "close": 132.01,
+      "prev_close": 138.74,
+      "pct_change": -4.85,
+      "market_cap_usd": 1792836194769,
+      "is_mover": true,
+      "reason": "SpaceX fell with AI-linked names after the Wall Street Journal reported OpenAI’s revenue run rate had stalled near $50 billion; Tesla’s chair also said SpaceX merger talks have not reached an agreement, though Motley Fool argued the AI exposure mattered more for the move.",
+      "sources": [
+        {
+          "outlet": "Motley Fool",
+          "title": "Why SpaceX Stock Is Down Today",
+          "url": "https://www.fool.com/investing/2026/12/04/why-spacex-stock-is-down-today/"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology Inc. Common Stock",
+      "close": 727.08,
+      "prev_close": 761.1,
+      "pct_change": -4.47,
+      "market_cap_usd": 823599116201,
+      "is_mover": true,
+      "reason": "Micron reversed recent strength and fell with memory/AI chip peers as OpenAI’s reported revenue stall and Nvidia filing worries hit semiconductor demand sentiment.",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+        },
+        {
+          "outlet": "Semafor",
+          "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+        },
+        {
+          "outlet": "Fast Company",
+          "title": "Chip stocks down today: Nvidia scandal, OpenAI report drag shares",
+          "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares"
+        }
+      ]
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices Inc. Common Stock",
+      "close": 350.09,
+      "prev_close": 365.89,
+      "pct_change": -4.32,
+      "market_cap_usd": 168980183660,
+      "is_mover": true,
+      "reason": "Analog Devices fell with the broader semiconductor group as the PHLX Semiconductor Index dropped ~6% on AI and chip-spending jitters; no clear company-specific catalyst.",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+        },
+        {
+          "outlet": "Fast Company",
+          "title": "Chip stocks down today: Nvidia scandal, OpenAI report drag shares",
+          "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares"
         }
       ]
     },
     {
       "ticker": "TXN",
       "name": "Texas Instruments Incorporated Common Stock",
-      "close": 294.63,
-      "prev_close": 284.85,
-      "pct_change": 3.43,
-      "market_cap_usd": 269224146835,
+      "close": 282.19,
+      "prev_close": 294.63,
+      "pct_change": -4.22,
+      "market_cap_usd": 257856842119,
       "is_mover": true,
-      "reason": "Goldman Sachs upgraded Texas Instruments to Neutral from Sell and raised its price target to $325 from $250. Analyst James Schneider said TI is poised to capture improving industrial demand, though the bank still sees limited upside. The stock also rose with the broader semiconductor bounce (SOX +3.9%).",
+      "reason": "Texas Instruments declined with semiconductor peers amid the OpenAI-driven AI sell-off and Nvidia filing scare; no clear company-specific news.",
       "sources": [
         {
-          "outlet": "Investing.com",
-          "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-          "url": "https://www.investing.com/news/stock-market-news/goldman-shuffles-chip-ratings-micron-mks-up-nxp-onsemi-camtek-down-5064440"
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
         },
         {
-          "outlet": "MarketBeat",
-          "title": "Texas Instruments (NASDAQ:TXN) Stock Lifted to “Neutral” by The Goldman Sachs Group",
-          "url": "https://www.marketbeat.com/instant-alerts/analyst-texas-instruments-nasdaq-txn-stock-lifted-to-neutral-by-the-goldman-sachs-group-2026-12-03/"
+          "outlet": "Fast Company",
+          "title": "Chip stocks down today: Nvidia scandal, OpenAI report drag shares",
+          "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares"
         }
       ]
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc American Depositary Shares",
-      "close": 179.63,
-      "prev_close": 173.82,
-      "pct_change": 3.34,
-      "market_cap_usd": 191158530157,
-      "is_mover": true,
-      "reason": "No clear company-specific news; Arm rose with the semiconductor group as the PHLX Semiconductor Index jumped 3.9% and peers including AMD, Intel and the chip-equipment names advanced.",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "title": "Stock market news for Dec. 3, 2026",
-          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
-        },
-        {
-          "outlet": "Nasdaq",
-          "title": "PHLX Semiconductor Index overview, Dec. 3, 2026",
-          "url": "https://indexes.nasdaq.com/Index/Overview/SOX"
-        }
-      ]
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms Inc. Class A Common Stock",
-      "close": 627.51,
-      "prev_close": 646.3,
-      "pct_change": -2.91,
-      "market_cap_usd": 1604066917596,
-      "is_mover": false
-    },
-    {
-      "ticker": "TMUS",
-      "name": "T-Mobile US Inc. Common Stock",
-      "close": 168.72,
-      "prev_close": 173.62,
-      "pct_change": -2.82,
-      "market_cap_usd": 178720466908,
-      "is_mover": false
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation Common Stock",
-      "close": 467.11,
-      "prev_close": 476.54,
-      "pct_change": -1.98,
-      "market_cap_usd": 3468849585444,
-      "is_mover": false
     },
     {
       "ticker": "QCOM",
       "name": "QUALCOMM Incorporated Common Stock",
-      "close": 169.03,
-      "prev_close": 166.6,
-      "pct_change": 1.46,
-      "market_cap_usd": 180862094383,
-      "is_mover": false
+      "close": 161.97,
+      "prev_close": 169.03,
+      "pct_change": -4.18,
+      "market_cap_usd": 173307897176,
+      "is_mover": true,
+      "reason": "Qualcomm sold off with chip stocks as investors fretted over AI demand after OpenAI’s revenue stall and Semafor’s Nvidia 10-Q delay report; no clear company-specific catalyst.",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+        },
+        {
+          "outlet": "Semafor",
+          "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+        },
+        {
+          "outlet": "Fast Company",
+          "title": "Chip stocks down today: Nvidia scandal, OpenAI report drag shares",
+          "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares"
+        }
+      ]
     },
     {
-      "ticker": "AMZN",
-      "name": "Amazon.com Inc. Common Stock",
-      "close": 258.78,
-      "prev_close": 262.47,
-      "pct_change": -1.41,
-      "market_cap_usd": 2798223971394,
-      "is_mover": false
+      "ticker": "ANT",
+      "name": "Anthropic PBC Class A Common Stock",
+      "close": 126.0,
+      "prev_close": 121.04,
+      "pct_change": 4.1,
+      "market_cap_usd": 1665674976568,
+      "is_mover": true,
+      "reason": "Anthropic rose about 4% after Nasdaq confirmed it will join the Nasdaq-100 before the Dec. 21 open under Fast Entry rules (announced Thursday evening); J.P. Morgan estimated roughly $12.7B of index-fund buying, and the stock held up while most AI peers sold off.",
+      "sources": [
+        {
+          "outlet": "Nasdaq",
+          "title": "Anthropic, PBC to Join the Nasdaq-100 Index; Inclusion to Coincide with Annual December Reconstitution",
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+        },
+        {
+          "outlet": "StockAnalysis",
+          "title": "Nasdaq confirms Anthropic will join the Nasdaq 100 on December 21, JPMorgan estimates $12.7B of index fund inflows",
+          "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-confirmed-december-21/"
+        },
+        {
+          "outlet": "X (@CNBC)",
+          "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+          "url": "https://x.com/CNBC/status/2128666800611070183"
+        }
+      ]
     },
     {
-      "ticker": "GILD",
-      "name": "Gilead Sciences Inc. Common Stock",
-      "close": 171.8,
-      "prev_close": 174.21,
-      "pct_change": -1.38,
-      "market_cap_usd": 213090177670,
-      "is_mover": false
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation Common Stock",
+      "close": 450.0,
+      "prev_close": 467.11,
+      "pct_change": -3.66,
+      "market_cap_usd": 3341787507015,
+      "is_mover": true,
+      "reason": "Microsoft fell as OpenAI’s reported revenue miss hit its closest AI partner, while coverage also cited a costly November Outlook outage (near $500M revenue hit) and broader AI-spending worries; Barron’s framed the move as investors questioning Microsoft’s OpenAI exposure.",
+      "sources": [
+        {
+          "outlet": "Barron's",
+          "title": "Microsoft Stock Was Dodging the AI Selloff. Not Anymore.",
+          "url": "https://www.barrons.com/articles/microsoft-stock-openai-revenue-ai-selloff-b03b76dd"
+        },
+        {
+          "outlet": "Parameter",
+          "title": "Microsoft (MSFT) Stock Dips as Outlook Outage and OpenAI Miss Weigh on Price",
+          "url": "https://parameter.io/microsoft-msft-stock-dips-as-outlook-outage-and-openai-miss-weigh-on-price/"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+        }
+      ]
     },
     {
-      "ticker": "VRTX",
-      "name": "Vertex Pharmaceuticals Incorporated Common Stock",
-      "close": 532.75,
-      "prev_close": 539.87,
-      "pct_change": -1.32,
-      "market_cap_usd": 135072193973,
-      "is_mover": false
-    },
-    {
-      "ticker": "PEP",
-      "name": "PepsiCo Inc. Common Stock",
-      "close": 139.51,
-      "prev_close": 141.37,
-      "pct_change": -1.32,
-      "market_cap_usd": 192308403192,
-      "is_mover": false
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc. Common Stock",
-      "close": 346.85,
-      "prev_close": 350.95,
-      "pct_change": -1.17,
-      "market_cap_usd": 5040487295270,
-      "is_mover": false
-    },
-    {
-      "ticker": "SHOP",
-      "name": "Shopify Inc. Class A Subordinate Voting Shares",
-      "close": 140.92,
-      "prev_close": 142.56,
-      "pct_change": -1.15,
-      "market_cap_usd": 181296681277,
-      "is_mover": false
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies Inc. Class A Common Stock",
-      "close": 181.77,
-      "prev_close": 183.84,
-      "pct_change": -1.13,
-      "market_cap_usd": 437974370802,
-      "is_mover": false
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc. Common Stock",
-      "close": 344.08,
-      "prev_close": 340.36,
-      "pct_change": 1.09,
-      "market_cap_usd": 1642510519108,
-      "is_mover": false
-    },
-    {
-      "ticker": "AMGN",
-      "name": "Amgen Inc. Common Stock",
-      "close": 477.52,
-      "prev_close": 482.4,
-      "pct_change": -1.01,
-      "market_cap_usd": 258296056078,
-      "is_mover": false
-    },
-    {
-      "ticker": "SNY",
-      "name": "Sanofi ADS",
-      "close": 54.12,
-      "prev_close": 54.65,
-      "pct_change": -0.97,
-      "market_cap_usd": 131990785888,
-      "is_mover": false
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde plc Ordinary Shares",
-      "close": 528.14,
-      "prev_close": 523.16,
-      "pct_change": 0.95,
-      "market_cap_usd": 242460520434,
-      "is_mover": false
-    },
-    {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies Corp. Class A Common Stock",
-      "close": 138.74,
-      "prev_close": 139.87,
-      "pct_change": -0.81,
-      "market_cap_usd": 1884236905242,
-      "is_mover": false
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation Common Stock",
-      "close": 150.57,
-      "prev_close": 151.72,
-      "pct_change": -0.76,
-      "market_cap_usd": 3628737044058,
-      "is_mover": false
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix Inc. Common Stock",
-      "close": 59.78,
-      "prev_close": 60.2,
-      "pct_change": -0.7,
-      "market_cap_usd": 245476156239,
-      "is_mover": false
-    },
-    {
-      "ticker": "ADP",
-      "name": "Automatic Data Processing Inc. Common Stock",
-      "close": 315.21,
-      "prev_close": 317.16,
-      "pct_change": -0.61,
-      "market_cap_usd": 124432120041,
-      "is_mover": false
-    },
-    {
-      "ticker": "WMT",
-      "name": "Walmart Inc. Common Stock",
-      "close": 126.04,
-      "prev_close": 126.64,
-      "pct_change": -0.47,
-      "market_cap_usd": 999969346803,
-      "is_mover": false
-    },
-    {
-      "ticker": "COST",
-      "name": "Costco Wholesale Corporation Common Stock",
-      "close": 1095.26,
-      "prev_close": 1090.29,
-      "pct_change": 0.46,
-      "market_cap_usd": 485341829209,
-      "is_mover": false
-    },
-    {
-      "ticker": "ISRG",
-      "name": "Intuitive Surgical Inc. Common Stock",
-      "close": 419.0,
-      "prev_close": 420.49,
-      "pct_change": -0.35,
-      "market_cap_usd": 145243720315,
-      "is_mover": false
+      "ticker": "APP",
+      "name": "Applovin Corporation Class A Common Stock",
+      "close": 387.49,
+      "prev_close": 400.83,
+      "pct_change": -3.33,
+      "market_cap_usd": 128383987641,
+      "is_mover": true,
+      "reason": "No clear company-specific catalyst on Dec. 4; AppLovin fell with high-beta software/ad-tech as AI and growth stocks sold off on the OpenAI revenue report, with TradingKey citing valuation sensitivity and sector rotation (software peers also weak).",
+      "sources": [
+        {
+          "outlet": "TradingKey",
+          "title": "Applovin Corp Stock (APP) Moved Down by 4.84% on Dec 4",
+          "url": "https://www.tradingkey.com/news/market-movers/262335644-market-movers-app-20261204"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+        }
+      ]
     },
     {
       "ticker": "TSLA",
       "name": "Tesla Inc. Common Stock",
-      "close": 424.76,
-      "prev_close": 424.59,
-      "pct_change": 0.04,
-      "market_cap_usd": 1678973503744,
+      "close": 410.65,
+      "prev_close": 424.76,
+      "pct_change": -3.32,
+      "market_cap_usd": 1623200026399,
+      "is_mover": true,
+      "reason": "Tesla declined with AI-linked tech; Motley Fool tied the SpaceX complex’s weakness to OpenAI’s revenue stall and noted Tesla chair Robyn Denholm said SpaceX merger talks have not reached an agreement.",
+      "sources": [
+        {
+          "outlet": "Motley Fool",
+          "title": "Why SpaceX Stock Is Down Today",
+          "url": "https://www.fool.com/investing/2026/12/04/why-spacex-stock-is-down-today/"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+        }
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V. New York Registry Shares",
+      "close": 1323.35,
+      "prev_close": 1368.22,
+      "pct_change": -3.28,
+      "market_cap_usd": 510042478230,
+      "is_mover": true,
+      "reason": "ASML fell with semiconductor equipment and the broader chip complex as AI demand worries from OpenAI’s revenue stall and Nvidia’s filing scare hit the SOX index; no clear company-specific news.",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+        },
+        {
+          "outlet": "Semafor",
+          "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+        },
+        {
+          "outlet": "Fast Company",
+          "title": "Chip stocks down today: Nvidia scandal, OpenAI report drag shares",
+          "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares"
+        }
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix Inc. Common Stock",
+      "close": 57.98,
+      "prev_close": 59.78,
+      "pct_change": -3.01,
+      "market_cap_usd": 238084772784,
+      "is_mover": true,
+      "reason": "No clear company-specific catalyst on Dec. 4; Netflix fell with the Nasdaq as AI and tech sold off on OpenAI and Nvidia headlines (longer-term coverage has focused on softer ad forecasts, but that was not a same-day trigger).",
+      "sources": [
+        {
+          "outlet": "WSJ",
+          "title": "Stock Market Today: OpenAI Slowdown Sparks Slide in Nasdaq",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+        }
+      ]
+    },
+    {
+      "ticker": "VRTX",
+      "name": "Vertex Pharmaceuticals Incorporated Common Stock",
+      "close": 547.34,
+      "prev_close": 532.75,
+      "pct_change": 2.74,
+      "market_cap_usd": 138771315395,
       "is_mover": false
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc. Class A Common Stock",
-      "close": 291.71,
-      "prev_close": 291.63,
-      "pct_change": 0.03,
-      "market_cap_usd": 3586282746400,
+      "close": 285.39,
+      "prev_close": 291.71,
+      "pct_change": -2.17,
+      "market_cap_usd": 3508584949124,
+      "is_mover": false
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc. Class A Common Stock",
+      "close": 177.92,
+      "prev_close": 181.77,
+      "pct_change": -2.12,
+      "market_cap_usd": 428697790722,
+      "is_mover": false
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences Inc. Common Stock",
+      "close": 174.92,
+      "prev_close": 171.8,
+      "pct_change": 1.82,
+      "market_cap_usd": 216960028090,
+      "is_mover": false
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc. Common Stock",
+      "close": 254.52,
+      "prev_close": 258.78,
+      "pct_change": -1.65,
+      "market_cap_usd": 2752160060724,
+      "is_mover": false
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen Inc. Common Stock",
+      "close": 485.35,
+      "prev_close": 477.52,
+      "pct_change": 1.64,
+      "market_cap_usd": 262531402409,
+      "is_mover": false
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings Inc. Class A Common Stock",
+      "close": 267.31,
+      "prev_close": 271.62,
+      "pct_change": -1.59,
+      "market_cap_usd": 275488757383,
+      "is_mover": false
+    },
+    {
+      "ticker": "ADP",
+      "name": "Automatic Data Processing Inc. Common Stock",
+      "close": 320.06,
+      "prev_close": 315.21,
+      "pct_change": 1.54,
+      "market_cap_usd": 126346705739,
+      "is_mover": false
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks Inc. Common Stock",
+      "close": 466.61,
+      "prev_close": 461.91,
+      "pct_change": 1.02,
+      "market_cap_usd": 383086787773,
+      "is_mover": false
+    },
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo Inc. Common Stock",
+      "close": 138.17,
+      "prev_close": 139.51,
+      "pct_change": -0.96,
+      "market_cap_usd": 190461277064,
+      "is_mover": false
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale Corporation Common Stock",
+      "close": 1105.04,
+      "prev_close": 1095.26,
+      "pct_change": 0.89,
+      "market_cap_usd": 489675646993,
+      "is_mover": false
+    },
+    {
+      "ticker": "SNY",
+      "name": "Sanofi ADS",
+      "close": 53.77,
+      "prev_close": 54.12,
+      "pct_change": -0.65,
+      "market_cap_usd": 131137190645,
+      "is_mover": false
+    },
+    {
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical Inc. Common Stock",
+      "close": 421.63,
+      "prev_close": 419.0,
+      "pct_change": 0.63,
+      "market_cap_usd": 146155395001,
+      "is_mover": false
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc. Common Stock",
+      "close": 126.76,
+      "prev_close": 126.04,
+      "pct_change": 0.57,
+      "market_cap_usd": 1005681653572,
+      "is_mover": false
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc. Class A Subordinate Voting Shares",
+      "close": 141.67,
+      "prev_close": 140.92,
+      "pct_change": 0.53,
+      "market_cap_usd": 182261572795,
+      "is_mover": false
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems Inc. Common Stock (DE)",
+      "close": 109.46,
+      "prev_close": 109.06,
+      "pct_change": 0.37,
+      "market_cap_usd": 431540370539,
+      "is_mover": false
+    },
+    {
+      "ticker": "TMUS",
+      "name": "T-Mobile US Inc. Common Stock",
+      "close": 168.17,
+      "prev_close": 168.72,
+      "pct_change": -0.33,
+      "market_cap_usd": 178137863770,
+      "is_mover": false
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms Inc. Class A Common Stock",
+      "close": 625.7,
+      "prev_close": 627.51,
+      "pct_change": -0.29,
+      "market_cap_usd": 1599440127330,
+      "is_mover": false
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc. Common Stock",
+      "close": 345.87,
+      "prev_close": 346.85,
+      "pct_change": -0.28,
+      "market_cap_usd": 5026245597594,
+      "is_mover": false
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc Ordinary Shares",
+      "close": 528.92,
+      "prev_close": 528.14,
+      "pct_change": 0.15,
+      "market_cap_usd": 242818591221,
       "is_mover": false
     }
   ]
