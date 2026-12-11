@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nasdaq 40 Dashboard · 2026-12-10</title>
+<title>Nasdaq 40 Dashboard · 2026-12-11</title>
 <style>
 :root {
   --bg: #f5f7fb; --panel: #fff; --text: #0f172a; --muted: #64748b; --line: #e2e8f0;
@@ -158,119 +158,70 @@ footer p { margin: 4px 0; overflow-wrap: anywhere; }
 <script>
 window.DASHBOARD_DATA = {
  "is_example": false,
- "session_date": "2026-12-10",
- "market_context": "The Nasdaq-100 fell 3.25% to 25,980.12 (QQQ -3.23% to $632.60) as a sell-off in AI stocks deepened after Nscale paused an Anthropic-linked data center over financing, while November CPI (3.7% headline, 2.9% core) and the Fed's projection of more 2027 hikes kept rate worries alive; the PHLX Semiconductor Index dropped 4.69% to 8,794.95. The Nasdaq Composite fell 3.03% to 23,334.34, the S&P 500 2.91% to 7,046.57 and the Dow 3.13% to 49,148.59.",
- "generated_at": "2026-12-11T06:20:01+08:00",
- "source": "latest.json (Stock Watcher, modified 2026-12-11 06:20 HKT)",
+ "session_date": "2026-12-11",
+ "market_context": "The Nasdaq-100 rose 1.28% to 26,312.85 (QQQ +1.26% to $640.57) as tech and chip stocks rebounded from Thursday's AI-led sell-off and oil prices fell, though Fed officials' talk of more 2027 hikes trimmed gains late; the PHLX Semiconductor Index jumped 4.24% to 9,167.84. The Nasdaq Composite rose 1.09% to 23,587.96, the S&P 500 0.28% to 7,066.17, while the Dow slipped 0.31% to 48,993.88.",
+ "generated_at": "2026-12-12T06:39:17+08:00",
+ "source": "latest.json (Stock Watcher, modified 2026-12-12 06:39 HKT)",
  "mover_threshold": 3.0,
  "notes": [
-  "Market-cap basis: Shares outstanding x 2026-12-10 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes."
+  "Market-cap basis: Shares outstanding x 2026-12-11 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes."
  ],
  "stocks": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc.",
-   "close": 341.43,
-   "prev_close": 352.27,
-   "pct_change": -3.08,
-   "market_cap": 4961722675573.0,
-   "mover": true,
-   "reason": "No Apple-specific news; Apple fell with the tech sell-off driven by AI worries, the Nvidia controversy and higher rates, slipping below a $5 trillion market cap.",
-   "sources": [
-    {
-     "outlet": "AppleInsider",
-     "title": "Apple valuation drops below $5T as tech stocks shrink post Nvidia scandal",
-     "url": "https://appleinsider.com/articles/26/12/10/aapl-closes-below-5t-as-tech-stocks-shrink-post-nvidia-scandal"
-    },
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    }
-   ],
+   "close": 338.65,
+   "prev_close": 341.43,
+   "pct_change": -0.81,
+   "market_cap": 4921323228315.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "MSFT",
    "name": "Microsoft Corporation",
-   "close": 441.6,
-   "prev_close": 457.89,
-   "pct_change": -3.56,
-   "market_cap": 3279407518876.0,
-   "mover": true,
-   "reason": "Microsoft fell with big tech in the AI sell-off, with added pressure from a cautious Cleveland Research assessment that questioned whether Copilot and its E7 subscription tier are generating enough extra demand.",
-   "sources": [
-    {
-     "outlet": "Yahoo Finance (GuruFocus)",
-     "title": "Microsoft Shares Fall as Copilot, Azure and Microsoft 365 Concerns Mount",
-     "url": "https://finance.yahoo.com/technology/articles/microsoft-shares-fall-copilot-azure-111840528.html"
-    },
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    }
-   ],
+   "close": 439.91,
+   "prev_close": 441.6,
+   "pct_change": -0.38,
+   "market_cap": 3266857232109.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "NVDA",
    "name": "NVIDIA Corporation",
-   "close": 125.57,
-   "prev_close": 132.82,
-   "pct_change": -5.46,
-   "market_cap": 3026236882182.0,
-   "mover": true,
-   "reason": "Nvidia sank 5.5% for its sixth loss in seven sessions, still weighed by its delayed quarterly filing, which warned that data-center partners were struggling to secure financing, land and power, while CEO Jensen Huang appeared before the US House Intelligence Committee.",
-   "sources": [
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    },
-    {
-     "outlet": "AP",
-     "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
-     "url": "https://apnews.com/article/nvidia-sec-filing-deadline-10q-delay-4d11f1f603f376e65ce56a45adeed408"
-    },
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-     "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
-    }
-   ],
+   "close": 127.53,
+   "prev_close": 125.57,
+   "pct_change": 1.56,
+   "market_cap": 3073472858394.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet Inc.",
-   "close": 271.98,
-   "prev_close": 282.54,
-   "pct_change": -3.74,
-   "market_cap": 3343722358979.0,
-   "mover": true,
-   "reason": "No Alphabet-specific news; it was caught in the sell-off in AI and tech stocks after the Nscale data-center halt, as one of the biggest data-center investors.",
-   "sources": [
-    {
-     "outlet": "AktienCheck",
-     "title": "KI-Zweifel erreichen Google: Alphabet-Aktie sackt als Dow Jones Verlierer des Tages unter 272 Dollar",
-     "url": "https://aktiencheck.de/artikel/alphabet-aktie-dow-jones-verlierer-des-tages-schlusskurs-10-dezember-2026"
-    },
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    }
-   ],
+   "close": 268.85,
+   "prev_close": 271.98,
+   "pct_change": -1.15,
+   "market_cap": 3305242077754.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "AMZN",
    "name": "Amazon.com Inc.",
-   "close": 249.89,
-   "prev_close": 257.55,
-   "pct_change": -2.97,
-   "market_cap": 2702095176606.0,
+   "close": 252.39,
+   "prev_close": 249.89,
+   "pct_change": 1.0,
+   "market_cap": 2729128022891.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -279,34 +230,61 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp.",
-   "close": 139.22,
-   "prev_close": 137.98,
-   "pct_change": 0.9,
-   "market_cap": 1890755757976.0,
-   "mover": false,
-   "reason": "",
-   "sources": [],
+   "close": 144.76,
+   "prev_close": 139.22,
+   "pct_change": 3.98,
+   "market_cap": 1965994761805.0,
+   "mover": true,
+   "reason": "SpaceX outperformed the market and other space stocks; coverage pointed to the end of merger talks with Tesla this week, which removed dilution worries, and to progress in launch operations. It also won zoning approval on Dec. 9 for its proposed $50 billion Colossus 3 AI data center in Arizona.",
+   "sources": [
+    {
+     "outlet": "The Motley Fool",
+     "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
+    },
+    {
+     "outlet": "TipRanks",
+     "title": "SpaceX Stock: Colossus 3 Approval, Tesla Merger Fallout, and Share Unlock – All You Need to Know",
+     "url": "https://www.tipranks.com/news/spacex-stock-colossus-3-approval-tesla-merger-fallout-and-share-unlock-all-you-need-to-know"
+    }
+   ],
    "missing": false
   },
   {
    "ticker": "META",
    "name": "Meta Platforms Inc.",
-   "close": 649.34,
-   "prev_close": 651.17,
-   "pct_change": -0.28,
-   "market_cap": 1659869705885.0,
-   "mover": false,
-   "reason": "",
-   "sources": [],
+   "close": 687.34,
+   "prev_close": 649.34,
+   "pct_change": 5.85,
+   "market_cap": 1757006870105.0,
+   "mover": true,
+   "reason": "Meta jumped after JPMorgan's 2027 internet outlook named it a top pick, projecting 23% revenue growth from AI monetization, and as reports said its Muse AI agent topped Apple's free iPhone app charts in all 27 EU countries after its Dec. 7 launch.",
+   "sources": [
+    {
+     "outlet": "Investing.com",
+     "title": "Why is Meta Platforms stock rallying today?",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-meta-platforms-stock-rallying-today-93CH-5082267"
+    },
+    {
+     "outlet": "Stocktwits",
+     "title": "Meta Stock Jumps As JPMorgan Names It Among Top Internet Picks For 2027, Muse Tops EU App Store Charts",
+     "url": "https://stocktwits.com/news-articles/markets/equity/meta-stock-jumps-as-jp-morgan-names-it-among-top-internet-picks-for-2027-muse-tops-eu-app-store-charts/cN580FaR9yD"
+    },
+    {
+     "outlet": "Investing.com",
+     "title": "These are JPMorgan's top internet picks for 2027",
+     "url": "https://www.investing.com/news/stock-market-news/these-are-jpmorgans-top-internet-picks-for-2027-5081839"
+    }
+   ],
    "missing": false
   },
   {
    "ticker": "TSLA",
    "name": "Tesla Inc.",
-   "close": 347.87,
-   "prev_close": 349.02,
-   "pct_change": -0.33,
-   "market_cap": 1375045887374.0,
+   "close": 349.17,
+   "prev_close": 347.87,
+   "pct_change": 0.37,
+   "market_cap": 1380184545081.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -315,34 +293,61 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "AVGO",
    "name": "Broadcom Inc.",
-   "close": 322.66,
-   "prev_close": 316.37,
-   "pct_change": 1.99,
-   "market_cap": 1540259447782.0,
-   "mover": false,
-   "reason": "",
-   "sources": [],
+   "close": 350.8,
+   "prev_close": 322.66,
+   "pct_change": 8.72,
+   "market_cap": 1674589318004.0,
+   "mover": true,
+   "reason": "Broadcom extended its post-earnings rally as investors took a second look at its strong fiscal Q4 and raised FY2027 AI revenue outlook of $125 billion; Citi said \"we believe Google demand is increasing\" and kept its Buy rating and $515 target, pushing back on November reports of Google TPU order cuts.",
+   "sources": [
+    {
+     "outlet": "24/7 Wall St",
+     "title": "Broadcom Climbs 8% as Citi Says 'Google Demand Is Increasing,' Weeks After Reports That Google Cut Its Chip Orders Sank the Stock",
+     "url": "https://247wallst.com/investing/2026/12/11/broadcom-climbs-8-as-citi-says-google-demand-is-increasing-weeks-after-reports-that-google-cut-its-chip-orders-sank-the-stock/"
+    },
+    {
+     "outlet": "Benzinga",
+     "title": "Broadcom Stock Hits Highest Level Since November as AI Boom Keeps Buyers Coming: What's Going On?",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64087721/broadcom-stock-hits-highest-level-since-november-as-ai-boom-keeps-buyers-coming-whats-going-on"
+    },
+    {
+     "outlet": "The Motley Fool",
+     "title": "Why Broadcom Stock Is Jumping Again",
+     "url": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/"
+    }
+   ],
    "missing": false
   },
   {
    "ticker": "ANT",
    "name": "Anthropic PBC",
-   "close": 116.2,
-   "prev_close": 118.47,
-   "pct_change": -1.92,
-   "market_cap": 1536122438048.0,
-   "mover": false,
-   "reason": "",
-   "sources": [],
+   "close": 121.64,
+   "prev_close": 116.2,
+   "pct_change": 4.68,
+   "market_cap": 1608037326453.0,
+   "mover": true,
+   "reason": "Anthropic rose ahead of its addition to the Russell 1000, Russell Top 200 and other Russell indexes after Friday's close, which was expected to draw index-fund buying; CNBC also noted the stock gained about 4% in the tech rebound.",
+   "sources": [
+    {
+     "outlet": "Investing.com",
+     "title": "Anthropic to join Russell indexes today, drawing fresh passive demand",
+     "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-russell-indexes-today-drawing-fresh-passive-demand-5082361"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+     "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    }
+   ],
    "missing": false
   },
   {
    "ticker": "WMT",
    "name": "Walmart Inc.",
-   "close": 124.62,
-   "prev_close": 126.22,
-   "pct_change": -1.27,
-   "market_cap": 988703442081.0,
+   "close": 124.17,
+   "prev_close": 124.62,
+   "pct_change": -0.36,
+   "market_cap": 985133220086.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -351,22 +356,22 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "SKHY",
    "name": "SK hynix Inc.",
-   "close": 124.62,
-   "prev_close": 133.79,
-   "pct_change": -6.85,
-   "market_cap": 908312206119.0,
+   "close": 128.85,
+   "prev_close": 124.62,
+   "pct_change": 3.39,
+   "market_cap": 939143241236.0,
    "mover": true,
-   "reason": "SK hynix's US shares fell on AI financing worries after the Nscale pause and a Jiji Press report that China's YMTC plans four new memory factories, reviving fears of new memory supply.",
+   "reason": "SK hynix's US shares rose with memory stocks as Micron surged; Goldman Sachs said SK hynix management expects DRAM supply to stay tight through 2027 and HBM profitability to improve significantly.",
    "sources": [
     {
-     "outlet": "TIKR",
-     "title": "SK Hynix Sinks 7%, GE Vernova Down 7% as AI Financing Fears and YMTC Expansion Hit Memory",
-     "url": "https://www.tikr.com/blog/sk-hynix-sinks-7-ge-vernova-down-7-as-ai-financing-fears-and-ymtc-expansion-hit-memory"
+     "outlet": "Bitget News",
+     "title": "US Stock Alert: SK Hynix jumps on December 11 due to tight memory supply, improved HBM profitability, and storage negotiations with Amazon",
+     "url": "https://www.bitget.com/news/detail/12560606245886"
     },
     {
-     "outlet": "StockStory",
-     "title": "Lam Research and SK hynix stocks trade down, what you need to know",
-     "url": "https://stockstory.org/us/stocks/nasdaq/lrcx/news/why-up-down/lam-research-and-sk-hynix-stocks-trade-down-what-you-need-to-know"
+     "outlet": "Seeking Alpha",
+     "title": "Micron Technology climbs 7% as semiconductor stocks move higher",
+     "url": "https://seekingalpha.com/news/4681793-micron-technology-climbs-7-percent-as-semiconductor-stocks-move-higher"
     }
    ],
    "missing": false
@@ -374,22 +379,32 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "MU",
    "name": "Micron Technology Inc.",
-   "close": 709.77,
-   "prev_close": 739.08,
-   "pct_change": -3.97,
-   "market_cap": 803991234873.0,
+   "close": 756.75,
+   "prev_close": 709.77,
+   "pct_change": 6.62,
+   "market_cap": 857207757792.0,
    "mover": true,
-   "reason": "Micron gave back part of Wednesday's 11% buyback-driven jump, falling with the broader semiconductor sell-off as investors focused on the sustainability of AI spending ahead of its Dec. 17 earnings.",
+   "reason": "Micron rose with the semiconductor rebound after saying it is the first to ship qualified samples of automotive-grade LPDDR6 memory, with about 80% more bandwidth than LPDDR5X; enthusiasm over its newly unlocked $35 billion buyback and positioning ahead of its Dec. 17 earnings also helped.",
    "sources": [
     {
-     "outlet": "The Motley Fool",
-     "title": "Stock Market Today, Dec. 10: Why Micron Stock Fell 4% Today Despite a Massive $35 Billion Buyback",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-why-micron-stock-fell-4-today-despite-a-massive-usd35-billion-buyback/"
+     "outlet": "Micron press release",
+     "title": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge",
+     "url": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/"
     },
     {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+     "outlet": "Investing.com",
+     "title": "Why is Micron Technology stock rallying today?",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-rallying-today-93CH-5082265"
+    },
+    {
+     "outlet": "The Motley Fool",
+     "title": "Why Micron Stock Popped Again Today",
+     "url": "https://www.fool.com/investing/2026/12/11/why-micron-stock-popped-again-today/"
+    },
+    {
+     "outlet": "X (@MicronTech)",
+     "title": "Micron: proud to be first to ship qualified samples of automotive-grade LPDDR6",
+     "url": "https://x.com/MicronTech/status/2131211399791837666"
     }
    ],
    "missing": false
@@ -397,27 +412,22 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc.",
-   "close": 407.45,
-   "prev_close": 437.85,
-   "pct_change": -6.94,
-   "market_cap": 674866575678.0,
+   "close": 420.28,
+   "prev_close": 407.45,
+   "pct_change": 3.15,
+   "market_cap": 696117106650.0,
    "mover": true,
-   "reason": "AMD sank in the chip sell-off on AI financing worries after Nscale paused its $45 billion Anthropic data center, and Citigroup cut its AMD price target to $720 from $800 while keeping a Buy rating.",
+   "reason": "No AMD-specific catalyst found; AMD rebounded with chip stocks after falling nearly 7% on Thursday, helped by Broadcom's strong results and easing AI-financing worries.",
    "sources": [
     {
-     "outlet": "Yahoo Finance (TIKR)",
-     "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic's $45 Billion Data Center",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/amd-sinks-7-ai-financing-214020948.html"
-    },
-    {
-     "outlet": "MarketBeat",
-     "title": "Advanced Micro Devices (NASDAQ:AMD) Shares Down 6.9% on Analyst Downgrade",
-     "url": "https://www.marketbeat.com/instant-alerts/price-advanced-micro-devices-nasdaq-amd-shares-down-69-on-analyst-downgrade-2026-12-10/"
+     "outlet": "TipRanks",
+     "title": "Chip Stocks Micron, SanDisk, Nvidia, and AMD Are Rebounding in Pre-Market, December 11. Here's Why",
+     "url": "https://www.tipranks.com/news/chip-stocks-micron-sandisk-nvidia-and-amd-are-rebounding-in-pre-market-december-11-heres-why"
     },
     {
      "outlet": "Reuters (via Investing.com)",
-     "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-     "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
+     "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+     "url": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
     }
    ],
    "missing": false
@@ -425,27 +435,22 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "ASML",
    "name": "ASML Holding N.V.",
-   "close": 1247.01,
-   "prev_close": 1309.24,
-   "pct_change": -4.75,
-   "market_cap": 480619705666.0,
+   "close": 1313.11,
+   "prev_close": 1247.01,
+   "pct_change": 5.3,
+   "market_cap": 506095804945.0,
    "mover": true,
-   "reason": "ASML fell with chip-equipment peers amid AI financing and rate worries, with pressure from the US MATCH Act, which could curb its China sales; the Dutch trade minister said on Dec. 10 he sees a more than 90% chance the bill passes.",
+   "reason": "No ASML-specific news; the stock rebounded with chip-equipment peers after Thursday's sell-off driven by AI financing worries and the Fed's rate hike.",
    "sources": [
     {
-     "outlet": "NL Times",
-     "title": "Dutch Min. expects his attempts in U.S. to stop further ASML restrictions will be futile",
-     "url": "https://nltimes.nl/2026/12/10/dutch-min-expects-attempts-us-stop-asml-restrictions-will-futile"
+     "outlet": "AktienCheck",
+     "title": "ASML Aktie: Nasdaq100 Gewinner am Abend – Über 1.300 Dollar: Der Lithografie-Monopolist dreht in New York kräftig auf",
+     "url": "https://aktiencheck.de/artikel/asml-aktie-nasdaq100-gewinner-am-abend-2026-12-11"
     },
     {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "ASML warns on US bill that could curb its China sales",
-     "url": "https://www.investing.com/news/stock-market-news/asml-warns-on-us-bill-that-could-curb-its-china-sales-5076495"
-    },
-    {
-     "outlet": "Investing.com",
-     "title": "Why is Applied Materials stock sliding today?",
-     "url": "https://www.investing.com/news/stock-market-news/why-is-applied-materials-stock-sliding-today-93CH-5079830"
+     "outlet": "Quiver Quantitative",
+     "title": "ASML rises as chip stocks rebound and investors look past export-control pressure",
+     "url": "https://www.quiverquant.com/news/ASML+rises+as+chip+stocks+rebound+and+investors+look+past+export-control+pressure"
     }
    ],
    "missing": false
@@ -453,10 +458,10 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "COST",
    "name": "Costco Wholesale Corporation",
-   "close": 1066.32,
-   "prev_close": 1081.25,
-   "pct_change": -1.38,
-   "market_cap": 472517638405.0,
+   "close": 1048.88,
+   "prev_close": 1066.32,
+   "pct_change": -1.64,
+   "market_cap": 464789488936.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -465,125 +470,70 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "PLTR",
    "name": "Palantir Technologies Inc.",
-   "close": 180.87,
-   "prev_close": 188.41,
-   "pct_change": -4.0,
-   "market_cap": 435805800993.0,
-   "mover": true,
-   "reason": "No Palantir-specific news; it declined with high-multiple enterprise software and AI stocks in the broader sell-off.",
-   "sources": [
-    {
-     "outlet": "TradingKey",
-     "title": "Palantir Technologies Inc Stock (PLTR) Moved Down by 3.22% on Dec 10: What Investors Need To Know",
-     "url": "https://www.tradingkey.com/news/market-movers/262344488-market-movers-pltr-20261210"
-    },
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    }
-   ],
+   "close": 179.83,
+   "prev_close": 180.87,
+   "pct_change": -0.57,
+   "market_cap": 433299939770.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "CSCO",
    "name": "Cisco Systems Inc.",
-   "close": 116.08,
-   "prev_close": 120.57,
-   "pct_change": -3.72,
-   "market_cap": 457639388100.0,
-   "mover": true,
-   "reason": "No Cisco-specific news; networking stocks were hit after Ciena plunged more than 11% on a fourth-quarter profit miss, and the AI sell-off added pressure.",
-   "sources": [
-    {
-     "outlet": "AktienCheck",
-     "title": "Vom Nullpunkt ins Minus: Cisco-Aktie fällt als Dow Jones Verlierer des Tages um 3,7 Prozent",
-     "url": "https://aktiencheck.de/artikel/cisco-aktie-dow-jones-verlierer-des-tages-schlusskurs-10-dezember-2026"
-    },
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    }
-   ],
+   "close": 117.58,
+   "prev_close": 116.08,
+   "pct_change": 1.29,
+   "market_cap": 463553060320.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "INTC",
    "name": "Intel Corporation",
-   "close": 53.28,
-   "prev_close": 57.55,
-   "pct_change": -7.42,
-   "market_cap": 283183185984.0,
-   "mover": true,
-   "reason": "Intel fell alongside the broader market and its chip peers in the semiconductor sell-off; no Intel-specific catalyst was reported.",
-   "sources": [
-    {
-     "outlet": "Seeking Alpha",
-     "title": "Intel falls 7% as broader market and chip peers decline",
-     "url": "https://seekingalpha.com/news/4681404-intel-falls-7-as-broader-market-and-chip-peers-decline"
-    },
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    }
-   ],
+   "close": 54.65,
+   "prev_close": 53.28,
+   "pct_change": 2.57,
+   "market_cap": 290464750389.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "PANW",
    "name": "Palo Alto Networks Inc.",
-   "close": 439.12,
-   "prev_close": 455.87,
-   "pct_change": -3.67,
-   "market_cap": 360517506392.0,
-   "mover": true,
-   "reason": "No Palo Alto-specific news found; it fell with high-multiple software and cybersecurity stocks in the broader sell-off.",
-   "sources": [
-    {
-     "outlet": "TradingKey",
-     "title": "Palo Alto Networks Inc Stock (PANW) Moved Down by 3.72% on Dec 10: What Investors Need To Know",
-     "url": "https://www.tradingkey.com/news/market-movers/262344582-market-movers-panw-20261210"
-    },
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    }
-   ],
+   "close": 439.82,
+   "prev_close": 439.12,
+   "pct_change": 0.16,
+   "market_cap": 361092216398.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "TXN",
    "name": "Texas Instruments Incorporated",
-   "close": 269.79,
-   "prev_close": 284.52,
-   "pct_change": -5.18,
-   "market_cap": 246526096024.0,
-   "mover": true,
-   "reason": "Texas Instruments issued no announcement and fell with the chip group after Nvidia's delayed filing and proposed US curbs on equipment exports to China, with higher rates also a worry for its large fab investment programme.",
-   "sources": [
-    {
-     "outlet": "GuruFocus (via Yahoo Finance)",
-     "title": "Texas Instruments Stocks Fall 3.3% With a 41% Operating Margin and a 36 Times Multiple",
-     "url": "https://uk.finance.yahoo.com/news/texas-instruments-stocks-fall-3-184632521.html"
-    },
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    }
-   ],
+   "close": 275.85,
+   "prev_close": 269.79,
+   "pct_change": 2.25,
+   "market_cap": 252063541788.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "AMGN",
    "name": "Amgen Inc.",
-   "close": 471.67,
-   "prev_close": 481.92,
-   "pct_change": -2.13,
-   "market_cap": 255131736978.0,
+   "close": 472.32,
+   "prev_close": 471.67,
+   "pct_change": 0.14,
+   "market_cap": 255483326155.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -592,27 +542,22 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "AMAT",
    "name": "Applied Materials Inc.",
-   "close": 296.9,
-   "prev_close": 325.98,
-   "pct_change": -8.92,
-   "market_cap": 235619069731.0,
+   "close": 309.87,
+   "prev_close": 296.9,
+   "pct_change": 4.37,
+   "market_cap": 245912029263.0,
    "mover": true,
-   "reason": "No Applied-specific news; chip-equipment stocks led the sell-off as AI financing worries, higher rates after the Fed's hike, and proposed US curbs on chip-equipment exports to China weighed on the group.",
+   "reason": "No Applied-specific news; Applied Materials bounced after leading Thursday's sell-off, as chip-equipment stocks recovered in the broader tech rebound.",
    "sources": [
     {
-     "outlet": "TIKR",
-     "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
-     "url": "https://www.tikr.com/blog/applied-materials-sinks-7-lam-research-down-6-as-fed-hike-deepens-chip-selloff"
-    },
-    {
-     "outlet": "Investing.com",
-     "title": "Why is Applied Materials stock sliding today?",
-     "url": "https://www.investing.com/news/stock-market-news/why-is-applied-materials-stock-sliding-today-93CH-5079830"
+     "outlet": "24/7 Wall St",
+     "title": "Applied Materials Rises 4% After Leading Thursday's Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month",
+     "url": "https://247wallst.com/investing/2026/12/11/applied-materials-rises-4-after-leading-thursdays-rate-hike-selloff-but-the-chip-equipment-maker-is-still-down-17-in-a-month/"
     },
     {
      "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+     "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+     "url": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
     }
    ],
    "missing": false
@@ -620,22 +565,38 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "NFLX",
    "name": "Netflix Inc.",
-   "close": 59.99,
-   "prev_close": 59.94,
-   "pct_change": 0.08,
-   "market_cap": 246338496580.0,
-   "mover": false,
-   "reason": "",
-   "sources": [],
+   "close": 61.89,
+   "prev_close": 59.99,
+   "pct_change": 3.17,
+   "market_cap": 254140506358.0,
+   "mover": true,
+   "reason": "Netflix rose after reports that it won U.S. rights to the 2030 and 2034 men's World Cups, outbidding Amazon and Fox-Univision with a bid of about $3.8 billion, overcoming a morning dip after Piper Sandler downgraded the stock to Neutral from Buy and cut its target to $70 from $78.",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+     "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+    },
+    {
+     "outlet": "TipRanks",
+     "title": "Netflix Stock (NFLX) Rises Despite Piper Sandler's Downgrade to \"Hold.\" Here's Why",
+     "url": "https://www.tipranks.com/news/netflix-stock-nflx-rises-despite-piper-sandlers-downgrade-to-hold-heres-why"
+    },
+    {
+     "outlet": "The Motley Fool",
+     "title": "Stock Market Today, Dec. 11: Netflix Rises After Winning World Cup Streaming Rights",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-netflix-rises-after-winning-world-cup-streaming-rights/"
+    }
+   ],
    "missing": false
   },
   {
    "ticker": "LIN",
    "name": "Linde plc",
-   "close": 507.98,
-   "prev_close": 519.96,
-   "pct_change": -2.3,
-   "market_cap": 233205389514.0,
+   "close": 504.56,
+   "prev_close": 507.98,
+   "pct_change": -0.67,
+   "market_cap": 231635316782.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -644,61 +605,34 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "LRCX",
    "name": "Lam Research Corporation",
-   "close": 177.87,
-   "prev_close": 191.72,
-   "pct_change": -7.22,
-   "market_cap": 222190036855.0,
-   "mover": true,
-   "reason": "Lam fell with other chipmakers as fears about the AI build-out spread after Nscale halted construction on its Anthropic-linked West Virginia data center over funding, with equipment makers also exposed to proposed US export curbs on China.",
-   "sources": [
-    {
-     "outlet": "StockStory",
-     "title": "Lam Research and SK hynix stocks trade down, what you need to know",
-     "url": "https://stockstory.org/us/stocks/nasdaq/lrcx/news/why-up-down/lam-research-and-sk-hynix-stocks-trade-down-what-you-need-to-know"
-    },
-    {
-     "outlet": "TIKR",
-     "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
-     "url": "https://www.tikr.com/blog/applied-materials-sinks-7-lam-research-down-6-as-fed-hike-deepens-chip-selloff"
-    },
-    {
-     "outlet": "Investing.com",
-     "title": "Why is Applied Materials stock sliding today?",
-     "url": "https://www.investing.com/news/stock-market-news/why-is-applied-materials-stock-sliding-today-93CH-5079830"
-    }
-   ],
+   "close": 182.15,
+   "prev_close": 177.87,
+   "pct_change": 2.41,
+   "market_cap": 227536487143.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "CRWD",
    "name": "CrowdStrike Holdings Inc.",
-   "close": 234.57,
-   "prev_close": 246.37,
-   "pct_change": -4.79,
-   "market_cap": 241747036876.0,
-   "mover": true,
-   "reason": "No CrowdStrike-specific news found; it fell for a second straight day and underperformed in a rough session for the market.",
-   "sources": [
-    {
-     "outlet": "MarketWatch",
-     "title": "CrowdStrike Holdings Inc. Cl A stock falls Thursday, underperforms market",
-     "url": "https://www.marketwatch.com/data-news/crowdstrike-holdings-inc-cl-a-stock-falls-thursday-underperforms-market-8016f33f-4c2ce7a7558e"
-    },
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    }
-   ],
+   "close": 231.4,
+   "prev_close": 234.57,
+   "pct_change": -1.35,
+   "market_cap": 238480032020.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "GILD",
    "name": "Gilead Sciences Inc.",
-   "close": 169.39,
-   "prev_close": 171.57,
-   "pct_change": -1.27,
-   "market_cap": 210100957068.0,
+   "close": 166.23,
+   "prev_close": 169.39,
+   "pct_change": -1.87,
+   "market_cap": 206181482506.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -707,10 +641,10 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "PEP",
    "name": "PepsiCo Inc.",
-   "close": 134.17,
-   "prev_close": 136.46,
-   "pct_change": -1.68,
-   "market_cap": 184947452657.0,
+   "close": 133.97,
+   "prev_close": 134.17,
+   "pct_change": -0.15,
+   "market_cap": 184671765643.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -719,50 +653,34 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "QCOM",
    "name": "QUALCOMM Incorporated",
-   "close": 151.96,
-   "prev_close": 160.97,
-   "pct_change": -5.6,
-   "market_cap": 162597203309.0,
-   "mover": true,
-   "reason": "No new Qualcomm-specific announcement; the move looks tied to the broader semiconductor and growth-stock sell-off, with lingering pressure from its recent commentary on softer handset conditions and higher memory costs.",
-   "sources": [
-    {
-     "outlet": "Quiver Quantitative",
-     "title": "Qualcomm slides as chip stocks weaken and investors stay cautious on its handset exposure",
-     "url": "https://www.quiverquant.com/news/Qualcomm+slides+as+chip+stocks+weaken+and+investors+stay+cautious+on+its+handset+exposure"
-    },
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    }
-   ],
+   "close": 155.65,
+   "prev_close": 151.96,
+   "pct_change": 2.43,
+   "market_cap": 166545489500.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "KLAC",
    "name": "KLA Corporation",
-   "close": 136.25,
-   "prev_close": 143.6,
-   "pct_change": -5.12,
-   "market_cap": 177528630999.0,
+   "close": 142.1,
+   "prev_close": 136.25,
+   "pct_change": 4.29,
+   "market_cap": 185150969164.0,
    "mover": true,
-   "reason": "KLA fell with chip-equipment peers in the sell-off, and Citigroup cut its price target to $210 from $275 on Thursday while keeping a Buy rating; Needham had trimmed its target to $190 from $200 on Dec. 9.",
+   "reason": "No KLA-specific news; chip-equipment makers recovered after Thursday's sell-off, and KLA's gain roughly doubled over the session.",
    "sources": [
     {
-     "outlet": "MarketBeat",
-     "title": "KLA (NASDAQ:KLAC) Stock Price Target Cut by Citigroup",
-     "url": "https://www.marketbeat.com/instant-alerts/analyst-kla-nasdaq-klac-stock-price-target-cut-by-citigroup-2026-12-10/"
+     "outlet": "AktienCheck",
+     "title": "KLA Aktie: Nasdaq100 Gewinner am Abend – Das Plus wächst mit jeder Stunde: Der Prüftechnik-Spezialist schließt 4,3 Prozent höher",
+     "url": "https://aktiencheck.de/artikel/kla-aktie-nasdaq100-gewinner-am-abend-2026-12-11"
     },
     {
-     "outlet": "GuruFocus",
-     "title": "KLAC Price Target Lowered by Needham to $190, Buy Rating Maintained",
-     "url": "https://www.gurufocus.com/news/9247395/klac-price-target-lowered-by-needham-to-190-buy-rating-maintained"
-    },
-    {
-     "outlet": "TIKR",
-     "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
-     "url": "https://www.tikr.com/blog/applied-materials-sinks-7-lam-research-down-6-as-fed-hike-deepens-chip-selloff"
+     "outlet": "24/7 Wall St",
+     "title": "Applied Materials Rises 4% After Leading Thursday's Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month",
+     "url": "https://247wallst.com/investing/2026/12/11/applied-materials-rises-4-after-leading-thursdays-rate-hike-selloff-but-the-chip-equipment-maker-is-still-down-17-in-a-month/"
     }
    ],
    "missing": false
@@ -770,22 +688,17 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "ARM",
    "name": "Arm Holdings plc",
-   "close": 152.12,
-   "prev_close": 161.14,
-   "pct_change": -5.6,
-   "market_cap": 161882947635.0,
+   "close": 156.95,
+   "prev_close": 152.12,
+   "pct_change": 3.18,
+   "market_cap": 167022935530.0,
    "mover": true,
-   "reason": "Arm fell with the broad technology and semiconductor sell-off; selling pressure tied to a short-seller report earlier in the week on its ties with SoftBank, and Nvidia-related sector uncertainty, also lingered.",
+   "reason": "No clear Arm-specific catalyst found; it rebounded with semiconductor stocks after Thursday's sell-off.",
    "sources": [
     {
-     "outlet": "Benzinga",
-     "title": "What's Going On With Arm Stock Thursday?",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64045957/whats-going-on-with-arm-stock-thursday"
-    },
-    {
      "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+     "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+     "url": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
     }
    ],
    "missing": false
@@ -793,22 +706,27 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "SHOP",
    "name": "Shopify Inc.",
-   "close": 146.2,
-   "prev_close": 154.08,
-   "pct_change": -5.11,
-   "market_cap": 188089515994.0,
+   "close": 161.28,
+   "prev_close": 146.2,
+   "pct_change": 10.31,
+   "market_cap": 207490270472.0,
    "mover": true,
-   "reason": "No clear Shopify-specific news; the stock fell harder than the wider software group in the broad tech sell-off, with high-valuation growth stocks sensitive to higher rates.",
+   "reason": "Shopify jumped 10% after JPMorgan named it one of its best small- and mid-cap internet ideas for 2027, helped by enthusiasm around Meta's Muse AI agent, which checks out with Shop Pay and topped the free iPhone app charts across the EU; it also rebounded from a 5% drop on Thursday.",
    "sources": [
     {
-     "outlet": "TrendSpider",
-     "title": "SHOP Down 5.1% as Shopify Shares Fall Hard Thursday",
-     "url": "https://trendspider.news/article/shop-price-mover-1796937464010"
+     "outlet": "TIKR",
+     "title": "Shopify Soars 10% on JPMorgan's Top 2027 Pick as Meta's Muse Tops EU App Charts",
+     "url": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts"
     },
     {
-     "outlet": "TradingKey",
-     "title": "Shopify Inc Stock (SHOP) Moved Down by 4.21% on Dec 10: Facts Behind the Movement",
-     "url": "https://www.tradingkey.com/news/market-movers/262344333-market-movers-shop-20261210"
+     "outlet": "Investing.com",
+     "title": "These are JPMorgan's top internet picks for 2027",
+     "url": "https://www.investing.com/news/stock-market-news/these-are-jpmorgans-top-internet-picks-for-2027-5081839"
+    },
+    {
+     "outlet": "The Motley Fool",
+     "title": "Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-shopify-jumps-on-strong-holiday-sales-momentum-and-broadening-growth/"
     }
    ],
    "missing": false
@@ -816,10 +734,10 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "TMUS",
    "name": "T-Mobile US Inc.",
-   "close": 161.43,
-   "prev_close": 163.15,
-   "pct_change": -1.05,
-   "market_cap": 170998360925.0,
+   "close": 158.27,
+   "prev_close": 161.43,
+   "pct_change": -1.96,
+   "market_cap": 167651071932.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -828,22 +746,17 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "ADI",
    "name": "Analog Devices Inc.",
-   "close": 327.89,
-   "prev_close": 345.51,
-   "pct_change": -5.1,
-   "market_cap": 158264776129.0,
+   "close": 338.61,
+   "prev_close": 327.89,
+   "pct_change": 3.27,
+   "market_cap": 163439053135.0,
    "mover": true,
-   "reason": "No Analog Devices-specific news found; it underperformed the market as chip stocks sold off on AI financing and rate worries.",
+   "reason": "No clear Analog Devices-specific catalyst found; it rose with the semiconductor rebound (PHLX Semiconductor Index +4.24%) after the prior session's sell-off.",
    "sources": [
     {
-     "outlet": "MarketWatch",
-     "title": "Analog Devices Inc. stock underperforms Thursday when compared to competitors",
-     "url": "https://www.marketwatch.com/data-news/analog-devices-inc-stock-underperforms-thursday-when-compared-to-competitors-b64ae21f-d3c5b59551a4"
-    },
-    {
      "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+     "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+     "url": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
     }
    ],
    "missing": false
@@ -851,56 +764,34 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "ISRG",
    "name": "Intuitive Surgical Inc.",
-   "close": 395.64,
-   "prev_close": 412.63,
-   "pct_change": -4.12,
-   "market_cap": 137146128002.0,
-   "mover": true,
-   "reason": "Intuitive fell more than the market as investors weighed its planned price cuts on select da Vinci instruments, which are expected to lower instruments and accessories revenue per procedure by 3% to 5% once fully implemented.",
-   "sources": [
-    {
-     "outlet": "MarketBeat",
-     "title": "ISRG News Today | Why did Intuitive Surgical stock drop today?",
-     "url": "https://www.marketbeat.com/stocks/NASDAQ/ISRG/news/"
-    },
-    {
-     "outlet": "Yahoo Finance (Simply Wall St)",
-     "title": "Intuitive Surgical (ISRG) Faces A Valuation Test After Instrument Price Cuts",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/intuitive-surgical-isrg-faces-valuation-042846459.html"
-    }
-   ],
+   "close": 402.67,
+   "prev_close": 395.64,
+   "pct_change": 1.78,
+   "market_cap": 139583032958.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "VRTX",
    "name": "Vertex Pharmaceuticals Incorporated",
-   "close": 524.58,
-   "prev_close": 541.07,
-   "pct_change": -3.05,
-   "market_cap": 133000795537.0,
-   "mover": true,
-   "reason": "No clear Vertex-specific news on the day; it fell with the broad market sell-off.",
-   "sources": [
-    {
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-     "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
-    },
-    {
-     "outlet": "Sharecast",
-     "title": "US close: Stocks tumble amid fears surrounding AI buildout, sticky inflation",
-     "url": "https://www.sharecast.com/news/market-report-us-close/us-close-stocks-tumble-amid-fears-surrounding-ai-buildout-sticky-inflation--24442308.html"
-    }
-   ],
+   "close": 521.38,
+   "prev_close": 524.58,
+   "pct_change": -0.61,
+   "market_cap": 132189471897.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "APP",
    "name": "Applovin Corporation",
-   "close": 438.37,
-   "prev_close": 437.0,
-   "pct_change": 0.31,
-   "market_cap": 145241656440.0,
+   "close": 448.53,
+   "prev_close": 438.37,
+   "pct_change": 2.32,
+   "market_cap": 148607889936.0,
    "mover": false,
    "reason": "",
    "sources": [],
@@ -909,38 +800,22 @@ window.DASHBOARD_DATA = {
   {
    "ticker": "SNY",
    "name": "Sanofi ADS",
-   "close": 52.22,
-   "prev_close": 53.97,
-   "pct_change": -3.24,
-   "market_cap": 127356968519.0,
-   "mover": true,
-   "reason": "Sanofi's US shares fell more than the broader market a day after it unveiled an R&D reset that cuts 16 clinical programmes and reviews key cancer and MS projects, and said 2027 earnings per share would dip slightly because of financing costs for its Insmed deal; no source tied Thursday's US move directly to that.",
-   "sources": [
-    {
-     "outlet": "Reuters (via Euronext)",
-     "title": "Sanofi retreats from cancer, neurology in R&D reset",
-     "url": "https://live.euronext.com/en/financial-news/sanofi-sees-slight-fall-2027-earnings-due-insmed-deal-it-resets-strategy"
-    },
-    {
-     "outlet": "Sanofi press release",
-     "title": "Sanofi announces focused strategy to deliver profitable, long-term growth",
-     "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-12-09-12-30-00-3418115"
-    },
-    {
-     "outlet": "Sharecast",
-     "title": "US close: Stocks tumble amid fears surrounding AI buildout, sticky inflation",
-     "url": "https://www.sharecast.com/news/market-report-us-close/us-close-stocks-tumble-amid-fears-surrounding-ai-buildout-sticky-inflation--24442308.html"
-    }
-   ],
+   "close": 52.83,
+   "prev_close": 52.22,
+   "pct_change": 1.17,
+   "market_cap": 128844671060.0,
+   "mover": false,
+   "reason": "",
+   "sources": [],
    "missing": false
   },
   {
    "ticker": "ADP",
    "name": "Automatic Data Processing Inc.",
-   "close": 316.38,
-   "prev_close": 321.89,
-   "pct_change": -1.71,
-   "market_cap": 124893993888.0,
+   "close": 311.3,
+   "prev_close": 316.38,
+   "pct_change": -1.61,
+   "market_cap": 122888609181.0,
    "mover": false,
    "reason": "",
    "sources": [],
