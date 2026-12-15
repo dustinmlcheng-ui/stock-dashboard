@@ -1,664 +1,445 @@
 {
-  "session_date": "2026-12-14",
-  "generated_at": "2026-12-15T06:20:28+08:00",
+  "session_date": "2026-12-15",
+  "generated_at": "2026-12-16T06:26:40+08:00",
   "threshold_pct": 3,
-  "market_context": "The Nasdaq-100 fell 1.37% to 25,951.63 (QQQ -1.37% to $631.80) as an early rally faded and chip stocks led losses amid lingering worries about the AI trade, Nvidia's export-control scrutiny and further Fed rate hikes; the PHLX Semiconductor Index dropped 3.07% to 8,886.08. The Nasdaq Composite fell 1.18% to 23,308.75, the S&P 500 1.15% to 6,984.58 and the Dow 1.01% to 48,499.55.",
-  "market_cap_basis": "Shares outstanding x 2026-12-14 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes.",
+  "market_context": "The Nasdaq-100 slipped 0.86% to 25,728.48 (QQQ -0.83% to $626.53) as Oracle's 9.9% jump on a strong revenue forecast failed to lift beaten-down tech broadly, while energy and bank stocks fell and worries about AI returns, AI financing and further Fed rate hikes lingered; the PHLX Semiconductor Index edged down 0.52% to 8,840.19. The Nasdaq Composite fell 0.87% to 23,106.43, the S&P 500 1.30% to 6,893.46 and the Dow 1.62% to 47,713.51.",
+  "market_cap_basis": "Shares outstanding x 2026-12-15 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes.",
   "stocks": [
-    {
-      "ticker": "INTC",
-      "name": "Intel Corporation Common Stock",
-      "close": 51.86,
-      "prev_close": 54.65,
-      "pct_change": -5.11,
-      "market_cap_usd": 275635895917,
-      "is_mover": true,
-      "reason": "Intel fell with the chip sell-off after Bank of America kept its Neutral rating but cut its price target to $60 from $80; Investopedia listed Intel among the chip stocks that tumbled about 5% as Nvidia, Intel and Texas Instruments led the decline.",
-      "sources": [
-        {
-          "outlet": "MarketBeat",
-          "title": "Intel (NASDAQ:INTC) Stock Price Down 5.1% After Analyst Downgrade",
-          "url": "https://www.marketbeat.com/instant-alerts/price-intel-nasdaq-intc-stock-price-down-51-after-analyst-downgrade-2026-12-14/"
-        },
-        {
-          "outlet": "TradingView",
-          "title": "B of A Securities maintains Intel at Neutral, lowers price target to $60 from $80",
-          "url": "https://www.tradingview.com/news/tradingview:0a1348e3c8d24:0-b-of-a-securities-maintains-intel-at-neutral-lowers-price-target-to-60-from-80/"
-        },
-        {
-          "outlet": "Investopedia",
-          "title": "Markets News, Dec. 14, 2026: Major Indexes Tumble to Start Week as Nvidia, Intel Lead Chip Stock Sell-Off",
-          "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605"
-        }
-      ]
-    },
-    {
-      "ticker": "TXN",
-      "name": "Texas Instruments Incorporated Common Stock",
-      "close": 261.85,
-      "prev_close": 275.85,
-      "pct_change": -5.08,
-      "market_cap_usd": 239270757641,
-      "is_mover": true,
-      "reason": "Texas Instruments slid with the broad semiconductor sell-off; Bank of America kept a Buy rating but lowered its price target to $350 from $370 as part of cuts across the chip group, and coverage pointed to the sector decline rather than any company announcement.",
-      "sources": [
-        {
-          "outlet": "StockAnalysis",
-          "title": "Texas Instruments (TXN) Analyst Ratings: Bank of America Securities Buy, $370 to $350, Dec 14, 2026",
-          "url": "https://stockanalysis.com/stocks/txn/ratings/"
-        },
-        {
-          "outlet": "Tiger Brokers (TipRanks)",
-          "title": "Texas Instruments price target lowered to $350 from $370 at BofA",
-          "url": "https://www.itiger.com/news/2691854128"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "Texas Instruments Inc. stock underperforms Monday when compared to competitors",
-          "url": "https://www.marketwatch.com/data-news/texas-instruments-inc-stock-underperforms-monday-when-compared-to-competitors-4f392662-fc92465e182b"
-        }
-      ]
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA Corporation Common Stock",
-      "close": 135.3,
-      "prev_close": 142.1,
-      "pct_change": -4.79,
-      "market_cap_usd": 176290820668,
-      "is_mover": true,
-      "reason": "KLA fell with semiconductor-equipment peers after Bank of America kept a Buy rating but cut its price target to $165 from $220 in its Dec. 14 chip-group review; Quiver attributed the drop mainly to the broader equipment sell-off rather than a company-specific shock.",
-      "sources": [
-        {
-          "outlet": "StockAnalysis",
-          "title": "KLA Corporation (KLAC) Analyst Ratings: Bank of America Securities Buy, $220 to $165, Dec 14, 2026",
-          "url": "https://stockanalysis.com/stocks/klac/ratings/"
-        },
-        {
-          "outlet": "Tiger Brokers (TipRanks)",
-          "title": "KLA Corp. price target lowered to $165 from $220 at BofA",
-          "url": "https://www.itiger.com/news/2691756549"
-        },
-        {
-          "outlet": "Quiver Quantitative",
-          "title": "Why KLA (KLAC) Stock Is Down Today",
-          "url": "https://www.quiverquant.com/news/Why+KLA+%28KLAC%29+Stock+Is+Down+Today"
-        }
-      ]
-    },
-    {
-      "ticker": "QCOM",
-      "name": "QUALCOMM Incorporated Common Stock",
-      "close": 148.35,
-      "prev_close": 155.65,
-      "pct_change": -4.69,
-      "market_cap_usd": 158734502748,
-      "is_mover": true,
-      "reason": "Qualcomm fell after Counterpoint Research forecast that global smartphone chip shipments could drop 20% in 2026 as AI-driven memory shortages and higher component prices squeeze phone makers, a direct hit to its core handset business; the broader chip sell-off added pressure.",
-      "sources": [
-        {
-          "outlet": "Benzinga",
-          "title": "Qualcomm Stock Slides As AI Boom Squeezes Smartphone Chip Demand: What's Going On?",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64140681/qualcomm-stock-slides-as-ai-boom-squeezes-smartphone-chip-demand-whats-going-on"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "Qualcomm Inc. stock underperforms Monday when compared to competitors",
-          "url": "https://www.marketwatch.com/data-news/qualcomm-inc-stock-underperforms-monday-when-compared-to-competitors-c91b40ce-0a0aad34b16d"
-        }
-      ]
-    },
-    {
-      "ticker": "LRCX",
-      "name": "Lam Research Corporation Common Stock",
-      "close": 174.49,
-      "prev_close": 182.15,
-      "pct_change": -4.21,
-      "market_cap_usd": 217967851890,
-      "is_mover": true,
-      "reason": "Lam Research dropped with chip-equipment stocks after Bank of America kept a Buy rating but cut its price target to $220 from $345, and HSBC lowered its target to $204 from $309.",
-      "sources": [
-        {
-          "outlet": "StockAnalysis",
-          "title": "Lam Research (LRCX) Analyst Ratings: Bank of America Securities Buy, $345 to $220, Dec 14, 2026",
-          "url": "https://stockanalysis.com/stocks/lrcx/ratings/"
-        },
-        {
-          "outlet": "Fiscal.ai via Poisar",
-          "title": "HSBC Adjusts Price Target on Lam Research to $204 From $309",
-          "url": "https://poisar.com/news/143610137"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "Lam Research Corp. stock underperforms Monday when compared to competitors",
-          "url": "https://www.marketwatch.com/data-news/lam-research-corp-stock-underperforms-monday-when-compared-to-competitors-5832fc4a-ffd6b6805c7d"
-        }
-      ]
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms Inc. Class A Common Stock",
-      "close": 659.14,
-      "prev_close": 687.34,
-      "pct_change": -4.1,
-      "market_cap_usd": 1684920838085,
-      "is_mover": true,
-      "reason": "Meta fell after weekend outages disrupted Instagram, Facebook, WhatsApp and some of its ad tools, and after Wells Fargo analyst Ken Gawrelski kept an Overweight rating but trimmed his price target to $900 from $995.",
-      "sources": [
-        {
-          "outlet": "Benzinga",
-          "title": "Meta Stock Slides After Weekend Outages, Wells Fargo Target Cut",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64134010/meta-stock-slides-after-weekend-outages-wells-fargo-target-cut"
-        },
-        {
-          "outlet": "TipRanks",
-          "title": "Meta Platforms Stock (META) Drops as Company Says Outages Are 'Not a Cyber Attack'",
-          "url": "https://www.tipranks.com/news/meta-platforms-stock-meta-drops-as-company-says-outages-are-not-a-cyber-attack"
-        },
-        {
-          "outlet": "MarketBeat",
-          "title": "Meta Platforms (NASDAQ:META) Stock Falls 4.1% on Analyst Downgrade",
-          "url": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-stock-falls-41-on-analyst-downgrade-2026-12-14/"
-        }
-      ]
-    },
-    {
-      "ticker": "AMAT",
-      "name": "Applied Materials Inc. Common Stock",
-      "close": 297.27,
-      "prev_close": 309.87,
-      "pct_change": -4.07,
-      "market_cap_usd": 235912696903,
-      "is_mover": true,
-      "reason": "Applied Materials fell with chip-equipment stocks after Bank of America analyst Vivek Arya kept a Buy rating but cut its price target to $370 from $520, while HSBC lowered its target to $432 from $493; concerns about proposed export curbs on equipment also weighed on the group.",
-      "sources": [
-        {
-          "outlet": "StockAnalysis",
-          "title": "Applied Materials (AMAT) Analyst Ratings: Bank of America Securities Buy, $520 to $370, Dec 14, 2026",
-          "url": "https://stockanalysis.com/stocks/amat/ratings/"
-        },
-        {
-          "outlet": "Fiscal.ai summary (bothub)",
-          "title": "AMAT stock: BofA cuts Applied Materials price target to $370 from $520, HSBC to $432",
-          "url": "https://fire.bothub.chat/en/news/72250-amat"
-        },
-        {
-          "outlet": "Investopedia",
-          "title": "Markets News, Dec. 14, 2026: Major Indexes Tumble to Start Week as Nvidia, Intel Lead Chip Stock Sell-Off",
-          "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605"
-        }
-      ]
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix Inc. Common Stock",
-      "close": 59.41,
-      "prev_close": 61.89,
-      "pct_change": -4.01,
-      "market_cap_usd": 243956820049,
-      "is_mover": true,
-      "reason": "Netflix had its worst day in more than a month after Jefferies analyst John Colantuoni kept a Buy rating but cut his price target to $80 from $85, urging investors to be selective among streamers; investors also weighed the cost of its reported $3.8 billion World Cup rights deal.",
-      "sources": [
-        {
-          "outlet": "TipRanks",
-          "title": "Netflix Stock (NFLX) Falls 4% as Price Target Cut by Jefferies",
-          "url": "https://www.tipranks.com/news/netflix-stock-nflx-falls-4-as-price-target-cut-by-jefferies"
-        },
-        {
-          "outlet": "The Motley Fool",
-          "title": "Stock Market Today, Dec. 14: Netflix Falls on Analyst Price Target Cut and Heavy Sports Rights Spending",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-netflix-falls-on-analyst-price-target-cut-and-heavy-sports-rights-spending/"
-        },
-        {
-          "outlet": "MarketBeat",
-          "title": "Netflix (NASDAQ:NFLX) Shares Down 4% Following Analyst Downgrade",
-          "url": "https://www.marketbeat.com/instant-alerts/price-netflix-nasdaq-nflx-shares-down-4-following-analyst-downgrade-2026-12-14/"
-        }
-      ]
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences Inc. Common Stock",
-      "close": 159.62,
-      "prev_close": 166.23,
-      "pct_change": -3.98,
-      "market_cap_usd": 197982843510,
-      "is_mover": true,
-      "reason": "Gilead fell after updated ASH data on its anito-cel cell therapy for multiple myeloma left analysts split on whether it can match J&J and Legend's Carvykti on durability, ahead of an FDA decision due Dec. 23; BioPharma Dive said the data left investors and analysts skeptical.",
-      "sources": [
-        {
-          "outlet": "BioPharma Dive",
-          "title": "ASH '26: Carvykti's edge, Disc's second act and a Jakafi successor",
-          "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/"
-        },
-        {
-          "outlet": "Fierce Biotech",
-          "title": "ASH: Gilead's CAR-T data divide analysts as Carvykti showdown looms",
-          "url": "https://www.fiercebiotech.com/biotech/gileads-car-t-data-divide-analysts-carvykti-showdown-looms"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla Inc. Common Stock",
-      "close": 362.57,
-      "prev_close": 349.17,
-      "pct_change": 3.84,
-      "market_cap_usd": 1433151477432,
-      "is_mover": true,
-      "reason": "Tesla rose after its support site began listing China among markets eligible for monthly FSD (Supervised) subscriptions, a possible sign of recurring software billing there, as it rolled out its 2026 Holiday Update with FSD v15.1.1; it also opened robotaxi-only charging hubs in Austin and rebounded after a roughly 15% slide over five sessions.",
-      "sources": [
-        {
-          "outlet": "Investing.com",
-          "title": "Why is Tesla stock rallying today?",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5085598"
-        },
-        {
-          "outlet": "GuruFocus via Yahoo Finance",
-          "title": "Tesla Stocks Jump 4.44% as China Appears on Its FSD Subscription List",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-jump-4-44-174314061.html"
-        },
-        {
-          "outlet": "Investor's Business Daily",
-          "title": "Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Jump",
-          "url": "https://www.investors.com/news/tesla-robotaxi-elon-musk-ai-texas-electric-vehicle-ev-cybercab/"
-        },
-        {
-          "outlet": "X (@elonmusk)",
-          "title": "Tesla Christmas/Holiday Update",
-          "url": "https://x.com/elonmusk/status/2132359523713376745"
-        }
-      ]
-    },
-    {
-      "ticker": "APP",
-      "name": "Applovin Corporation Class A Common Stock",
-      "close": 431.93,
-      "prev_close": 448.53,
-      "pct_change": -3.7,
-      "market_cap_usd": 143107941467,
-      "is_mover": true,
-      "reason": "No clear company-specific news for Monday's drop; AppLovin fell with the tech sell-off even though Jefferies kept a Buy rating and raised its price target to $600 from $500, and GuruFocus said the stock was down without company news.",
-      "sources": [
-        {
-          "outlet": "GuruFocus",
-          "title": "AppLovin Corp (APP) Stock Price, Trades & News: Why is AppLovin stock down today?",
-          "url": "https://www.gurufocus.com/stock/APP/summary"
-        },
-        {
-          "outlet": "StockAnalysis",
-          "title": "AppLovin (APP) Analyst Ratings: Jefferies Buy, $500 to $600, Dec 14, 2026",
-          "url": "https://stockanalysis.com/stocks/app/ratings/"
-        },
-        {
-          "outlet": "StockAnalysis",
-          "title": "AppLovin (APP) Stock Price History: 431.93, -3.70% at close Dec 14, 2026",
-          "url": "https://stockanalysis.com/stocks/app/history/"
-        }
-      ]
-    },
     {
       "ticker": "SKHY",
       "name": "SK hynix Inc. American Depositary Shares",
-      "close": 124.14,
-      "prev_close": 128.85,
-      "pct_change": -3.66,
-      "market_cap_usd": 904813627251,
+      "close": 117.46,
+      "prev_close": 124.14,
+      "pct_change": -5.38,
+      "market_cap_usd": 856125409627,
       "is_mover": true,
-      "reason": "SK hynix's US-listed shares fell with the chip sell-off after JPMorgan kept an Overweight rating but cut its ADR price target by 32.6% to $175 from $260, lowering 2027-28 profit forecasts on expected memory-price declines; the Korean shares rose 2.23% in Seoul the same day.",
+      "reason": "The SK hynix ADR fell with a sell-off in Seoul, where SK hynix dropped 3.02% and the KOSPI lost 2.36% amid heavy foreign selling and worries that the company's 20 trillion won buyback, about 99% complete, would soon stop supporting the shares. A Nikkei report that SK hynix is weighing a packaging plant in Japan, which the company said is undecided, added to the noise.",
       "sources": [
         {
-          "outlet": "Sina Finance (Gelonghui)",
-          "title": "US Stocks Movement: SK Hynix falls 1.8% pre-market, JPMorgan cuts target 32.6% to $175",
-          "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-14/doc-inkeaxai3028620.shtml"
-        },
-        {
-          "outlet": "HTX (Gelonghui)",
-          "title": "JPMorgan Downgrades SK Hynix Price Target to $175, Expects DRAM/NAND to Fall 5% and 20% Respectively in 2028",
-          "url": "https://www.htx.com/feed/news/1725496/"
+          "outlet": "The Korea Times",
+          "title": "KOSPI barely holds 5,000 as SK hynix buyback winds down",
+          "url": "https://www.koreatimes.co.kr/economy/20261215/kospi-barely-holds-5000-as-sk-hynix-buyback-winds-down"
         },
         {
           "outlet": "GuruFocus via Yahoo Finance",
-          "title": "SK hynix Stocks Climb 2.23% as Bargain Hunters Return to Korean Memory",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-climb-2-170059165.html"
+          "title": "SK hynix Stocks Fall 3.02% as Japan Packaging Plant Report Meets Seoul Chip Selloff",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-3-174746916.html"
         }
       ]
     },
     {
-      "ticker": "PEP",
-      "name": "PepsiCo Inc. Common Stock",
-      "close": 138.81,
-      "prev_close": 133.97,
-      "pct_change": 3.61,
-      "market_cap_usd": 191343488128,
+      "ticker": "ANT",
+      "name": "Anthropic PBC Class A Common Stock",
+      "close": 129.22,
+      "prev_close": 123.21,
+      "pct_change": 4.88,
+      "market_cap_usd": 1708242242107,
       "is_mover": true,
-      "reason": "PepsiCo rose after a Wall Street Journal report, published Saturday, said its board was considering replacing CEO Ramon Laguarta and evaluating internal candidates, raising hopes of a shake-up as North American demand and margins lag.",
+      "reason": "Anthropic rose as its first post-IPO lockup expired without heavy selling, with up to 303 million shares becoming eligible for sale, and as it signed a 15-year, $1.9 billion lease to be the sole tenant of Macquarie Technology's 55MW Sydney data centre. A wave of Buy-rated analyst initiations after the quiet period, including from Goldman Sachs ($164), Deutsche Bank ($170), Wells Fargo ($150) and Bank of America ($148), kept supporting the stock.",
       "sources": [
         {
-          "outlet": "Reuters via Investing.com",
-          "title": "PepsiCo shares climb as potential CEO shakeup fuels turnaround hopes",
-          "url": "https://www.investing.com/news/stock-market-news/pepsico-shares-climb-as-potential-ceo-shakeup-fuels-turnaround-hopes-5085634"
-        },
-        {
-          "outlet": "TipRanks",
-          "title": "PepsiCo Stock (PEP) Climbs 3% amid Report That Board May Replace CEO Ramon Laguarta",
-          "url": "https://www.tipranks.com/news/pepsico-stock-pep-climbs-3-on-report-that-board-may-replace-ceo-ramon-laguarta"
-        }
-      ]
-    },
-    {
-      "ticker": "ADI",
-      "name": "Analog Devices Inc. Common Stock",
-      "close": 326.83,
-      "prev_close": 338.61,
-      "pct_change": -3.48,
-      "market_cap_usd": 157753125580,
-      "is_mover": true,
-      "reason": "Analog Devices fell with the semiconductor sell-off after Bank of America analyst Vivek Arya kept a Buy rating but lowered its price target to $400 from $425 in a 2027 look-ahead on the US chip group.",
-      "sources": [
-        {
-          "outlet": "TheFly via TipRanks",
-          "title": "Analog Devices price target lowered to $400 from $425 at BofA",
-          "url": "https://www.tipranks.com/news/the-fly/analog-devices-price-target-lowered-to-400-from-425-at-bofa-thefly-news"
-        },
-        {
-          "outlet": "StockAnalysis",
-          "title": "Analog Devices (ADI) Analyst Ratings: Bank of America Securities Buy, $425 to $400, Dec 14, 2026",
-          "url": "https://stockanalysis.com/stocks/adi/ratings/"
+          "outlet": "Macquarie Technology Group",
+          "title": "Macquarie Technology Group signs IC3 SuperWest customer contract and secures funding",
+          "url": "https://www.macquarietechnologygroup.com/news/macquarie-technology-group-signs-ic3-superwest-customer-contract-and-secures-funding/"
         },
         {
           "outlet": "Reuters via Investing.com",
-          "title": "Wall Street falls with chip stocks; AI concerns linger",
-          "url": "https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882"
-        }
-      ]
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc American Depositary Shares",
-      "close": 151.9,
-      "prev_close": 156.95,
-      "pct_change": -3.22,
-      "market_cap_usd": 161648826893,
-      "is_mover": true,
-      "reason": "Arm fell after Bank of America kept a Neutral rating and cut its price target to $175 from $230, part of its Monday cuts across chip stocks, as the sector sold off.",
-      "sources": [
-        {
-          "outlet": "MarketBeat",
-          "title": "ARM (NASDAQ:ARM) Shares Down 3.2% After Analyst Downgrade",
-          "url": "https://www.marketbeat.com/instant-alerts/price-arm-nasdaq-arm-shares-down-32-after-analyst-downgrade-2026-12-14/"
+          "title": "Anthropic signs 15-year lease for another Australian data centre in $1.9 billion deal",
+          "url": "https://www.investing.com/news/stock-market-news/australias-macquarie-technology-signs-anthropic-lease-for-7095-million-data-centre-5086095"
         },
         {
-          "outlet": "Benzinga",
-          "title": "B of A Securities Maintains Neutral on ARM Holdings, Lowers Price Target to $175",
-          "url": "https://www.benzinga.com/news/26/12/64119362/b-securities-maintains-neutral-arm-holdings-lowers-price-target-175"
+          "outlet": "The Motley Fool",
+          "title": "Why Anthropic Stock Was Climbing Again Today",
+          "url": "https://www.fool.com/investing/2026/12/15/why-anthropic-stock-was-climbing-again-today/"
         },
         {
-          "outlet": "GuruFocus",
-          "title": "ARM Price Target Lowered by B of A Securities to $175",
-          "url": "https://www.gurufocus.com/news/9255070/arm-price-target-lowered-by-b-of-a-securities-to-175"
-        }
-      ]
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V. New York Registry Shares",
-      "close": 1271.57,
-      "prev_close": 1313.11,
-      "pct_change": -3.16,
-      "market_cap_usd": 490085539437,
-      "is_mover": true,
-      "reason": "ASML fell with chip-equipment stocks as the proposed US MATCH Act, which could curb its sales and servicing of older lithography tools in China, stayed in focus; the Dutch prime minister planned to raise it with President Trump at the G20, and the House Rules Committee was due to revisit the defense bill carrying the curbs.",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump's G20",
-          "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
-        },
-        {
-          "outlet": "Politico Europe",
-          "title": "Dutch leader Jetten will lobby Trump to block chip export control bill",
-          "url": "https://www.politico.eu/article/dutch-pm-to-ask-trump-for-help-blocking-the-match-act/"
+          "outlet": "Yahoo Finance",
+          "title": "Anthropic stock jumps to record intraday high as more analysts set lofty targets",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-jumps-to-record-high-as-more-analysts-set-lofty-targets-174159984.html"
         }
       ]
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation Common Stock",
-      "close": 123.62,
-      "prev_close": 127.53,
-      "pct_change": -3.07,
-      "market_cap_usd": 2979241957445,
+      "close": 119.22,
+      "prev_close": 123.62,
+      "pct_change": -3.56,
+      "market_cap_usd": 2873201924542,
       "is_mover": true,
-      "reason": "Nvidia fell as Bank of America cut its price target to $180 from $280 and Evercore ISI cut its target to $151 from $184, citing scrutiny of management and financial reporting, custom-chip competition and funding strains at neocloud customers; doubts over export controls persisted ahead of Commerce Secretary Lutnick's Senate testimony Thursday.",
+      "reason": "Nvidia closed at its lowest level since May 2025 after Reuters reported it had told Chinese customers it was suspending shipments of several AI chips that comply with US export rules, amid scrutiny of its China business. Reports that it is offering unusually long payment terms, including up to a year for Amazon (FT) and financing for a $15.7 billion Oracle equipment deal (Semafor), added to worries about AI financing.",
       "sources": [
         {
-          "outlet": "Stocktwits via Yahoo Finance",
-          "title": "NVDA Stock Price Targets Cut By Evercore, BofA Amid Neocloud Funding Concerns, Rising Scrutiny",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-stock-price-targets-cut-130409433.html"
+          "outlet": "Reuters via CNBC",
+          "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
         },
         {
           "outlet": "Reuters via Investing.com",
-          "title": "Wall Street falls with chip stocks; AI concerns linger",
-          "url": "https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882"
+          "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-5086412"
         },
         {
-          "outlet": "TipRanks",
-          "title": "Why Nvidia Stock Suddenly Dropped Today — and What Wall Street Sees Next",
-          "url": "https://www.tipranks.com/news/why-nvidia-stock-suddenly-dropped-today-and-what-wall-street-sees-next"
+          "outlet": "Yahoo Finance",
+          "title": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html"
         },
         {
-          "outlet": "X (@jimcramer)",
-          "title": "The Nvidia price cuts hitting home - two today. BAC and Evercore.",
-          "url": "https://x.com/jimcramer/status/2132450490671628407"
+          "outlet": "X (@FT)",
+          "title": "Nvidia tells Amazon it can delay chip payments for up to a year",
+          "url": "https://x.com/FT/status/2132710513389850725"
         }
       ]
     },
     {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices Inc. Common Stock",
-      "close": 408.5,
-      "prev_close": 420.28,
-      "pct_change": -2.8,
-      "market_cap_usd": 676605688808,
-      "is_mover": false
+      "ticker": "GILD",
+      "name": "Gilead Sciences Inc. Common Stock",
+      "close": 154.43,
+      "prev_close": 159.62,
+      "pct_change": -3.25,
+      "market_cap_usd": 191545483076,
+      "is_mover": true,
+      "reason": "Gilead traded ex-dividend for its $0.82 quarterly payout, which accounts for only about half a percentage point of the drop, and fell for a second straight day after a roughly 4% decline on Monday. No clear company-specific catalyst was found for the rest of the move; other large drugmakers such as Amgen (-2.3%) and Vertex (-1.8%) also fell, and Pfizer dropped 4.9% on a weak 2027 outlook.",
+      "sources": [
+        {
+          "outlet": "Kalkine",
+          "title": "December 15 Ex-Date: Gilead Sciences (NASDAQ:GILD) Pays USD 0.82 With an Anito-Cel FDA Decision Days Away",
+          "url": "https://kalkine.ca/news/dividend-stocks/december-15-ex-date-gilead-sciences-nasdaqgild-pays-usd-082-with-an-anito-cel-fda-decision-days-away"
+        },
+        {
+          "outlet": "AktienCheck",
+          "title": "Gilead Aktienanalyse: Ex-Dividende, zwei Tage Minus und zwei FDA-Entscheide in Sicht",
+          "url": "https://aktiencheck.de/artikel/gilead-aktienanalyse-ex-dividende-zwei-tage-minus-und-zwei-fda-entscheide-in"
+        },
+        {
+          "outlet": "Reuters via Yahoo Finance",
+          "title": "Oracle jumps but US stocks close down as energy shares weigh",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html"
+        }
+      ]
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation Common Stock",
-      "close": 428.19,
-      "prev_close": 439.91,
-      "pct_change": -2.66,
-      "market_cap_usd": 3179822223972,
-      "is_mover": false
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology Inc. Common Stock",
-      "close": 739.65,
-      "prev_close": 756.75,
-      "pct_change": -2.26,
-      "market_cap_usd": 837837778631,
-      "is_mover": false
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks Inc. Common Stock",
-      "close": 430.13,
-      "prev_close": 439.82,
-      "pct_change": -2.2,
-      "market_cap_usd": 353136724606,
-      "is_mover": false
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies Inc. Class A Common Stock",
-      "close": 175.89,
-      "prev_close": 179.83,
-      "pct_change": -2.19,
-      "market_cap_usd": 423806513739,
-      "is_mover": false
-    },
-    {
-      "ticker": "ISRG",
-      "name": "Intuitive Surgical Inc. Common Stock",
-      "close": 410.35,
-      "prev_close": 402.67,
-      "pct_change": 1.91,
-      "market_cap_usd": 142245254219,
+      "ticker": "ARM",
+      "name": "Arm Holdings plc American Depositary Shares",
+      "close": 156.44,
+      "prev_close": 151.9,
+      "pct_change": 2.99,
+      "market_cap_usd": 166480209940,
       "is_mover": false
     },
     {
       "ticker": "SHOP",
       "name": "Shopify Inc. Class A Subordinate Voting Shares",
-      "close": 164.23,
-      "prev_close": 161.28,
-      "pct_change": 1.83,
-      "market_cap_usd": 211285506517,
-      "is_mover": false
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc. Common Stock",
-      "close": 332.67,
-      "prev_close": 338.65,
-      "pct_change": -1.77,
-      "market_cap_usd": 4834421065858,
-      "is_mover": false
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike Holdings Inc. Class A Common Stock",
-      "close": 227.34,
-      "prev_close": 231.4,
-      "pct_change": -1.75,
-      "market_cap_usd": 234295812602,
-      "is_mover": false
-    },
-    {
-      "ticker": "VRTX",
-      "name": "Vertex Pharmaceuticals Incorporated Common Stock",
-      "close": 529.5,
-      "prev_close": 521.38,
-      "pct_change": 1.56,
-      "market_cap_usd": 134248196543,
-      "is_mover": false
-    },
-    {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies Corp. Class A Common Stock",
-      "close": 146.95,
-      "prev_close": 144.76,
-      "pct_change": 1.51,
-      "market_cap_usd": 1995737325300,
-      "is_mover": false
-    },
-    {
-      "ticker": "ANT",
-      "name": "Anthropic PBC Class A Common Stock",
-      "close": 123.21,
-      "prev_close": 121.64,
-      "pct_change": 1.29,
-      "market_cap_usd": 1628792161413,
-      "is_mover": false
-    },
-    {
-      "ticker": "WMT",
-      "name": "Walmart Inc. Common Stock",
-      "close": 122.6,
-      "prev_close": 124.17,
-      "pct_change": -1.26,
-      "market_cap_usd": 972677241365,
-      "is_mover": false
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco Systems Inc. Common Stock (DE)",
-      "close": 119.01,
-      "prev_close": 117.58,
-      "pct_change": 1.22,
-      "market_cap_usd": 469190762373,
-      "is_mover": false
-    },
-    {
-      "ticker": "COST",
-      "name": "Costco Wholesale Corporation Common Stock",
-      "close": 1036.56,
-      "prev_close": 1048.88,
-      "pct_change": -1.17,
-      "market_cap_usd": 459330159448,
-      "is_mover": false
-    },
-    {
-      "ticker": "ADP",
-      "name": "Automatic Data Processing Inc. Common Stock",
-      "close": 308.4,
-      "prev_close": 311.3,
-      "pct_change": -0.93,
-      "market_cap_usd": 121743809211,
-      "is_mover": false
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc. Class A Common Stock",
-      "close": 266.59,
-      "prev_close": 268.85,
-      "pct_change": -0.84,
-      "market_cap_usd": 3277457516831,
+      "close": 168.52,
+      "prev_close": 164.23,
+      "pct_change": 2.61,
+      "market_cap_usd": 216804696994,
       "is_mover": false
     },
     {
       "ticker": "LIN",
       "name": "Linde plc Ordinary Shares",
-      "close": 500.69,
-      "prev_close": 504.56,
-      "pct_change": -0.77,
-      "market_cap_usd": 229858664750,
+      "close": 487.88,
+      "prev_close": 500.69,
+      "pct_change": -2.56,
+      "market_cap_usd": 223977802500,
       "is_mover": false
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc. Common Stock",
-      "close": 348.12,
-      "prev_close": 350.8,
-      "pct_change": -0.76,
-      "market_cap_usd": 1661796024779,
+      "ticker": "ADP",
+      "name": "Automatic Data Processing Inc. Common Stock",
+      "close": 300.71,
+      "prev_close": 308.4,
+      "pct_change": -2.49,
+      "market_cap_usd": 118708108146,
+      "is_mover": false
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials Inc. Common Stock",
+      "close": 290.13,
+      "prev_close": 297.27,
+      "pct_change": -2.4,
+      "market_cap_usd": 230246423904,
+      "is_mover": false
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale Corporation Common Stock",
+      "close": 1011.81,
+      "prev_close": 1036.56,
+      "pct_change": -2.39,
+      "market_cap_usd": 448362681600,
       "is_mover": false
     },
     {
       "ticker": "AMGN",
       "name": "Amgen Inc. Common Stock",
-      "close": 474.83,
-      "prev_close": 472.32,
-      "pct_change": 0.53,
-      "market_cap_usd": 256841002808,
+      "close": 464.08,
+      "prev_close": 474.83,
+      "pct_change": -2.26,
+      "market_cap_usd": 251026204126,
+      "is_mover": false
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks Inc. Common Stock",
+      "close": 439.64,
+      "prev_close": 430.13,
+      "pct_change": 2.21,
+      "market_cap_usd": 360944442416,
+      "is_mover": false
+    },
+    {
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical Inc. Common Stock",
+      "close": 401.79,
+      "prev_close": 410.35,
+      "pct_change": -2.09,
+      "market_cap_usd": 139277984788,
+      "is_mover": false
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings Inc. Class A Common Stock",
+      "close": 231.75,
+      "prev_close": 227.34,
+      "pct_change": 1.94,
+      "market_cap_usd": 238840747097,
+      "is_mover": false
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA Corporation Common Stock",
+      "close": 132.71,
+      "prev_close": 135.3,
+      "pct_change": -1.91,
+      "market_cap_usd": 172916152747,
+      "is_mover": false
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation Common Stock",
+      "close": 171.27,
+      "prev_close": 174.49,
+      "pct_change": -1.85,
+      "market_cap_usd": 213945519796,
+      "is_mover": false
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc. Common Stock",
+      "close": 120.36,
+      "prev_close": 122.6,
+      "pct_change": -1.83,
+      "market_cap_usd": 954905667386,
+      "is_mover": false
+    },
+    {
+      "ticker": "VRTX",
+      "name": "Vertex Pharmaceuticals Incorporated Common Stock",
+      "close": 519.85,
+      "prev_close": 529.5,
+      "pct_change": -1.82,
+      "market_cap_usd": 131801551833,
+      "is_mover": false
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc. Common Stock",
+      "close": 415.79,
+      "prev_close": 408.5,
+      "pct_change": 1.78,
+      "market_cap_usd": 688680257359,
+      "is_mover": false
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Incorporated Common Stock",
+      "close": 145.98,
+      "prev_close": 148.35,
+      "pct_change": -1.6,
+      "market_cap_usd": 156198591706,
+      "is_mover": false
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp. Class A Common Stock",
+      "close": 149.25,
+      "prev_close": 146.95,
+      "pct_change": 1.57,
+      "market_cap_usd": 2026973814133,
+      "is_mover": false
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc. Class A Common Stock",
+      "close": 262.57,
+      "prev_close": 266.59,
+      "pct_change": -1.51,
+      "market_cap_usd": 3228035770361,
+      "is_mover": false
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc. Common Stock",
+      "close": 327.68,
+      "prev_close": 332.67,
+      "pct_change": -1.5,
+      "market_cap_usd": 4761905177835,
+      "is_mover": false
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix Inc. Common Stock",
+      "close": 58.57,
+      "prev_close": 59.41,
+      "pct_change": -1.41,
+      "market_cap_usd": 240507505681,
+      "is_mover": false
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation Common Stock",
+      "close": 422.28,
+      "prev_close": 428.19,
+      "pct_change": -1.38,
+      "market_cap_usd": 3135933387517,
+      "is_mover": false
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc. Class A Common Stock",
+      "close": 177.96,
+      "prev_close": 175.89,
+      "pct_change": 1.18,
+      "market_cap_usd": 428794191211,
       "is_mover": false
     },
     {
       "ticker": "TMUS",
       "name": "T-Mobile US Inc. Common Stock",
-      "close": 157.69,
-      "prev_close": 158.27,
-      "pct_change": -0.37,
-      "market_cap_usd": 167036691910,
+      "close": 155.86,
+      "prev_close": 157.69,
+      "pct_change": -1.16,
+      "market_cap_usd": 165098221194,
+      "is_mover": false
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices Inc. Common Stock",
+      "close": 323.19,
+      "prev_close": 326.83,
+      "pct_change": -1.11,
+      "market_cap_usd": 155996191096,
+      "is_mover": false
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments Incorporated Common Stock",
+      "close": 259.04,
+      "prev_close": 261.85,
+      "pct_change": -1.07,
+      "market_cap_usd": 236703065339,
+      "is_mover": false
+    },
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo Inc. Common Stock",
+      "close": 137.36,
+      "prev_close": 138.81,
+      "pct_change": -1.04,
+      "market_cap_usd": 189344730987,
+      "is_mover": false
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corporation Common Stock",
+      "close": 51.32,
+      "prev_close": 51.86,
+      "pct_change": -1.04,
+      "market_cap_usd": 272765791127,
+      "is_mover": false
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc. Common Stock",
+      "close": 366.18,
+      "prev_close": 362.57,
+      "pct_change": 1.0,
+      "market_cap_usd": 1447420875715,
       "is_mover": false
     },
     {
       "ticker": "AMZN",
       "name": "Amazon.com Inc. Common Stock",
-      "close": 253.28,
-      "prev_close": 252.39,
-      "pct_change": 0.35,
-      "market_cap_usd": 2738751709568,
+      "close": 250.87,
+      "prev_close": 253.28,
+      "pct_change": -0.95,
+      "market_cap_usd": 2712692006151,
+      "is_mover": false
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc. Common Stock",
+      "close": 349.95,
+      "prev_close": 348.12,
+      "pct_change": 0.53,
+      "market_cap_usd": 1670531849115,
+      "is_mover": false
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology Inc. Common Stock",
+      "close": 743.26,
+      "prev_close": 739.65,
+      "pct_change": 0.49,
+      "market_cap_usd": 841926985699,
+      "is_mover": false
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems Inc. Common Stock (DE)",
+      "close": 118.44,
+      "prev_close": 119.01,
+      "pct_change": -0.48,
+      "market_cap_usd": 466943568132,
+      "is_mover": false
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms Inc. Class A Common Stock",
+      "close": 657.72,
+      "prev_close": 659.14,
+      "pct_change": -0.22,
+      "market_cap_usd": 1681290863298,
+      "is_mover": false
+    },
+    {
+      "ticker": "APP",
+      "name": "Applovin Corporation Class A Common Stock",
+      "close": 432.54,
+      "prev_close": 431.93,
+      "pct_change": 0.14,
+      "market_cap_usd": 143310053191,
       "is_mover": false
     },
     {
       "ticker": "SNY",
       "name": "Sanofi ADS",
-      "close": 52.92,
-      "prev_close": 52.83,
-      "pct_change": 0.17,
-      "market_cap_usd": 129064159005,
+      "close": 52.96,
+      "prev_close": 52.92,
+      "pct_change": 0.08,
+      "market_cap_usd": 129161715406,
+      "is_mover": false
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V. New York Registry Shares",
+      "close": 1271.99,
+      "prev_close": 1271.57,
+      "pct_change": 0.03,
+      "market_cap_usd": 490247431800,
       "is_mover": false
     }
   ]
