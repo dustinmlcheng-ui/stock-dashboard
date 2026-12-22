@@ -1,463 +1,557 @@
 {
-  "session_date": "2026-12-21",
-  "generated_at": "2026-12-22T06:26:24+08:00",
+  "session_date": "2026-12-22",
+  "generated_at": "2026-12-23T06:23:34+08:00",
   "threshold_pct": 3,
-  "market_context": "The Nasdaq-100 rose 0.26% to 27,897.92 (QQQ +0.01% to $677.99) for a fourth straight gain, led by Alphabet and other megacaps, while chip-equipment stocks fell as Congress moved on a China chip-export bill and Anthropic slid on its first day in the index; the PHLX Semiconductor Index fell 0.67% to 10,125.62, and the Nasdaq Composite rose 0.52% to 25,017.28, the S&P 500 0.66% to 7,349.16 and the Dow 0.45% to 49,799.83.",
-  "market_cap_basis": "Shares outstanding x 2026-12-21 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes.",
+  "market_context": "The Nasdaq-100 fell 1.33% to 27,528.26 (QQQ −1.30% to $669.19), ending a four-session winning streak, as chip stocks slid after the House sent the Export Controls Modernization Act, a package of China chip-export curbs, to President Trump, and S&P Global Ratings cut Nvidia's credit rating to AA-; the PHLX Semiconductor Index fell 4.57% to 9,662.63, while the Nasdaq Composite lost 1.08% to 24,745.98, the S&P 500 0.42% to 7,318.07 and the Dow 0.04% to 49,781.23.",
+  "market_cap_basis": "Shares outstanding x 2026-12-22 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes.",
   "stocks": [
-    {
-      "ticker": "SHOP",
-      "name": "Shopify Inc. Class A Subordinate Voting Shares",
-      "close": 173.65,
-      "prev_close": 165.71,
-      "pct_change": 4.79,
-      "market_cap_usd": 223404541628,
-      "is_mover": true,
-      "reason": "Shopify climbed toward its 52-week high as software stocks rallied in a broader rebound in the AI trade, extending a run fueled by its AI-shopping push; Benzinga also noted recent price-target increases from Piper Sandler (to $190) and Mizuho (to $200) last week. On the same day Shopify launched Shell, an experimental Shopify Labs app that uses AI agents to build custom software for businesses, though coverage did not directly tie the gain to the launch.",
-      "sources": [
-        {
-          "outlet": "Shopify",
-          "title": "Meet Shell: custom software for every business",
-          "url": "https://www.shopify.com/news/introducing-shell"
-        },
-        {
-          "outlet": "Benzinga",
-          "title": "Shopify Stock Pushes Toward 52-Week High: What's Behind the Climb?",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64356756/shopify-stock-pushes-toward-52-week-high-whats-behind-the-climb"
-        },
-        {
-          "outlet": "X (@Shopify)",
-          "title": "Introducing Shell, an experimental app from Shopify Labs",
-          "url": "https://x.com/Shopify/status/2135028745413304516"
-        }
-      ]
-    },
     {
       "ticker": "ANT",
       "name": "Anthropic PBC Class A Common Stock",
-      "close": 148.5,
-      "prev_close": 155.07,
-      "pct_change": -4.24,
-      "market_cap_usd": 1963116936670,
+      "close": 137.85,
+      "prev_close": 148.5,
+      "pct_change": -7.17,
+      "market_cap_usd": 1822327822908,
       "is_mover": true,
-      "reason": "Anthropic fell on its first day in the Nasdaq-100 in a sell-the-news move: index funds had already done their buying by Friday's close, when the stock jumped nearly 13%, and investors took profits after a six-day rally of more than 30%. It fell as much as 11% intraday before recovering to close down 4.2%.",
+      "reason": "Anthropic fell for a second day as chip and AI stocks sank after the House unanimously passed the Export Controls Modernization Act, which tightens AI chip exports to China. It was also still giving back gains from the index-fund buying that ended when it joined the Nasdaq-100.",
       "sources": [
         {
           "outlet": "The Motley Fool",
-          "title": "Why Anthropic Stock Is Down Today",
-          "url": "https://www.fool.com/investing/2026/12/21/why-anthropic-stock-is-down-today/"
+          "title": "Why Anthropic Stock Just Dropped Again",
+          "url": "https://www.fool.com/investing/2026/12/22/why-anthropic-stock-just-dropped-again/"
         },
         {
-          "outlet": "Bloomberg (via Yahoo Finance)",
-          "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-eyes-worst-drop-since-153052014.html"
-        },
-        {
-          "outlet": "X (@Reuters)",
-          "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
-          "url": "https://x.com/Reuters/status/2135115612955238900"
+          "outlet": "Bloomberg",
+          "title": "Anthropic's Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit"
         }
       ]
     },
     {
       "ticker": "KLAC",
       "name": "KLA Corporation Common Stock",
-      "close": 147.04,
-      "prev_close": 152.82,
-      "pct_change": -3.78,
-      "market_cap_usd": 191587586864,
+      "close": 138.4,
+      "prev_close": 147.04,
+      "pct_change": -5.88,
+      "market_cap_usd": 180323490977,
       "is_mover": true,
-      "reason": "Chip-equipment stocks sold off after the Senate unanimously passed the Export Controls Modernization Act early Sunday; the bill curbs sales of advanced chipmaking machinery to China and could require licenses to repair equipment already in Chinese factories, and the House took it up Monday before passing it 331-0 later that day. China accounted for 34.5% of KLA's revenue in the September quarter.",
+      "reason": "KLA fell with other chip-equipment makers after the House voted 331-0 on Monday to send the Export Controls Modernization Act to President Trump. China supplied about 34.5% of KLA's latest quarterly revenue, and the bill's MATCH Act would push allies to tighten equipment sales to China.",
       "sources": [
         {
-          "outlet": "Investing.com",
-          "title": "Chip-equipment stocks slide as House readies vote on Senate's China chip bill",
-          "url": "https://www.investing.com/news/stock-market-news/chipequipment-stocks-slide-as-house-readies-vote-on-senates-china-chip-bill-5098550"
+          "outlet": "InvestorIdeas",
+          "title": "Lam Research (LRCX) and Applied Materials Fall Harder Than Nvidia as China Chip Bill Reaches Trump",
+          "url": "https://www.investorideas.com/news/2026/technology/12221-lam-research-lrcx-and-applied-materials-fall-harder.asp"
         },
         {
-          "outlet": "Unusual Whales",
-          "title": "KLA falls 5.2% as House debates stricter chip export controls for China",
-          "url": "https://unusualwhales.com/news/kla-stock-falls-house-chip-export-controls-china-2026-12-21"
-        },
-        {
-          "outlet": "Politico",
-          "title": "Senate passes chip curbs targeting Nvidia at 11th hour",
-          "url": "https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266"
-        },
-        {
-          "outlet": "MS NOW",
-          "title": "Congress cracks down on chip exports to China in final votes of the year",
-          "url": "https://www.ms.now/news/congress-cracks-down-on-chip-exports-to-china-in-final-votes-of-the-year"
+          "outlet": "ABC News",
+          "title": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
         }
       ]
     },
     {
-      "ticker": "AMAT",
-      "name": "Applied Materials Inc. Common Stock",
-      "close": 317.75,
-      "prev_close": 328.26,
-      "pct_change": -3.2,
-      "market_cap_usd": 252165580823,
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc. Common Stock",
+      "close": 475.64,
+      "prev_close": 504.94,
+      "pct_change": -5.8,
+      "market_cap_usd": 787810868387,
       "is_mover": true,
-      "reason": "Chip-equipment stocks sold off after the Senate unanimously passed the Export Controls Modernization Act early Sunday; the bill curbs sales of advanced chipmaking machinery to China and could require licenses to repair equipment already in Chinese factories, and the House took it up Monday before passing it 331-0 later that day. The Motley Fool noted China was Applied Materials' largest market last year, at 27% of sales.",
+      "reason": "AMD dropped with the semiconductor group after Congress sent the chip export-control package to President Trump, reviving worries about AI chip sales to China.",
       "sources": [
         {
-          "outlet": "The Motley Fool",
-          "title": "Why Applied Materials Stock Dropped Today",
-          "url": "https://www.fool.com/investing/2026/12/21/why-applied-materials-stock-dropped-today/"
+          "outlet": "The Globe and Mail (Reuters)",
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+          "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-stocks-are-mixed-after-us-approves-chip-exports/"
         },
         {
-          "outlet": "Investing.com",
-          "title": "Chip-equipment stocks slide as House readies vote on Senate's China chip bill",
-          "url": "https://www.investing.com/news/stock-market-news/chipequipment-stocks-slide-as-house-readies-vote-on-senates-china-chip-bill-5098550"
+          "outlet": "TipRanks",
+          "title": "AMD Stock Falls on Tuesday Following a Chip Export Legislation Update",
+          "url": "https://www.tipranks.com/news/amd-stock-falls-on-tuesday-following-a-chip-export-legislation-update"
         },
         {
-          "outlet": "MS NOW",
-          "title": "Congress cracks down on chip exports to China in final votes of the year",
-          "url": "https://www.ms.now/news/congress-cracks-down-on-chip-exports-to-china-in-final-votes-of-the-year"
+          "outlet": "Yahoo Finance",
+          "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
         }
       ]
     },
     {
       "ticker": "LRCX",
       "name": "Lam Research Corporation Common Stock",
-      "close": 191.13,
-      "prev_close": 197.18,
-      "pct_change": -3.07,
-      "market_cap_usd": 238754056304,
+      "close": 180.08,
+      "prev_close": 191.13,
+      "pct_change": -5.78,
+      "market_cap_usd": 224950713117,
       "is_mover": true,
-      "reason": "Chip-equipment stocks sold off after the Senate unanimously passed the Export Controls Modernization Act early Sunday; the bill curbs sales of advanced chipmaking machinery to China and could require licenses to repair equipment already in Chinese factories, and the House took it up Monday before passing it 331-0 later that day. China accounted for 35% of Lam's revenue in the September quarter.",
+      "reason": "Lam Research fell as chip-equipment stocks sold off on the export-control bill headed to President Trump. China was 35% of Lam's revenue in the quarter ended September 27, and the bill would tighten rules on sales of chipmaking tools to China.",
       "sources": [
         {
-          "outlet": "Investing.com",
-          "title": "Chip-equipment stocks slide as House readies vote on Senate's China chip bill",
-          "url": "https://www.investing.com/news/stock-market-news/chipequipment-stocks-slide-as-house-readies-vote-on-senates-china-chip-bill-5098550"
+          "outlet": "InvestorIdeas",
+          "title": "Lam Research (LRCX) and Applied Materials Fall Harder Than Nvidia as China Chip Bill Reaches Trump",
+          "url": "https://www.investorideas.com/news/2026/technology/12221-lam-research-lrcx-and-applied-materials-fall-harder.asp"
         },
         {
-          "outlet": "Politico",
-          "title": "Senate passes chip curbs targeting Nvidia at 11th hour",
-          "url": "https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266"
-        },
-        {
-          "outlet": "MS NOW",
-          "title": "Congress cracks down on chip exports to China in final votes of the year",
-          "url": "https://www.ms.now/news/congress-cracks-down-on-chip-exports-to-china-in-final-votes-of-the-year"
+          "outlet": "Unusual Whales",
+          "title": "Lam Research falls 6.8% premarket after House passes chip export curbs",
+          "url": "https://unusualwhales.com/news/lam-research-stock-falls-premarket-house-chip-export-curbs-2026-12-22"
         }
       ]
     },
     {
-      "ticker": "ISRG",
-      "name": "Intuitive Surgical Inc. Common Stock",
-      "close": 429.9,
-      "prev_close": 417.49,
-      "pct_change": 2.97,
-      "market_cap_usd": 149022134789,
-      "is_mover": false
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc. Class A Common Stock",
-      "close": 290.16,
-      "prev_close": 282.49,
-      "pct_change": 2.72,
-      "market_cap_usd": 3567227195881,
-      "is_mover": false
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix Inc. Common Stock",
-      "close": 63.07,
-      "prev_close": 61.53,
-      "pct_change": 2.5,
-      "market_cap_usd": 258985972152,
-      "is_mover": false
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc. Common Stock",
-      "close": 399.79,
-      "prev_close": 391.05,
-      "pct_change": 2.24,
-      "market_cap_usd": 1908449546895,
-      "is_mover": false
-    },
-    {
-      "ticker": "QCOM",
-      "name": "QUALCOMM Incorporated Common Stock",
-      "close": 165.15,
-      "prev_close": 168.85,
-      "pct_change": -2.19,
-      "market_cap_usd": 176710489258,
-      "is_mover": false
-    },
-    {
-      "ticker": "TMUS",
-      "name": "T-Mobile US Inc. Common Stock",
-      "close": 168.55,
-      "prev_close": 164.96,
-      "pct_change": 2.18,
-      "market_cap_usd": 178540392513,
-      "is_mover": false
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com Inc. Common Stock",
-      "close": 269.62,
-      "prev_close": 264.38,
-      "pct_change": 1.98,
-      "market_cap_usd": 2915438353284,
-      "is_mover": false
-    },
-    {
-      "ticker": "PEP",
-      "name": "PepsiCo Inc. Common Stock",
-      "close": 136.83,
-      "prev_close": 139.37,
-      "pct_change": -1.82,
-      "market_cap_usd": 188614150935,
-      "is_mover": false
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V. New York Registry Shares",
-      "close": 1408.56,
-      "prev_close": 1434.43,
-      "pct_change": -1.8,
-      "market_cap_usd": 542883950788,
-      "is_mover": false
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices Inc. Common Stock",
-      "close": 504.94,
-      "prev_close": 512.84,
-      "pct_change": -1.54,
-      "market_cap_usd": 836340950205,
-      "is_mover": false
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation Common Stock",
-      "close": 458.76,
-      "prev_close": 452.15,
-      "pct_change": 1.46,
-      "market_cap_usd": 3406841043006,
-      "is_mover": false
-    },
-    {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies Corp. Class A Common Stock",
-      "close": 151.77,
-      "prev_close": 154.0,
-      "pct_change": -1.45,
-      "market_cap_usd": 2061198153643,
-      "is_mover": false
-    },
-    {
-      "ticker": "SNY",
-      "name": "Sanofi ADS",
-      "close": 52.29,
-      "prev_close": 51.56,
-      "pct_change": 1.42,
-      "market_cap_usd": 127527687567,
-      "is_mover": false
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms Inc. Class A Common Stock",
-      "close": 722.49,
-      "prev_close": 712.46,
-      "pct_change": 1.41,
-      "market_cap_usd": 1846858653397,
-      "is_mover": false
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies Inc. Class A Common Stock",
-      "close": 207.04,
-      "prev_close": 204.26,
-      "pct_change": 1.36,
-      "market_cap_usd": 498862346146,
-      "is_mover": false
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde plc Ordinary Shares",
-      "close": 500.5,
-      "prev_close": 494.15,
-      "pct_change": 1.29,
-      "market_cap_usd": 229771437709,
-      "is_mover": false
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc. Common Stock",
-      "close": 342.01,
-      "prev_close": 337.76,
-      "pct_change": 1.26,
-      "market_cap_usd": 4970151589284,
-      "is_mover": false
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks Inc. Common Stock",
-      "close": 493.26,
-      "prev_close": 487.45,
-      "pct_change": 1.19,
-      "market_cap_usd": 404966457235,
-      "is_mover": false
-    },
-    {
-      "ticker": "AMGN",
-      "name": "Amgen Inc. Common Stock",
-      "close": 470.13,
-      "prev_close": 475.54,
-      "pct_change": -1.14,
-      "market_cap_usd": 254298728637,
-      "is_mover": false
-    },
-    {
-      "ticker": "ADP",
-      "name": "Automatic Data Processing Inc. Common Stock",
-      "close": 307.76,
-      "prev_close": 311.02,
-      "pct_change": -1.05,
-      "market_cap_usd": 121491169433,
-      "is_mover": false
-    },
-    {
-      "ticker": "COST",
-      "name": "Costco Wholesale Corporation Common Stock",
-      "close": 1030.56,
-      "prev_close": 1041.02,
-      "pct_change": -1.0,
-      "market_cap_usd": 456671383496,
-      "is_mover": false
+      "ticker": "AMAT",
+      "name": "Applied Materials Inc. Common Stock",
+      "close": 299.95,
+      "prev_close": 317.75,
+      "pct_change": -5.6,
+      "market_cap_usd": 238035584537,
+      "is_mover": true,
+      "reason": "Applied Materials slid with Lam and KLA after Congress passed the China chip-export package. China made up about 25% of Applied's latest quarterly revenue, leaving equipment makers exposed to tighter controls.",
+      "sources": [
+        {
+          "outlet": "InvestorIdeas",
+          "title": "Lam Research (LRCX) and Applied Materials Fall Harder Than Nvidia as China Chip Bill Reaches Trump",
+          "url": "https://www.investorideas.com/news/2026/technology/12221-lam-research-lrcx-and-applied-materials-fall-harder.asp"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+          "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+        }
+      ]
     },
     {
       "ticker": "ARM",
       "name": "Arm Holdings plc American Depositary Shares",
-      "close": 197.2,
-      "prev_close": 195.25,
-      "pct_change": 1.0,
-      "market_cap_usd": 209856151751,
-      "is_mover": false
+      "close": 187.13,
+      "prev_close": 197.2,
+      "pct_change": -5.11,
+      "market_cap_usd": 199139874795,
+      "is_mover": true,
+      "reason": "Arm fell as semiconductor stocks sold off after the House unanimously passed the Export Controls Modernization Act, following Senate approval. The drop reversed part of last Thursday's roughly 11% rally tied to an expanded partnership with Anthropic.",
+      "sources": [
+        {
+          "outlet": "Benzinga",
+          "title": "Why Is ARM Stock Falling on Tuesday?",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64385950/why-is-arm-stock-falling-on-tuesday"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+          "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+        }
+      ]
     },
     {
-      "ticker": "APP",
-      "name": "Applovin Corporation Class A Common Stock",
-      "close": 496.16,
-      "prev_close": 491.71,
-      "pct_change": 0.91,
-      "market_cap_usd": 164388761991,
-      "is_mover": false
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology Inc. Common Stock",
-      "close": 800.0,
-      "prev_close": 806.37,
-      "pct_change": -0.79,
-      "market_cap_usd": 906199149301,
-      "is_mover": false
-    },
-    {
-      "ticker": "INTC",
-      "name": "Intel Corporation Common Stock",
-      "close": 59.2,
-      "prev_close": 58.8,
-      "pct_change": 0.68,
-      "market_cap_usd": 314647995691,
-      "is_mover": false
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation Common Stock",
+      "close": 134.93,
+      "prev_close": 141.44,
+      "pct_change": -4.6,
+      "market_cap_usd": 3251812704789,
+      "is_mover": true,
+      "reason": "Nvidia fell on a double hit: the House sent the chip export-control bill to President Trump, and S&P Global Ratings cut Nvidia's long-term credit rating to AA- from AA with a negative outlook, citing governance concerns and potential export-control violations.",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance",
+          "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+        },
+        {
+          "outlet": "The Globe and Mail (Reuters)",
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+          "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-stocks-are-mixed-after-us-approves-chip-exports/"
+        },
+        {
+          "outlet": "Associated Press",
+          "title": "Tech stocks fall and help break Wall Street's 4-day winning streak",
+          "url": "https://www.ajc.com/news/2026/12/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
+        }
+      ]
     },
     {
       "ticker": "SKHY",
       "name": "SK hynix Inc. American Depositary Shares",
-      "close": 131.37,
-      "prev_close": 132.26,
-      "pct_change": -0.67,
-      "market_cap_usd": 957510571761,
-      "is_mover": false
+      "close": 125.34,
+      "prev_close": 131.37,
+      "pct_change": -4.59,
+      "market_cap_usd": 913559991008,
+      "is_mover": true,
+      "reason": "SK hynix's US-listed shares fell with memory stocks after Congress passed the bill limiting China's access to advanced AI chips. TipRanks also cited a report that Alibaba, ByteDance and Tencent are seeking to renegotiate large memory supply deals with Samsung and SK hynix, and SK hynix's Seoul shares closed 5.2% lower.",
+      "sources": [
+        {
+          "outlet": "TipRanks",
+          "title": "Memory Stocks Micron, SanDisk, and SK hynix Are Falling in Pre-Market Today — Here's Why",
+          "url": "https://www.tipranks.com/news/memory-stocks-micron-sandisk-and-sk-hynix-are-falling-in-pre-market-today-heres-why-2"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+        }
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V. New York Registry Shares",
+      "close": 1350.0,
+      "prev_close": 1408.56,
+      "pct_change": -4.16,
+      "market_cap_usd": 520313868828,
+      "is_mover": true,
+      "reason": "ASML fell after Congress passed the MATCH Act, which would push the Netherlands to align with US export rules and could deny licenses for Chinese chipmakers to buy or service immersion DUV lithography tools. ASML warned the restrictions could worsen chip shortages and speed China's push to build its own machines.",
+      "sources": [
+        {
+          "outlet": "ASML",
+          "title": "ASML statement on the MATCH Act",
+          "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act"
+        },
+        {
+          "outlet": "X (@ASMLcompany)",
+          "title": "ASML acknowledges the US Congressional vote on the MATCH Act",
+          "url": "https://x.com/ASMLcompany/status/2135282716220236213"
+        },
+        {
+          "outlet": "Benzinga",
+          "title": "ASML Warns US Chip Restrictions Could Accelerate China's Push for Alternatives",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64366690/asml-warns-us-chip-restrictions-could-accelerate-chinas-push-for-alternatives"
+        }
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corporation Common Stock",
+      "close": 56.87,
+      "prev_close": 59.2,
+      "pct_change": -3.94,
+      "market_cap_usd": 302264036288,
+      "is_mover": true,
+      "reason": "Intel fell with chipmakers on concern over tighter US restrictions on advanced semiconductor exports to China. Reuters reported the same day that ByteDance, Alibaba and Tencent backed commitments for more than 2 million of Intel's Crescent Island AI chips, but tighter controls could cloud that opportunity, and the stock still closed lower.",
+      "sources": [
+        {
+          "outlet": "Benzinga",
+          "title": "Why Is Intel Stock Falling Tuesday?",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64375435/why-is-intel-stock-falling-tuesday-4"
+        },
+        {
+          "outlet": "The Globe and Mail (Reuters)",
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+          "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-stocks-are-mixed-after-us-approves-chip-exports/"
+        }
+      ]
     },
     {
       "ticker": "GILD",
       "name": "Gilead Sciences Inc. Common Stock",
-      "close": 155.66,
-      "prev_close": 156.56,
-      "pct_change": -0.57,
-      "market_cap_usd": 193071113197,
-      "is_mover": false
+      "close": 161.51,
+      "prev_close": 155.66,
+      "pct_change": 3.76,
+      "market_cap_usd": 200327082734,
+      "is_mover": true,
+      "reason": "Gilead rose after its Kite unit announced that the FDA granted accelerated approval to Zenddmya (anito-cel), a one-time CAR-T cell therapy for relapsed or refractory multiple myeloma after three or more prior lines of treatment. The decision came a day before the December 23 target date.",
+      "sources": [
+        {
+          "outlet": "Kite (Gilead)",
+          "title": "FDA Approves ZENDDMYA (anitocabtagene autoleucel), or anito-cel, a Single Infusion CAR T-Cell Therapy for Relapsed or Refractory Multiple Myeloma",
+          "url": "https://www.kitepharma.com/news/press-releases/2026/12/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anitocel-a-single-infusion-car-tcell-therapy-for-relapsed-or-refractory-multiple-myeloma"
+        },
+        {
+          "outlet": "FDA",
+          "title": "FDA grants accelerated approval to anitocabtagene autoleucel for relapsed or refractory multiple myeloma",
+          "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma"
+        },
+        {
+          "outlet": "X (@KitePharma)",
+          "title": "U.S. FDA approves our single infusion cell therapy for certain adults with relapsed or refractory multiple myeloma",
+          "url": "https://x.com/KitePharma/status/2135346765456887867"
+        }
+      ]
     },
     {
-      "ticker": "TSLA",
-      "name": "Tesla Inc. Common Stock",
-      "close": 391.54,
-      "prev_close": 393.33,
-      "pct_change": -0.46,
-      "market_cap_usd": 1547662879953,
-      "is_mover": false
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco Systems Inc. Common Stock (DE)",
-      "close": 131.5,
-      "prev_close": 130.97,
-      "pct_change": 0.4,
-      "market_cap_usd": 518431931304,
-      "is_mover": false
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike Holdings Inc. Class A Common Stock",
-      "close": 256.12,
-      "prev_close": 255.14,
-      "pct_change": 0.38,
-      "market_cap_usd": 263956379635,
-      "is_mover": false
+      "ticker": "MU",
+      "name": "Micron Technology Inc. Common Stock",
+      "close": 773.91,
+      "prev_close": 800.0,
+      "pct_change": -3.26,
+      "market_cap_usd": 876651368400,
+      "is_mover": true,
+      "reason": "Micron fell after Congress unanimously passed the Export Controls Modernization Act. Although Micron sells memory rather than AI processors, tighter limits on AI chip sales to China could reduce Chinese demand for the memory that goes into those data centers.",
+      "sources": [
+        {
+          "outlet": "The Motley Fool",
+          "title": "Why Micron Stock Dropped on Tuesday",
+          "url": "https://www.fool.com/investing/2026/12/22/why-micron-stock-dropped-on-tuesday/"
+        },
+        {
+          "outlet": "TipRanks",
+          "title": "Memory Stocks Micron, SanDisk, and SK hynix Are Falling in Pre-Market Today — Here's Why",
+          "url": "https://www.tipranks.com/news/memory-stocks-micron-sandisk-and-sk-hynix-are-falling-in-pre-market-today-heres-why-2"
+        }
+      ]
     },
     {
       "ticker": "ADI",
       "name": "Analog Devices Inc. Common Stock",
-      "close": 368.22,
-      "prev_close": 367.15,
-      "pct_change": 0.29,
-      "market_cap_usd": 177731109384,
+      "close": 356.59,
+      "prev_close": 368.22,
+      "pct_change": -3.16,
+      "market_cap_usd": 172117580344,
+      "is_mover": true,
+      "reason": "No clear company-specific news found. Analog Devices fell with the broader chip selloff after the House passed the China export-control package; the PHLX Semiconductor Index dropped 4.57%.",
+      "sources": [
+        {
+          "outlet": "Unusual Whales",
+          "title": "Synopsys stock falls 7.9% as chip shares sink on China export curbs",
+          "url": "https://unusualwhales.com/news/synopsys-stock-falls-chip-export-curbs-2026-12-22"
+        },
+        {
+          "outlet": "Associated Press",
+          "title": "Tech stocks fall and help break Wall Street's 4-day winning streak",
+          "url": "https://www.ajc.com/news/2026/12/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc. Common Stock",
+      "close": 388.94,
+      "prev_close": 399.79,
+      "pct_change": -2.71,
+      "market_cap_usd": 1856655633116,
       "is_mover": false
     },
     {
       "ticker": "TXN",
       "name": "Texas Instruments Incorporated Common Stock",
-      "close": 299.03,
-      "prev_close": 299.9,
-      "pct_change": -0.29,
-      "market_cap_usd": 273244730561,
+      "close": 291.86,
+      "prev_close": 299.03,
+      "pct_change": -2.4,
+      "market_cap_usd": 266692985268,
+      "is_mover": false
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Incorporated Common Stock",
+      "close": 161.79,
+      "prev_close": 165.15,
+      "pct_change": -2.03,
+      "market_cap_usd": 173115288690,
+      "is_mover": false
+    },
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo Inc. Common Stock",
+      "close": 139.21,
+      "prev_close": 136.83,
+      "pct_change": 1.74,
+      "market_cap_usd": 191894883189,
+      "is_mover": false
+    },
+    {
+      "ticker": "SNY",
+      "name": "Sanofi ADS",
+      "close": 53.18,
+      "prev_close": 52.29,
+      "pct_change": 1.7,
+      "market_cap_usd": 129698266304,
+      "is_mover": false
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale Corporation Common Stock",
+      "close": 1047.7,
+      "prev_close": 1030.56,
+      "pct_change": 1.66,
+      "market_cap_usd": 464266572531,
+      "is_mover": false
+    },
+    {
+      "ticker": "ADP",
+      "name": "Automatic Data Processing Inc. Common Stock",
+      "close": 312.36,
+      "prev_close": 307.76,
+      "pct_change": 1.49,
+      "market_cap_usd": 123307053224,
+      "is_mover": false
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc. Class A Subordinate Voting Shares",
+      "close": 176.01,
+      "prev_close": 173.65,
+      "pct_change": 1.36,
+      "market_cap_usd": 226440734390,
+      "is_mover": false
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms Inc. Class A Common Stock",
+      "close": 732.04,
+      "prev_close": 722.49,
+      "pct_change": 1.32,
+      "market_cap_usd": 1871270725306,
       "is_mover": false
     },
     {
       "ticker": "VRTX",
       "name": "Vertex Pharmaceuticals Incorporated Common Stock",
-      "close": 524.14,
-      "prev_close": 524.96,
-      "pct_change": -0.16,
-      "market_cap_usd": 132889238343,
+      "close": 517.44,
+      "prev_close": 524.14,
+      "pct_change": -1.28,
+      "market_cap_usd": 131190532856,
       "is_mover": false
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation Common Stock",
-      "close": 141.44,
-      "prev_close": 141.22,
-      "pct_change": 0.16,
-      "market_cap_usd": 3408703934414,
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc. Common Stock",
+      "close": 272.83,
+      "prev_close": 269.62,
+      "pct_change": 1.19,
+      "market_cap_usd": 2950148435516,
       "is_mover": false
     },
     {
       "ticker": "WMT",
       "name": "Walmart Inc. Common Stock",
-      "close": 121.66,
-      "prev_close": 121.78,
-      "pct_change": -0.1,
-      "market_cap_usd": 965219561333,
+      "close": 122.94,
+      "prev_close": 121.66,
+      "pct_change": 1.05,
+      "market_cap_usd": 975374746464,
+      "is_mover": false
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings Inc. Class A Common Stock",
+      "close": 253.46,
+      "prev_close": 256.12,
+      "pct_change": -1.04,
+      "market_cap_usd": 261215004802,
+      "is_mover": false
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp. Class A Common Stock",
+      "close": 150.35,
+      "prev_close": 151.77,
+      "pct_change": -0.94,
+      "market_cap_usd": 2041913067515,
+      "is_mover": false
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen Inc. Common Stock",
+      "close": 466.96,
+      "prev_close": 470.13,
+      "pct_change": -0.67,
+      "market_cap_usd": 252584031902,
+      "is_mover": false
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems Inc. Common Stock (DE)",
+      "close": 130.62,
+      "prev_close": 131.5,
+      "pct_change": -0.67,
+      "market_cap_usd": 514962557685,
+      "is_mover": false
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc. Class A Common Stock",
+      "close": 205.75,
+      "prev_close": 207.04,
+      "pct_change": -0.62,
+      "market_cap_usd": 495754110548,
+      "is_mover": false
+    },
+    {
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical Inc. Common Stock",
+      "close": 431.72,
+      "prev_close": 429.9,
+      "pct_change": 0.42,
+      "market_cap_usd": 149653028906,
+      "is_mover": false
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc Ordinary Shares",
+      "close": 502.56,
+      "prev_close": 500.5,
+      "pct_change": 0.41,
+      "market_cap_usd": 230717149199,
+      "is_mover": false
+    },
+    {
+      "ticker": "TMUS",
+      "name": "T-Mobile US Inc. Common Stock",
+      "close": 169.04,
+      "prev_close": 168.55,
+      "pct_change": 0.29,
+      "market_cap_usd": 179064727256,
+      "is_mover": false
+    },
+    {
+      "ticker": "APP",
+      "name": "Applovin Corporation Class A Common Stock",
+      "close": 497.6,
+      "prev_close": 496.16,
+      "pct_change": 0.29,
+      "market_cap_usd": 164865866588,
+      "is_mover": false
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix Inc. Common Stock",
+      "close": 63.2,
+      "prev_close": 63.07,
+      "pct_change": 0.21,
+      "market_cap_usd": 259519798903,
+      "is_mover": false
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc. Common Stock",
+      "close": 392.16,
+      "prev_close": 391.54,
+      "pct_change": 0.16,
+      "market_cap_usd": 1550113570579,
+      "is_mover": false
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc. Common Stock",
+      "close": 341.54,
+      "prev_close": 342.01,
+      "pct_change": -0.14,
+      "market_cap_usd": 4963321446168,
+      "is_mover": false
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc. Class A Common Stock",
+      "close": 289.92,
+      "prev_close": 290.16,
+      "pct_change": -0.08,
+      "market_cap_usd": 3564276755847,
+      "is_mover": false
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks Inc. Common Stock",
+      "close": 492.88,
+      "prev_close": 493.26,
+      "pct_change": -0.08,
+      "market_cap_usd": 404654473234,
+      "is_mover": false
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation Common Stock",
+      "close": 458.91,
+      "prev_close": 458.76,
+      "pct_change": 0.03,
+      "market_cap_usd": 3407954926849,
       "is_mover": false
     }
   ]
