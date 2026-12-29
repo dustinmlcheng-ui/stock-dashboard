@@ -1,389 +1,417 @@
 {
-  "session_date": "2026-12-28",
-  "generated_at": "2026-12-29T06:16:45+08:00",
+  "session_date": "2026-12-29",
+  "generated_at": "2026-12-30T06:23:04+08:00",
   "threshold_pct": 3,
-  "market_context": "The Nasdaq-100 fell 0.28% to 27,924.63 (QQQ -0.32% to $678.67) as US strikes on Cuba and President Trump's decision to let a China chip-export bill become law without his signature weighed on big tech, though chip-equipment shares rebounded; the PHLX Semiconductor Index rose 0.84% to 9,825.07, while the Nasdaq Composite fell 0.38% to 25,090.63, the S&P 500 0.16% to 7,418.97 and the Dow 0.11% to 50,481.92.",
-  "market_cap_basis": "Shares outstanding x 2026-12-28 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes.",
+  "market_context": "The Nasdaq-100 fell 0.60% to 27,755.77 (QQQ -0.58% to $674.72) as big tech and chip stocks slipped ahead of Friday's start of a US law further restricting China's access to advanced chips; the PHLX Semiconductor Index fell 1.94% to 9,634.80, while the Nasdaq Composite fell 0.61% to 24,936.33, the S&P 500 0.34% to 7,393.40 and the Dow 0.05% to 50,455.94.",
+  "market_cap_basis": "Shares outstanding x 2026-12-29 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes.",
   "stocks": [
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V. New York Registry Shares",
-      "close": 1402.11,
-      "prev_close": 1344.54,
-      "pct_change": 4.28,
-      "market_cap_usd": 540397978519,
+      "ticker": "MU",
+      "name": "Micron Technology Inc. Common Stock",
+      "close": 712.35,
+      "prev_close": 746.26,
+      "pct_change": -4.54,
+      "market_cap_usd": 806913677351,
       "is_mover": true,
-      "reason": "ASML's US shares bounced after a selloff that followed Congress's unanimous passage of the MATCH Act export-control package. Investing.com said investors read President Trump's decision to let the bill become law without his signature as a slightly less severe outcome than an active push for enforcement, even though the curbs are still expected around the start of 2027; Reuters later reported Amsterdam-listed ASML up about 2% as Europe's tech sector recovered from early losses.",
+      "reason": "Micron extended its slide as memory stocks stayed under pressure from the export-control law due to take effect Friday and from the Pentagon's removal of Chinese DRAM maker CXMT from its military blacklist, which Investing.com said gives buyers a \"qualified fourth supplier\" and more leverage on pricing. A close-of-day summary also cited TrendForce's forecast that NAND flash prices will fall 3% to 8% next quarter.",
       "sources": [
         {
-          "outlet": "Investing.com",
-          "title": "Why is ASML stock rallying today?",
-          "url": "https://za.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-4644382"
+          "outlet": "Associated Press",
+          "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+          "url": "https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
         },
         {
-          "outlet": "Reuters",
-          "title": "European stocks starts final week of year higher as energy, defensives gain",
-          "url": "https://www.iex.nl/Nieuws/889840/European-stocks-starts-final-week-of-year-higher-as-energy-defensives-gain.aspx"
+          "outlet": "Investing.com",
+          "title": "Why is Micron Technology stock sliding today?",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-sliding-today-93CH-5106200"
+        },
+        {
+          "outlet": "Benzinga",
+          "title": "NAND Prices Could Fall 8% Next Quarter: Why Micron Is Better Positioned Than Sandisk",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64482531/micron-sandisk-nand-price-outlook"
+        }
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc American Depositary Shares",
+      "close": 179.79,
+      "prev_close": 187.12,
+      "pct_change": -3.92,
+      "market_cap_usd": 191328786502,
+      "is_mover": true,
+      "reason": "No clear company-specific news. Arm fell with other chip stocks as the group extended recent losses ahead of Friday's implementation of the US law restricting China's access to advanced chips; the PHLX Semiconductor Index fell 1.94%. ChartCompass said the drop was most likely tied to those export controls but that the exact trigger was not certain.",
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+          "url": "https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
+        },
+        {
+          "outlet": "ChartCompass",
+          "title": "Why is Arm Holdings stock down? (December 29)",
+          "url": "https://chartcompass.net/stocks/ARM"
+        }
+      ]
+    },
+    {
+      "ticker": "SKHY",
+      "name": "SK hynix Inc. American Depositary Shares",
+      "close": 117.32,
+      "prev_close": 121.48,
+      "pct_change": -3.42,
+      "market_cap_usd": 855105002376,
+      "is_mover": true,
+      "reason": "SK hynix's US-listed shares fell alongside Micron as memory stocks stayed under pressure. A 24/7 Wall Street note carried by Pluang said SK Hynix and Micron were both down about 4% in afternoon trading after the Pentagon removed China's CXMT from its list of military-linked companies, a step investors have read as easing a hurdle for a Chinese DRAM rival.",
+      "sources": [
+        {
+          "outlet": "Pluang (24/7 Wall Street)",
+          "title": "SK Hynix and Micron fell 4% as the Pentagon removed China's CXMT from its military-company list",
+          "url": "https://pluang.com/en/news-feed/saham-memori-tertekan-usai-cxmt-dihapus-dari-daftar-pentagon"
+        },
+        {
+          "outlet": "Investing.com",
+          "title": "Why is Micron Technology stock sliding today?",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-sliding-today-93CH-5106200"
+        },
+        {
+          "outlet": "Associated Press",
+          "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+          "url": "https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
         }
       ]
     },
     {
       "ticker": "LRCX",
       "name": "Lam Research Corporation Common Stock",
-      "close": 185.93,
-      "prev_close": 179.05,
-      "pct_change": 3.84,
-      "market_cap_usd": 232258351938,
-      "is_mover": true,
-      "reason": "Lam Research rebounded from near its 52-week low after shedding roughly 10% over the holiday week on the chip export-control bill. Investing.com said investors were reassessing the damage from the Export Controls Modernization Act of 2026, which became law without President Trump's signature, and that the gain was part of a broader chip-equipment stabilization with Applied Materials and KLA rather than a company-specific catalyst.",
-      "sources": [
-        {
-          "outlet": "Investing.com",
-          "title": "Why is Lam Research stock climbing today?",
-          "url": "https://uk.investing.com/news/stock-market-news/why-is-lam-research-stock-climbing-today-93CH-5052795"
-        }
-      ]
-    },
-    {
-      "ticker": "SHOP",
-      "name": "Shopify Inc. Class A Subordinate Voting Shares",
-      "close": 175.07,
-      "prev_close": 179.99,
-      "pct_change": -2.73,
-      "market_cap_usd": 225231420178,
-      "is_mover": false
-    },
-    {
-      "ticker": "INTC",
-      "name": "Intel Corporation Common Stock",
-      "close": 58.44,
-      "prev_close": 57.07,
-      "pct_change": 2.4,
-      "market_cap_usd": 310608584444,
-      "is_mover": false
-    },
-    {
-      "ticker": "SKHY",
-      "name": "SK hynix Inc. American Depositary Shares",
-      "close": 121.48,
-      "prev_close": 124.43,
-      "pct_change": -2.37,
-      "market_cap_usd": 885425833868,
-      "is_mover": false
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA Corporation Common Stock",
-      "close": 141.76,
-      "prev_close": 138.6,
-      "pct_change": 2.28,
-      "market_cap_usd": 184707946828,
-      "is_mover": false
-    },
-    {
-      "ticker": "AMAT",
-      "name": "Applied Materials Inc. Common Stock",
-      "close": 303.99,
-      "prev_close": 297.52,
-      "pct_change": 2.17,
-      "market_cap_usd": 241245672547,
-      "is_mover": false
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla Inc. Common Stock",
-      "close": 385.83,
-      "prev_close": 393.52,
-      "pct_change": -1.95,
-      "market_cap_usd": 1525092545229,
+      "close": 181.22,
+      "prev_close": 185.93,
+      "pct_change": -2.53,
+      "market_cap_usd": 226374767277,
       "is_mover": false
     },
     {
       "ticker": "ANT",
       "name": "Anthropic PBC Class A Common Stock",
-      "close": 154.16,
-      "prev_close": 157.05,
-      "pct_change": -1.84,
-      "market_cap_usd": 2037940162601,
-      "is_mover": false
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology Inc. Common Stock",
-      "close": 746.26,
-      "prev_close": 760.19,
-      "pct_change": -1.83,
-      "market_cap_usd": 845325232509,
+      "close": 150.34,
+      "prev_close": 154.16,
+      "pct_change": -2.48,
+      "market_cap_usd": 1987441030773,
       "is_mover": false
     },
     {
       "ticker": "NFLX",
       "name": "Netflix Inc. Common Stock",
-      "close": 64.6,
-      "prev_close": 65.59,
-      "pct_change": -1.51,
-      "market_cap_usd": 265268645740,
-      "is_mover": false
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc. Common Stock",
-      "close": 404.12,
-      "prev_close": 398.38,
-      "pct_change": 1.44,
-      "market_cap_usd": 1929119300353,
-      "is_mover": false
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences Inc. Common Stock",
-      "close": 165.6,
-      "prev_close": 163.33,
-      "pct_change": 1.39,
-      "market_cap_usd": 205400082049,
-      "is_mover": false
-    },
-    {
-      "ticker": "SNY",
-      "name": "Sanofi ADS",
-      "close": 53.48,
-      "prev_close": 54.19,
-      "pct_change": -1.31,
-      "market_cap_usd": 130429920698,
-      "is_mover": false
-    },
-    {
-      "ticker": "APP",
-      "name": "Applovin Corporation Class A Common Stock",
-      "close": 499.06,
-      "prev_close": 505.65,
-      "pct_change": -1.3,
-      "market_cap_usd": 165349593986,
-      "is_mover": false
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc American Depositary Shares",
-      "close": 187.12,
-      "prev_close": 184.79,
-      "pct_change": 1.26,
-      "market_cap_usd": 199129222609,
-      "is_mover": false
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms Inc. Class A Common Stock",
-      "close": 729.11,
-      "prev_close": 736.89,
-      "pct_change": -1.06,
-      "market_cap_usd": 1863780957419,
-      "is_mover": false
-    },
-    {
-      "ticker": "TMUS",
-      "name": "T-Mobile US Inc. Common Stock",
-      "close": 171.25,
-      "prev_close": 172.89,
-      "pct_change": -0.95,
-      "market_cap_usd": 181400425181,
-      "is_mover": false
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc. Class A Common Stock",
-      "close": 290.16,
-      "prev_close": 292.91,
-      "pct_change": -0.94,
-      "market_cap_usd": 3567227195881,
-      "is_mover": false
-    },
-    {
-      "ticker": "ADI",
-      "name": "Analog Devices Inc. Common Stock",
-      "close": 362.43,
-      "prev_close": 359.32,
-      "pct_change": 0.87,
-      "market_cap_usd": 174936408828,
+      "close": 63.03,
+      "prev_close": 64.6,
+      "pct_change": -2.43,
+      "market_cap_usd": 258821715357,
       "is_mover": false
     },
     {
       "ticker": "CSCO",
       "name": "Cisco Systems Inc. Common Stock (DE)",
-      "close": 132.2,
-      "prev_close": 133.23,
-      "pct_change": -0.77,
-      "market_cap_usd": 521191632976,
+      "close": 134.95,
+      "prev_close": 132.2,
+      "pct_change": 2.08,
+      "market_cap_usd": 532033365379,
       "is_mover": false
     },
     {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies Inc. Class A Common Stock",
-      "close": 206.82,
-      "prev_close": 208.16,
-      "pct_change": -0.64,
-      "market_cap_usd": 498332290521,
+      "ticker": "AMAT",
+      "name": "Applied Materials Inc. Common Stock",
+      "close": 298.04,
+      "prev_close": 303.99,
+      "pct_change": -1.96,
+      "market_cap_usd": 236523782417,
       "is_mover": false
     },
     {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices Inc. Common Stock",
-      "close": 484.13,
-      "prev_close": 481.1,
-      "pct_change": 0.63,
-      "market_cap_usd": 801872987580,
+      "ticker": "ASML",
+      "name": "ASML Holding N.V. New York Registry Shares",
+      "close": 1375.28,
+      "prev_close": 1402.11,
+      "pct_change": -1.91,
+      "market_cap_usd": 530057239086,
       "is_mover": false
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation Common Stock",
-      "close": 463.73,
-      "prev_close": 466.63,
-      "pct_change": -0.62,
-      "market_cap_usd": 3443749238538,
+      "ticker": "KLAC",
+      "name": "KLA Corporation Common Stock",
+      "close": 139.43,
+      "prev_close": 141.76,
+      "pct_change": -1.64,
+      "market_cap_usd": 181672041982,
       "is_mover": false
     },
     {
-      "ticker": "AAPL",
-      "name": "Apple Inc. Common Stock",
-      "close": 343.76,
-      "prev_close": 345.67,
-      "pct_change": -0.55,
-      "market_cap_usd": 4995582907178,
+      "ticker": "INTC",
+      "name": "Intel Corporation Common Stock",
+      "close": 57.5,
+      "prev_close": 58.44,
+      "pct_change": -1.61,
+      "market_cap_usd": 305612491876,
       "is_mover": false
     },
     {
-      "ticker": "VRTX",
-      "name": "Vertex Pharmaceuticals Incorporated Common Stock",
-      "close": 522.51,
-      "prev_close": 525.41,
-      "pct_change": -0.55,
-      "market_cap_usd": 132475970702,
-      "is_mover": false
-    },
-    {
-      "ticker": "ADP",
-      "name": "Automatic Data Processing Inc. Common Stock",
-      "close": 319.25,
-      "prev_close": 317.59,
-      "pct_change": 0.52,
-      "market_cap_usd": 126026951556,
-      "is_mover": false
-    },
-    {
-      "ticker": "TXN",
-      "name": "Texas Instruments Incorporated Common Stock",
-      "close": 295.19,
-      "prev_close": 293.69,
-      "pct_change": 0.51,
-      "market_cap_usd": 269735855970,
-      "is_mover": false
-    },
-    {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies Corp. Class A Common Stock",
-      "close": 154.47,
-      "prev_close": 155.15,
-      "pct_change": -0.44,
-      "market_cap_usd": 2097866985216,
-      "is_mover": false
-    },
-    {
-      "ticker": "ISRG",
-      "name": "Intuitive Surgical Inc. Common Stock",
-      "close": 436.4,
-      "prev_close": 438.28,
-      "pct_change": -0.43,
-      "market_cap_usd": 151275318995,
-      "is_mover": false
-    },
-    {
-      "ticker": "PEP",
-      "name": "PepsiCo Inc. Common Stock",
-      "close": 141.34,
-      "prev_close": 141.93,
-      "pct_change": -0.42,
-      "market_cap_usd": 194830980383,
-      "is_mover": false
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde plc Ordinary Shares",
-      "close": 510.27,
-      "prev_close": 508.25,
-      "pct_change": 0.4,
-      "market_cap_usd": 234256681309,
-      "is_mover": false
-    },
-    {
-      "ticker": "AMGN",
-      "name": "Amgen Inc. Common Stock",
-      "close": 474.83,
-      "prev_close": 476.44,
-      "pct_change": -0.34,
-      "market_cap_usd": 256841002808,
-      "is_mover": false
-    },
-    {
-      "ticker": "WMT",
-      "name": "Walmart Inc. Common Stock",
-      "close": 124.33,
-      "prev_close": 124.71,
-      "pct_change": -0.3,
-      "market_cap_usd": 986402648492,
-      "is_mover": false
-    },
-    {
-      "ticker": "QCOM",
-      "name": "QUALCOMM Incorporated Common Stock",
-      "close": 164.41,
-      "prev_close": 164.86,
-      "pct_change": -0.27,
-      "market_cap_usd": 175918699726,
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc. Class A Common Stock",
+      "close": 285.55,
+      "prev_close": 290.16,
+      "pct_change": -1.59,
+      "market_cap_usd": 3510551659024,
       "is_mover": false
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks Inc. Common Stock",
-      "close": 500.11,
-      "prev_close": 500.95,
-      "pct_change": -0.17,
-      "market_cap_usd": 410590287041,
+      "close": 507.71,
+      "prev_close": 500.11,
+      "pct_change": 1.52,
+      "market_cap_usd": 416829891886,
+      "is_mover": false
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc. Common Stock",
+      "close": 397.98,
+      "prev_close": 404.12,
+      "pct_change": -1.52,
+      "market_cap_usd": 1899809288392,
       "is_mover": false
     },
     {
       "ticker": "CRWD",
       "name": "CrowdStrike Holdings Inc. Class A Common Stock",
-      "close": 259.28,
-      "prev_close": 259.64,
-      "pct_change": -0.14,
-      "market_cap_usd": 267213068461,
+      "close": 263.13,
+      "prev_close": 259.28,
+      "pct_change": 1.48,
+      "market_cap_usd": 271180871413,
       "is_mover": false
     },
     {
-      "ticker": "COST",
-      "name": "Costco Wholesale Corporation Common Stock",
-      "close": 1053.08,
-      "prev_close": 1051.81,
-      "pct_change": 0.12,
-      "market_cap_usd": 466650610465,
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc. Common Stock",
+      "close": 476.95,
+      "prev_close": 484.13,
+      "pct_change": -1.48,
+      "market_cap_usd": 789980640236,
       "is_mover": false
     },
     {
-      "ticker": "AMZN",
-      "name": "Amazon.com Inc. Common Stock",
-      "close": 274.04,
-      "prev_close": 274.21,
-      "pct_change": -0.06,
-      "market_cap_usd": 2963232570711,
+      "ticker": "SHOP",
+      "name": "Shopify Inc. Class A Subordinate Voting Shares",
+      "close": 177.28,
+      "prev_close": 175.07,
+      "pct_change": 1.26,
+      "market_cap_usd": 228074622858,
       "is_mover": false
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation Common Stock",
+      "close": 140.11,
+      "prev_close": 141.85,
+      "pct_change": -1.23,
+      "market_cap_usd": 3376650891455,
+      "is_mover": false
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments Incorporated Common Stock",
+      "close": 292.01,
+      "prev_close": 295.19,
+      "pct_change": -1.08,
+      "market_cap_usd": 266830073121,
+      "is_mover": false
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices Inc. Common Stock",
+      "close": 358.64,
+      "prev_close": 362.43,
+      "pct_change": -1.05,
+      "market_cap_usd": 173107075829,
+      "is_mover": false
+    },
+    {
+      "ticker": "APP",
+      "name": "Applovin Corporation Class A Common Stock",
+      "close": 493.94,
+      "prev_close": 499.06,
+      "pct_change": -1.03,
+      "market_cap_usd": 163653226579,
+      "is_mover": false
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms Inc. Class A Common Stock",
+      "close": 722.07,
+      "prev_close": 729.11,
+      "pct_change": -0.97,
+      "market_cap_usd": 1845785075794,
+      "is_mover": false
+    },
+    {
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical Inc. Common Stock",
+      "close": 432.49,
+      "prev_close": 436.4,
+      "pct_change": -0.9,
+      "market_cap_usd": 149919940765,
+      "is_mover": false
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc. Class A Common Stock",
+      "close": 208.53,
+      "prev_close": 206.82,
+      "pct_change": 0.83,
+      "market_cap_usd": 502452510656,
+      "is_mover": false
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Incorporated Common Stock",
+      "close": 163.08,
+      "prev_close": 164.41,
+      "pct_change": -0.81,
+      "market_cap_usd": 174495597801,
+      "is_mover": false
+    },
+    {
+      "ticker": "ADP",
+      "name": "Automatic Data Processing Inc. Common Stock",
+      "close": 321.36,
+      "prev_close": 319.25,
+      "pct_change": 0.66,
+      "market_cap_usd": 126859888194,
+      "is_mover": false
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc. Common Stock",
+      "close": 384.24,
+      "prev_close": 385.83,
+      "pct_change": -0.41,
+      "market_cap_usd": 1518807674570,
+      "is_mover": false
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation Common Stock",
+      "close": 461.84,
+      "prev_close": 463.73,
+      "pct_change": -0.41,
+      "market_cap_usd": 3429713622226,
+      "is_mover": false
+    },
+    {
+      "ticker": "SNY",
+      "name": "Sanofi ADS",
+      "close": 53.69,
+      "prev_close": 53.48,
+      "pct_change": 0.39,
+      "market_cap_usd": 130942077844,
+      "is_mover": false
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen Inc. Common Stock",
+      "close": 476.59,
+      "prev_close": 474.83,
+      "pct_change": 0.37,
+      "market_cap_usd": 257793012340,
+      "is_mover": false
+    },
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo Inc. Common Stock",
       "close": 141.85,
-      "prev_close": 141.83,
-      "pct_change": 0.01,
-      "market_cap_usd": 3418585022310,
+      "prev_close": 141.34,
+      "pct_change": 0.36,
+      "market_cap_usd": 195534006456,
+      "is_mover": false
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale Corporation Common Stock",
+      "close": 1056.83,
+      "prev_close": 1053.08,
+      "pct_change": 0.36,
+      "market_cap_usd": 468312345435,
+      "is_mover": false
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc Ordinary Shares",
+      "close": 511.96,
+      "prev_close": 510.27,
+      "pct_change": 0.33,
+      "market_cap_usd": 235032534038,
+      "is_mover": false
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc. Common Stock",
+      "close": 124.61,
+      "prev_close": 124.33,
+      "pct_change": 0.23,
+      "market_cap_usd": 988624087673,
+      "is_mover": false
+    },
+    {
+      "ticker": "TMUS",
+      "name": "T-Mobile US Inc. Common Stock",
+      "close": 171.6,
+      "prev_close": 171.25,
+      "pct_change": 0.2,
+      "market_cap_usd": 181771177041,
+      "is_mover": false
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences Inc. Common Stock",
+      "close": 165.89,
+      "prev_close": 165.6,
+      "pct_change": 0.18,
+      "market_cap_usd": 205759771919,
+      "is_mover": false
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc. Common Stock",
+      "close": 343.4,
+      "prev_close": 343.76,
+      "pct_change": -0.1,
+      "market_cap_usd": 4990351091170,
+      "is_mover": false
+    },
+    {
+      "ticker": "VRTX",
+      "name": "Vertex Pharmaceuticals Incorporated Common Stock",
+      "close": 522.24,
+      "prev_close": 522.51,
+      "pct_change": -0.05,
+      "market_cap_usd": 132407510579,
+      "is_mover": false
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp. Class A Common Stock",
+      "close": 154.5,
+      "prev_close": 154.47,
+      "pct_change": 0.02,
+      "market_cap_usd": 2098274400560,
+      "is_mover": false
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc. Common Stock",
+      "close": 273.99,
+      "prev_close": 274.04,
+      "pct_change": -0.02,
+      "market_cap_usd": 2962691715791,
       "is_mover": false
     }
   ]
