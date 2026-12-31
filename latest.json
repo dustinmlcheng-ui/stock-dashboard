@@ -1,386 +1,391 @@
 {
-  "session_date": "2026-12-30",
-  "generated_at": "2026-12-31T06:24:13+08:00",
+  "session_date": "2026-12-31",
+  "generated_at": "2027-01-01T06:23:37+08:00",
   "threshold_pct": 3,
-  "market_context": "The Nasdaq-100 fell 0.72% to 27,555.18 (QQQ -0.75% to $669.63) as US stocks slipped for a third straight day after minutes from the Fed's December meeting showed officials expecting further rate hikes; the Nasdaq Composite fell 0.83% to 24,729.82, the S&P 500 0.84% to 7,331.44 and the Dow 0.98% to 49,962.51, while cybersecurity stocks rallied.",
-  "market_cap_basis": "Shares outstanding x 2026-12-30 close. Shares implied from Nasdaq market caps as of the 2026-11-27 close (watchlist market_cap_usd / 2026-11-27 close), so multi-class companies (e.g. GOOGL) reflect all share classes.",
+  "market_context": "The Nasdaq-100 fell 1.06% to 27,264.36 (QQQ -1.06% to $662.52) as US stocks closed lower for a fourth straight session, with oil prices and Treasury yields rising on reports that President Trump was weighing fresh attacks on Iran; the Nasdaq Composite fell 0.96% to 24,493.17, the S&P 500 0.90% to 7,265.61 and the Dow 0.88% to 49,520.78.",
+  "market_cap_basis": "Shares outstanding x 2026-12-31 close. Shares implied from watchlist market caps as of the 2026-12-31 close (watchlist market_cap_usd / 2026-12-31 close), so multi-class companies (e.g. GOOGL) reflect all share classes.",
   "stocks": [
     {
-      "ticker": "CRWD",
-      "name": "CrowdStrike Holdings Inc. Class A Common Stock",
-      "close": 272.1,
-      "prev_close": 263.13,
-      "pct_change": 3.41,
-      "market_cap_usd": 280425323594,
+      "ticker": "ANT",
+      "name": "Anthropic PBC Class A Common Stock",
+      "close": 144.7,
+      "prev_close": 153.37,
+      "pct_change": -5.65,
+      "market_cap_usd": 1934153220096,
       "is_mover": true,
-      "reason": "CrowdStrike rose with a broader cybersecurity rally, as investors reacted to Google's Tuesday disclosure that a hacker stole code from two of its Gemini AI models and to Wyoming's Monday declaration of a state of emergency over cyberattacks on state systems. The Motley Fool and Yahoo Finance tied the gains to fears that AI is making cyberattacks harder to stop, which is expected to lift security spending.",
+      "reason": "Yahoo Finance said Anthropic fell after CEO Dario Amodei said Wednesday evening that the company would make security its top priority in the new year, even if that slows model development, while Elon Musk said SpaceX had opened a Grok 5 beta to select users. Invezz also cited a proposed class action over a hidden Claude Desktop device-scanning feature and the Jan. 5 unlock of up to 303 million shares; Rosenblatt had raised its price target to $165 from $145 on Wednesday.",
       "sources": [
         {
-          "outlet": "The Motley Fool",
-          "title": "Why CrowdStrike Stock Was Climbing Today",
-          "url": "https://www.fool.com/investing/2026/12/30/why-crowdstrike-stock-was-climbing-today/"
+          "outlet": "X (@DarioAmodei)",
+          "title": "Anthropic is making security its top priority in the new year",
+          "url": "https://x.com/DarioAmodei/status/2138418069097906601"
         },
         {
           "outlet": "Yahoo Finance",
-          "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
-          "url": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html"
+          "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html"
         },
         {
-          "outlet": "Investor's Business Daily",
-          "title": "Stock Market Today: Dow Extends Losing Streak Following Fed Minutes; Cybersecurity Stocks Surge",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-minutes-amazon-meta-spacex/"
+          "outlet": "Invezz",
+          "title": "Why Anthropic shares are tumbling on Thursday?",
+          "url": "https://invezz.com/news/2026/12/31/why-anthropic-shares-are-tumbling-on-thursday/"
+        },
+        {
+          "outlet": "X (@elonmusk)",
+          "title": "We have opened up usage of Grok 5 beta to a select number of users",
+          "url": "https://x.com/elonmusk/status/2138440381725319215"
         }
       ]
     },
     {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks Inc. Common Stock",
-      "close": 522.92,
-      "prev_close": 507.71,
-      "pct_change": 3.0,
-      "market_cap_usd": 429317294538,
-      "is_mover": false
-    },
-    {
-      "ticker": "LRCX",
-      "name": "Lam Research Corporation Common Stock",
-      "close": 175.84,
-      "prev_close": 181.22,
-      "pct_change": -2.97,
-      "market_cap_usd": 219654221282,
-      "is_mover": false
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation Common Stock",
-      "close": 136.67,
-      "prev_close": 140.11,
-      "pct_change": -2.46,
-      "market_cap_usd": 3293746835644,
-      "is_mover": false
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc American Depositary Shares",
-      "close": 175.4,
-      "prev_close": 179.79,
-      "pct_change": -2.44,
-      "market_cap_usd": 186657040090,
-      "is_mover": false
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms Inc. Class A Common Stock",
-      "close": 705.19,
-      "prev_close": 722.07,
-      "pct_change": -2.34,
-      "market_cap_usd": 1802635712469,
-      "is_mover": false
-    },
-    {
-      "ticker": "AMAT",
-      "name": "Applied Materials Inc. Common Stock",
-      "close": 291.13,
-      "prev_close": 298.04,
-      "pct_change": -2.32,
-      "market_cap_usd": 231040021325,
-      "is_mover": false
-    },
-    {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies Corp. Class A Common Stock",
-      "close": 151.0,
-      "prev_close": 154.5,
-      "pct_change": -2.27,
-      "market_cap_usd": 2050740676276,
-      "is_mover": false
-    },
-    {
-      "ticker": "PEP",
-      "name": "PepsiCo Inc. Common Stock",
-      "close": 138.78,
-      "prev_close": 141.85,
-      "pct_change": -2.16,
-      "market_cap_usd": 191302136127,
-      "is_mover": false
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies Inc. Class A Common Stock",
-      "close": 212.92,
-      "prev_close": 208.53,
-      "pct_change": 2.11,
-      "market_cap_usd": 513030203209,
-      "is_mover": false
-    },
-    {
-      "ticker": "TMUS",
-      "name": "T-Mobile US Inc. Common Stock",
-      "close": 168.08,
-      "prev_close": 171.6,
-      "pct_change": -2.05,
-      "market_cap_usd": 178042533119,
-      "is_mover": false
-    },
-    {
-      "ticker": "ANT",
-      "name": "Anthropic PBC Class A Common Stock",
-      "close": 153.37,
-      "prev_close": 150.34,
-      "pct_change": 2.02,
-      "market_cap_usd": 2027496531930,
-      "is_mover": false
-    },
-    {
       "ticker": "MU",
       "name": "Micron Technology Inc. Common Stock",
-      "close": 698.22,
-      "prev_close": 712.35,
-      "pct_change": -1.98,
-      "market_cap_usd": 790907929345,
-      "is_mover": false
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco Systems Inc. Common Stock (DE)",
-      "close": 137.38,
-      "prev_close": 134.95,
-      "pct_change": 1.8,
-      "market_cap_usd": 541613545658,
-      "is_mover": false
-    },
-    {
-      "ticker": "TXN",
-      "name": "Texas Instruments Incorporated Common Stock",
-      "close": 287.08,
-      "prev_close": 292.01,
-      "pct_change": -1.69,
-      "market_cap_usd": 262325164367,
-      "is_mover": false
-    },
-    {
-      "ticker": "QCOM",
-      "name": "QUALCOMM Incorporated Common Stock",
-      "close": 160.38,
-      "prev_close": 163.08,
-      "pct_change": -1.66,
-      "market_cap_usd": 171606601135,
-      "is_mover": false
-    },
-    {
-      "ticker": "INTC",
-      "name": "Intel Corporation Common Stock",
-      "close": 56.57,
-      "prev_close": 57.5,
-      "pct_change": -1.62,
-      "market_cap_usd": 300669540385,
-      "is_mover": false
-    },
-    {
-      "ticker": "VRTX",
-      "name": "Vertex Pharmaceuticals Incorporated Common Stock",
-      "close": 513.85,
-      "prev_close": 522.24,
-      "pct_change": -1.61,
-      "market_cap_usd": 130280325810,
-      "is_mover": false
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA Corporation Common Stock",
-      "close": 137.29,
-      "prev_close": 139.43,
-      "pct_change": -1.53,
-      "market_cap_usd": 178883703178,
-      "is_mover": false
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc. Class A Common Stock",
-      "close": 282.05,
-      "prev_close": 285.55,
-      "pct_change": -1.23,
-      "market_cap_usd": 3467522657687,
-      "is_mover": false
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix Inc. Common Stock",
-      "close": 62.28,
-      "prev_close": 63.03,
-      "pct_change": -1.19,
-      "market_cap_usd": 255741970946,
-      "is_mover": false
-    },
-    {
-      "ticker": "ADI",
-      "name": "Analog Devices Inc. Common Stock",
-      "close": 354.56,
-      "prev_close": 358.64,
-      "pct_change": -1.14,
-      "market_cap_usd": 171137747815,
-      "is_mover": false
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde plc Ordinary Shares",
-      "close": 506.27,
-      "prev_close": 511.96,
-      "pct_change": -1.11,
-      "market_cap_usd": 232420346143,
-      "is_mover": false
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc. Common Stock",
-      "close": 393.69,
-      "prev_close": 397.98,
-      "pct_change": -1.08,
-      "market_cap_usd": 1879330375241,
-      "is_mover": false
-    },
-    {
-      "ticker": "SKHY",
-      "name": "SK hynix Inc. American Depositary Shares",
-      "close": 116.08,
-      "prev_close": 117.32,
-      "pct_change": -1.06,
-      "market_cap_usd": 846067085746,
-      "is_mover": false
-    },
-    {
-      "ticker": "WMT",
-      "name": "Walmart Inc. Common Stock",
-      "close": 123.3,
-      "prev_close": 124.61,
-      "pct_change": -1.05,
-      "market_cap_usd": 978230899848,
-      "is_mover": false
-    },
-    {
-      "ticker": "SNY",
-      "name": "Sanofi ADS",
-      "close": 53.15,
-      "prev_close": 53.69,
-      "pct_change": -1.01,
-      "market_cap_usd": 129625103655,
-      "is_mover": false
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc. Common Stock",
-      "close": 339.98,
-      "prev_close": 343.4,
-      "pct_change": -1.0,
-      "market_cap_usd": 4940651278267,
-      "is_mover": false
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla Inc. Common Stock",
-      "close": 387.54,
-      "prev_close": 384.24,
-      "pct_change": 0.86,
-      "market_cap_usd": 1531851848169,
-      "is_mover": false
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices Inc. Common Stock",
-      "close": 473.05,
-      "prev_close": 476.95,
-      "pct_change": -0.82,
-      "market_cap_usd": 783520961644,
-      "is_mover": false
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com Inc. Common Stock",
-      "close": 271.84,
-      "prev_close": 273.99,
-      "pct_change": -0.78,
-      "market_cap_usd": 2939443533985,
-      "is_mover": false
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences Inc. Common Stock",
-      "close": 164.59,
-      "prev_close": 165.89,
-      "pct_change": -0.78,
-      "market_cap_usd": 204147327936,
-      "is_mover": false
-    },
-    {
-      "ticker": "AMGN",
-      "name": "Amgen Inc. Common Stock",
-      "close": 472.89,
-      "prev_close": 476.59,
-      "pct_change": -0.78,
-      "market_cap_usd": 255791649674,
+      "close": 680.03,
+      "prev_close": 698.22,
+      "pct_change": -2.61,
+      "market_cap_usd": 768879427584,
       "is_mover": false
     },
     {
       "ticker": "SHOP",
       "name": "Shopify Inc. Class A Subordinate Voting Shares",
-      "close": 176.06,
-      "prev_close": 177.28,
-      "pct_change": -0.69,
-      "market_cap_usd": 226505064418,
+      "close": 172.11,
+      "prev_close": 176.06,
+      "pct_change": -2.24,
+      "market_cap_usd": 221423304704,
       "is_mover": false
     },
     {
-      "ticker": "ISRG",
-      "name": "Intuitive Surgical Inc. Common Stock",
-      "close": 429.76,
-      "prev_close": 432.49,
-      "pct_change": -0.63,
-      "market_cap_usd": 148973610169,
+      "ticker": "CSCO",
+      "name": "Cisco Systems Inc. Common Stock (DE)",
+      "close": 134.31,
+      "prev_close": 137.38,
+      "pct_change": -2.23,
+      "market_cap_usd": 529510203392,
       "is_mover": false
     },
     {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V. New York Registry Shares",
-      "close": 1367.67,
-      "prev_close": 1375.28,
-      "pct_change": -0.55,
-      "market_cap_usd": 527124216182,
+      "ticker": "KLAC",
+      "name": "KLA Corporation Common Stock",
+      "close": 134.24,
+      "prev_close": 137.29,
+      "pct_change": -2.22,
+      "market_cap_usd": 174909685760,
       "is_mover": false
     },
     {
-      "ticker": "COST",
-      "name": "Costco Wholesale Corporation Common Stock",
-      "close": 1053.83,
-      "prev_close": 1056.83,
-      "pct_change": -0.28,
-      "market_cap_usd": 466982957459,
+      "ticker": "ARM",
+      "name": "Arm Holdings plc American Depositary Shares",
+      "close": 171.56,
+      "prev_close": 175.4,
+      "pct_change": -2.19,
+      "market_cap_usd": 183569203200,
       "is_mover": false
     },
     {
-      "ticker": "APP",
-      "name": "Applovin Corporation Class A Common Stock",
-      "close": 495.14,
-      "prev_close": 493.94,
-      "pct_change": 0.24,
-      "market_cap_usd": 164050817114,
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation Common Stock",
+      "close": 172.29,
+      "prev_close": 175.84,
+      "pct_change": -2.02,
+      "market_cap_usd": 215219650560,
+      "is_mover": false
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corporation Common Stock",
+      "close": 55.52,
+      "prev_close": 56.57,
+      "pct_change": -1.86,
+      "market_cap_usd": 295088783360,
+      "is_mover": false
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc. Common Stock",
+      "close": 386.85,
+      "prev_close": 393.69,
+      "pct_change": -1.74,
+      "market_cap_usd": 1850681327616,
+      "is_mover": false
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials Inc. Common Stock",
+      "close": 286.24,
+      "prev_close": 291.13,
+      "pct_change": -1.68,
+      "market_cap_usd": 225307377664,
+      "is_mover": false
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks Inc. Common Stock",
+      "close": 514.17,
+      "prev_close": 522.92,
+      "pct_change": -1.67,
+      "market_cap_usd": 422133563392,
+      "is_mover": false
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology Inc. Common Stock",
+      "close": 155.54,
+      "prev_close": 157.96,
+      "pct_change": -1.53,
+      "market_cap_usd": 139875368960,
+      "is_mover": false
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc Ordinary Shares",
+      "close": 499.12,
+      "prev_close": 506.27,
+      "pct_change": -1.41,
+      "market_cap_usd": 229137891328,
+      "is_mover": false
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc. Common Stock",
+      "close": 466.37,
+      "prev_close": 473.05,
+      "pct_change": -1.41,
+      "market_cap_usd": 771872915456,
+      "is_mover": false
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation Common Stock",
+      "close": 134.85,
+      "prev_close": 136.67,
+      "pct_change": -1.33,
+      "market_cap_usd": 3236400201728,
+      "is_mover": false
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Incorporated Common Stock",
+      "close": 158.28,
+      "prev_close": 160.38,
+      "pct_change": -1.31,
+      "market_cap_usd": 169359605760,
+      "is_mover": false
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments Incorporated Common Stock",
+      "close": 283.62,
+      "prev_close": 287.08,
+      "pct_change": -1.21,
+      "market_cap_usd": 259163521024,
+      "is_mover": false
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices Inc. Common Stock",
+      "close": 350.52,
+      "prev_close": 354.56,
+      "pct_change": -1.14,
+      "market_cap_usd": 169187737600,
+      "is_mover": false
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc. Class A Common Stock",
+      "close": 210.54,
+      "prev_close": 212.92,
+      "pct_change": -1.12,
+      "market_cap_usd": 507295596544,
+      "is_mover": false
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology Holdings plc Ordinary Shares",
+      "close": 599.93,
+      "prev_close": 606.58,
+      "pct_change": -1.1,
+      "market_cap_usd": 137720594432,
       "is_mover": false
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation Common Stock",
-      "close": 462.17,
-      "prev_close": 461.84,
-      "pct_change": 0.07,
-      "market_cap_usd": 3432164393310,
+      "close": 457.31,
+      "prev_close": 462.17,
+      "pct_change": -1.05,
+      "market_cap_usd": 3396072898560,
       "is_mover": false
     },
     {
-      "ticker": "ADP",
-      "name": "Automatic Data Processing Inc. Common Stock",
-      "close": 321.51,
-      "prev_close": 321.36,
-      "pct_change": 0.05,
-      "market_cap_usd": 126919111748,
+      "ticker": "ASML",
+      "name": "ASML Holding N.V. New York Registry Shares",
+      "close": 1354.29,
+      "prev_close": 1367.67,
+      "pct_change": -0.98,
+      "market_cap_usd": 521967403008,
+      "is_mover": false
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings Inc. Class A Common Stock",
+      "close": 269.57,
+      "prev_close": 272.1,
+      "pct_change": -0.93,
+      "market_cap_usd": 277817917440,
+      "is_mover": false
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp. Class A Common Stock",
+      "close": 152.34,
+      "prev_close": 151.0,
+      "pct_change": 0.89,
+      "market_cap_usd": 2068939276288,
+      "is_mover": false
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc. Common Stock",
+      "close": 337.33,
+      "prev_close": 339.98,
+      "pct_change": -0.78,
+      "market_cap_usd": 4902140510208,
+      "is_mover": false
+    },
+    {
+      "ticker": "SKHY",
+      "name": "SK hynix Inc. American Depositary Shares",
+      "close": 115.24,
+      "prev_close": 116.08,
+      "pct_change": -0.72,
+      "market_cap_usd": 812641681408,
+      "is_mover": false
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc. Common Stock",
+      "close": 270.02,
+      "prev_close": 271.84,
+      "pct_change": -0.67,
+      "market_cap_usd": 2919763279872,
+      "is_mover": false
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc. Common Stock",
+      "close": 389.99,
+      "prev_close": 387.54,
+      "pct_change": 0.63,
+      "market_cap_usd": 1541536088064,
+      "is_mover": false
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen Inc. Common Stock",
+      "close": 470.33,
+      "prev_close": 472.89,
+      "pct_change": -0.54,
+      "market_cap_usd": 254406885376,
+      "is_mover": false
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet Inc. Common Stock",
+      "close": 213.67,
+      "prev_close": 214.82,
+      "pct_change": -0.54,
+      "market_cap_usd": 156985425920,
+      "is_mover": false
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences Inc. Common Stock",
+      "close": 163.84,
+      "prev_close": 164.59,
+      "pct_change": -0.46,
+      "market_cap_usd": 203217059840,
+      "is_mover": false
+    },
+    {
+      "ticker": "TMUS",
+      "name": "T-Mobile US Inc. Common Stock",
+      "close": 168.82,
+      "prev_close": 168.08,
+      "pct_change": 0.44,
+      "market_cap_usd": 178821103616,
+      "is_mover": false
+    },
+    {
+      "ticker": "APP",
+      "name": "Applovin Corporation Class A Common Stock",
+      "close": 493.24,
+      "prev_close": 495.14,
+      "pct_change": -0.38,
+      "market_cap_usd": 163421306880,
+      "is_mover": false
+    },
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo Inc. Common Stock",
+      "close": 139.26,
+      "prev_close": 138.78,
+      "pct_change": 0.35,
+      "market_cap_usd": 189775314944,
+      "is_mover": false
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms Inc. Class A Common Stock",
+      "close": 703.13,
+      "prev_close": 705.19,
+      "pct_change": -0.29,
+      "market_cap_usd": 1797369888768,
+      "is_mover": false
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc. Class A Common Stock",
+      "close": 281.25,
+      "prev_close": 282.05,
+      "pct_change": -0.28,
+      "market_cap_usd": 3457687486464,
+      "is_mover": false
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale Corporation Common Stock",
+      "close": 1051.37,
+      "prev_close": 1053.83,
+      "pct_change": -0.23,
+      "market_cap_usd": 466569887744,
+      "is_mover": false
+    },
+    {
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical Inc. Common Stock",
+      "close": 430.44,
+      "prev_close": 429.76,
+      "pct_change": 0.16,
+      "market_cap_usd": 149209317376,
+      "is_mover": false
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix Inc. Common Stock",
+      "close": 62.34,
+      "prev_close": 62.28,
+      "pct_change": 0.1,
+      "market_cap_usd": 255988367360,
+      "is_mover": false
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc. Common Stock",
+      "close": 123.21,
+      "prev_close": 123.3,
+      "pct_change": -0.07,
+      "market_cap_usd": 975634694144,
       "is_mover": false
     }
   ]
